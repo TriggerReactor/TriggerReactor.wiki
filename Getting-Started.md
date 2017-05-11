@@ -22,11 +22,11 @@ For example, if a player enter /test command, the server will receive it and wil
 
 ### Trigger
 
-Anyway, if an 'event' happens, TriggerReactor will look for an appropriate trigger. If you have followed and have succeeded on the Getting Started part, by now you will have a Command Trigger named 'test'. And obviously, if an user type /test command, your Command Trigger, 'test', will run. And trigger will execute one or more executors depends on how you wrote them.
+Anyway, if an 'event' happens, TriggerReactor will look for an appropriate Trigger. If you have followed and have succeeded on the 'Create a command trigger' part, by now you will have a Command Trigger named 'test'. And obviously, if an user type /test command, your Command Trigger, 'test', will run. And trigger will execute one or more Executors depends on how you wrote them.
 
 ### Executor
 
-And if you remember, we have entered something like #MESSAGE "blahblah" at the end of the command. What is it? #<executor name> is where you are calling the actual executor. When you are calling executor, you can pass as much as parameters depends on the executor you are calling. For example, MESSAGE executor can accept almost infinite number of arguments, and what it does is simply combine those arguments into one string and print it to the user who has triggered the Trigger. If you are familiar with both Bukkit API and javascript, you can take a look inside the Executor folder. If you are not, then you will have to depend on the documentation of each Executors.
+And if you remember, we have entered something like #MESSAGE "blahblah" at the end of the command. What is it? #<executor name> is the actual executor. When you call an executor, you can pass as much as parameters depends on the executor you are calling. For example, let's say we have one line of Trigger code like #MESSAGE "1" 2 "34", it will show 1234 to the user who entered /test command. MESSAGE executor can accept almost infinite number of arguments, and what it does is simply combine those arguments into one string and print it to the user who has triggered the Trigger. If you are familiar with both Bukkit API and javascript, you can take a look inside the Executor folder. If you are not, then you will have to depend on the documentation of each Executors.
 
 
 
