@@ -1,0 +1,1 @@
+TriggerReactor is created to replace Variable Triggers. Variable Triggers had been so great that a lot of servers used it, but the author somewhat abandoned it for long time. I believe TriggerReactor can be a good replacement for Variable Triggers.
