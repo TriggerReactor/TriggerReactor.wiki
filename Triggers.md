@@ -49,7 +49,7 @@ you are going to loose access to all the player information.
 
 ## Global Variables
 
-It's not always so easy to gather information just using the provided local variables. So you can create your own variable that can be shared among all triggers! Then you will have to save the data outside of this box, and that's the whole purpose of global variable.
+It's not always so easy to gather information just using the provided local variables. So you can create your own variable that can be shared among all triggers! Then you will have to save the data outside of this box, and that's the whole purpose of global variable._ And these variables will be permanent unless you manually delete them._
 
 ### Using Global Variable
 
