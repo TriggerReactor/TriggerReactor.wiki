@@ -64,13 +64,15 @@ For example, this code will create a new global variable if not exist. Though, i
     #MESSAGE "Going to assign 20.0 into global variable x.y"
     {x.y} = 20.0
 
+yes use curly bracket to notify TriggerReactor to know you want it as global variable.
+
 * In game
 
 if you want to set variables in game, use /trg vars command. You can save simple variables using /trg vars, but you can also save item or location.
 
     /trg vars Location locations.test -- saving your current location into global variable locations.test
     /trg vars Item items.test -- saving the item you are holding on the hand into global variable items.test
-    /trg vars some.value 20.0 -- saving 20.0 into global variable some.value
+    /trg vars some.value 20.0 -- saving 20.0 into global variable some.value (this one has backward order. Be careful!)
 
 These variables can be found in the Plugin folder's vars.yml.
 
