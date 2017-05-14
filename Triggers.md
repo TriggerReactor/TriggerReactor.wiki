@@ -60,7 +60,7 @@ For example
     Plugin:
         Enabled: true
 
-In one string, we can represent it as Plugin.Enabled. So if you say {Plugin.Enabled} in TriggerReactor, it will try to acceess the value of Enable under the parent node Plugin inside the yaml file. _These variables can be found in the Plugin folder's vars.yml._
+In one string, we can represent it as **Plugin.Enabled**. So if you write {Plugin.Enabled} in TriggerReactor, it will try to acceess the value of Enable under the parent node Plugin inside the yaml file. _These variables can be found in the Plugin folder's vars.yml._
 
 So if you understand the yaml stuff, everything is quite simple. If you want to message something in vars.yml,
 
