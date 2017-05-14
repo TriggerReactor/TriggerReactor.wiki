@@ -66,7 +66,7 @@ So if you understand the yaml stuff, everything is quite simple. If you want to 
 
     #MESSAGE {Plugin.Enabled}
 
-is all you need to do.
+is all you need to do. The Player will see 'true' message on the chat box.
 
 ### Creating Global Variable
 
@@ -80,8 +80,9 @@ For example, this code will create a new global variable if not exist. Though, i
 
     #MESSAGE "Going to assign 20.0 into global variable x.y"
     {x.y} = 20.0
+    #MESSAGE {x.y}
 
-yes use curly bracket to notify TriggerReactor to know you want it as global variable.
+yes, use curly bracket to notify TriggerReactor to know you want it as global variable.
 
 * In game
 
