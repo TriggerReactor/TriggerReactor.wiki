@@ -29,7 +29,7 @@ Notice that the string part, "Your health is", is surrounded by double quote. Th
 
 Then, TriggerReactor will think that you are passing four variables: Your, health, is, and +player.getHealth(). Eventually, it will crash and never gonna work. But if we quoted it correctly, it will first access the player variables, getHealth() function, and it will append the health of player next to "Your health is " string. Don't miss the one space at the end of string! I put space there otherwise it will show message without a gap next to the string.
 
-If it was a Click Trigger, it will show Your health is 20.0 to the player who clicked the trigger. I said 20.0 because that's the health when a player has full health, but it can be different depends on how much health the player has.
+If it was a Click Trigger, it will show Your health is 20.0 to the player who clicked the trigger. It's 20.0 because that's the health when a player has full health, but it can be different depends on how much health the player has.
 
 ### Creating local variable
 
