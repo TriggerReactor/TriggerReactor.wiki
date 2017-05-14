@@ -41,6 +41,12 @@ For example, you can create a new local variable temp:
 
 And of course, this 5 in temp will be removed when trigger execution ends.
 
+* You might wonder what is going to happen if you put new data into preprocessed data; the answer is it will be replaced. So don't do such thing like below:
+
+    player = 5.0
+
+you are going to loose access to all the player information.
+
 ## Global Variables
 
 It's not always so easy to gather information just using the provided local variables. So you can create your own variable that can be shared among all triggers! Then you will have to save the data outside of this box, and that's the whole purpose of global variable.
