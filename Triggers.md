@@ -13,7 +13,7 @@ Variables are Simple storage where data can be stored. There are two types of va
 
 ## Local Variable
 
-When you think about local variable, you can imagine that a small storage that is placed inside a box. That means, you can access to this storage while you are in this box. The box here is the Trigger we make, and any local variables in this triggers can be only used by this trigger. Local variables will lost data when the trigger execution ends (This doesn't mean that the changes you made on the variables like 'player' will be gone! Just anything in this box called trigger will disappear).
+When you think about local variable, you can imagine that a small storage that is placed inside a box. That means, you can access to this storage while you are in this box. The box here is the Trigger we make, and any local variables in this trigger can be only used by this trigger. Local variables will lost data when the trigger execution ends (This doesn't mean that the changes you made on the variables like 'player' will be gone! Just anything in this box called trigger will disappear).
 
 ### Using Local Variable.
 
