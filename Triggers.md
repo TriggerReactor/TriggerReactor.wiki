@@ -9,7 +9,7 @@ There are currently only three types triggers.
 
 # Variables
 
-Variables are Simple storage where data can be stored. There are two types of variables in TriggerReactor: local variable and global variable.
+Variables are Simple storage where data can be stored. There are two types of variables in TriggerReactor: **local variable** and **global variable.**
 
 ## Local Variable
 
@@ -41,7 +41,7 @@ For example, you can create a new local variable temp:
 
 And of course, this 5 in temp will be removed when trigger execution ends.
 
-You might wonder what is going to happen if you put new data into preprocessed data; the answer is it will be replaced. So don't do such thing like below:
+You might wonder what is going to happen if you put new data into preprocessed data; the answer is it will be replaced. **So don't do such thing like below:**
 
     player = 5.0
 
@@ -74,7 +74,7 @@ if you want to set variables in game, use /trg vars command. You can save simple
     /trg vars Item items.test -- saving the item you are holding on the hand into global variable items.test
     /trg vars some.value 20.0 -- saving 20.0 into global variable some.value (this one has backward order. Be careful!)
 
-These variables can be found in the Plugin folder's vars.yml.
+_These variables can be found in the Plugin folder's vars.yml._
 
 # List of Local Variables
 * Click Trigger
