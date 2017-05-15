@@ -97,6 +97,7 @@ if you want to set variables in game, use /trg vars command. You can save simple
 
 |Variables|Link|
 |:------|:------:|
+|common|https://github.com/wysohn/TriggerReactor/blob/master/src/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java|
 |player|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html|
 |block|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html|
 |item|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html|
@@ -105,6 +106,7 @@ if you want to set variables in game, use /trg vars command. You can save simple
 
 |Variables|Link|
 |:------|:------:|
+|common|https://github.com/wysohn/TriggerReactor/blob/master/src/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java|
 |player|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html|
 |from|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html|
 |to|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html|
@@ -113,6 +115,7 @@ if you want to set variables in game, use /trg vars command. You can save simple
 
 |Variables|Link|
 |:------|:------:|
+|common|https://github.com/wysohn/TriggerReactor/blob/master/src/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java|
 |player|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html|
 |command|it's the actual command string|
 |args.0, args.1, ...|the arguments that the player have entered. |
