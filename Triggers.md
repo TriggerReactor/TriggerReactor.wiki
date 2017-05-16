@@ -97,26 +97,26 @@ if you want to set variables in game, use /trg vars command. You can save simple
 
 |Variables|Link|
 |:------|:------:|
-|common|https://github.com/wysohn/TriggerReactor/blob/master/src/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java|
-|player|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html|
-|block|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html|
-|item|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html|
+|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
+|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
+|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
 
 * Walk Trigger
 
 |Variables|Link|
 |:------|:------:|
-|common|https://github.com/wysohn/TriggerReactor/blob/master/src/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java|
-|player|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html|
-|from|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html|
-|to|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html|
+|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
+|from|[Location](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html)|
+|to|[Location](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html)|
 
 * Command Trigger
 
 |Variables|Link|
 |:------|:------:|
-|common|https://github.com/wysohn/TriggerReactor/blob/master/src/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java|
-|player|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html|
-|command|it's the actual command string|
-|args.0, args.1, ...|the arguments that the player have entered. |
+|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
+|command|String -- it's the actual command string|
+|args.0, args.1, ...|String -- the arguments that the player have entered. |
 
