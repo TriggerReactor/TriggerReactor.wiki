@@ -15,4 +15,5 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 ||||#LOG "Hi from "+player.getName()|
 |#MESSAGE|[String, String, ...]|Send message to current player|#MESSAGE "Hi "+player.getName()|
 ||||#LOG "Hi " player.getName()|
-|#TP|[Location] or [Double, Double, Double]|Teleport the current player to the specified location|#TP {test.locations.loc1} or #TP 30 120 40|
+|#TP|[Location]|Teleport the current player to the specified location|#TP {test.locations.loc1}|
+||[Double, Double, Double]||#TP 30 120 40|
