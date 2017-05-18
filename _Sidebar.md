@@ -1,4 +1,4 @@
-# Plugin Desc
+# Plugin Description
 ## Beginners
 
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
