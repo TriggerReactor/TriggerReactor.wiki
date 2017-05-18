@@ -1,12 +1,16 @@
-# Beginners
+# Plugin Desc
+## Beginners
 
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 
-# Intermediate
+## Intermediate
 
-# Advanced
+## Advanced
 
-# Trigger examples
+# Examples
 
+## Trigger
+
+### [Trigger Exampe](https://github.com/wysohn/TriggerReactor/wiki/Examples)
