@@ -7,6 +7,9 @@
 
 ## Intermediate
 
+### 4. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
+### 5. [Loop](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
+
 ## Advanced
 
 # Examples
