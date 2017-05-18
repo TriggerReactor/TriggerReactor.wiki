@@ -13,4 +13,4 @@
 
 ## Trigger
 
-### [Trigger Exampe](https://github.com/wysohn/TriggerReactor/wiki/Examples)
+### [Trigger Example](https://github.com/wysohn/TriggerReactor/wiki/Examples)
