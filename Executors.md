@@ -18,3 +18,7 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 ||||#LOG "Hi " player.getName()|
 |#TP|[Location]|Teleport the current player to the specified location|#TP {test.locations.loc1}|
 ||[Double, Double, Double]||#TP 30 120 40|
+|#SOUND|[Location, Sound, Volume, Pitch]|Play a sound at given location. Can only be heard by player|#SOUND player.getLocation() LEVEL_UP 1.0 1.0|
+|#SOUNDALL|[Location, Sound, Volume, Pitch]|Play a sound at given location. Anyone near the location can hear it|#SOUNDALL player.getLocation() LEVEL_UP 1.0 1.0|
+|#CALL|[String]|Activate another trigger.|#CALL "somecommandtrigger"|
+||[Location]|Same context is used(which means if it's a command trigger, then subsequent #CALL will be assumed as command trigger as well.|#CALL block.getLocation()|
