@@ -13,7 +13,7 @@ The next topic will be about flow control and loop, but in order to understand t
 |Number1 == Number2|if Number1 is same as Number2, this is valid condition|
 |String1 == String2|if String1 is exact match of String2, this is valid condition|
 |Number1 != Number2|if Number1 is not same Number2, this is valid condition|
-|String1 == String2|if String1 is not exact match of String2, this is valid condition|
+|String1 != String2|if String1 is not exact match of String2, this is valid condition|
 
 # Logical Operators
 
