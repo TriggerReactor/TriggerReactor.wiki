@@ -73,7 +73,7 @@ is all you need to do. The Player will see 'true' message on the chat box.
 
     #MESSAGE {"Plugin.Enabled"}
 
-**Because the id is String, you can append it like this
+**Because the id is String, you can append it like this**
 
     #MESSAGE {"players."+player.getName()+".points"}
 
