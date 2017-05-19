@@ -45,7 +45,7 @@ You might wonder what is going to happen if you put new data into preprocessed d
 
     player = 5.0
 
-you are going to loose access to all the player information.
+you are going to lose access to all the player information.
 
 ## Global Variables
 
