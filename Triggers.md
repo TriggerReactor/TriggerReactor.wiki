@@ -64,9 +64,14 @@ In one string, we can represent it as **Plugin.Enabled**. So if you write {Plugi
 
 So if you understand the yaml stuff, everything is quite simple. If you want to message something in vars.yml,
 
-    #MESSAGE {Plugin.Enabled}
+~~#MESSAGE {Plugin.Enabled}~~
 
 is all you need to do. The Player will see 'true' message on the chat box.
+
+**Starting from version 0.1.1:**
+**Global Variable id should now be String!**
+
+    #MESSAGE {"Plugin.Enabled"}
 
 ### Creating Global Variable
 
@@ -79,8 +84,10 @@ You will need to use assignment operator which is '='.
 For example, this code will create a new global variable if not exist. Though, if one already exists, it will be replaced with new value.
 
     #MESSAGE "Going to assign 20.0 into global variable x.y"
-    {x.y} = 20.0
-    #MESSAGE {x.y}
+~~{x.y} = 20.0~~
+~~#MESSAGE {x.y}~~
+    {"x.y"} = 20.0
+    #MESSAGE {"x.y"}
 
 yes, use curly bracket to notify TriggerReactor to know you want it as global variable.
 
