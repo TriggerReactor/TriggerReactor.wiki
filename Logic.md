@@ -21,7 +21,7 @@ Most of the time, you will need to check more than one condition at the same tim
 
 ### &&(AND) operator
 
-AND operator checks the condition on its left and right, and will check if both left and right condition is valid. For example, X == 5 && Y == 10 will first check if X == 5 is valid, Y == 10 is valid, and check if both conditions are valid as well. The result is condition as well. Which means you can add up as much as possible AND operators. X == 5 && y == 10 && z == 20 && player.isSprining() ...
+AND operator checks the condition on its left and right, and will check if both left and right condition is valid. For example, X == 5 && Y == 10 will first check if X == 5 is valid, Y == 10 is valid, and check if both conditions are valid as well. The result is condition; Which means you can add up as much as possible AND operators. X == 5 && y == 10 && z == 20 && player.isSprining() ...
 
 |&&(AND)|Valid|Invalid|
 |:----:|:----:|:----:|
