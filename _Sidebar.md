@@ -13,6 +13,11 @@
 
 ## Advanced
 
+# Misc
+
+### [Commands]()
+### [Tools]()
+
 # Examples
 
 ## Trigger
