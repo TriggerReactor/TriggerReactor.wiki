@@ -25,8 +25,8 @@ AND operator checks the condition on its left and right, and will check if both 
 
 |&&(AND)|Valid|Invalid|
 |:----:|:----:|:----:|
-|Valid|Valid|Invalid|
-|Invalid|Invalid|Invalid|
+|**Valid**|Valid|Invalid|
+|**Invalid**|Invalid|Invalid|
 
 ### ||(OR) operator
 
@@ -34,5 +34,5 @@ Unlike AND, OR can be useful if you want to see if at least one condition is val
 
 |\|\|(OR)|Valid|Invalid|
 |:----:|:----:|:----:|
-|Valid|Valid|Valid|
-|Invalid|Valid|Invalid|
+|**Valid**|Valid|Valid|
+|**Invalid**|Valid|Invalid|
