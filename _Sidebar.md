@@ -15,8 +15,8 @@
 
 # Misc
 
-### [Commands]()
-### [Tools]()
+### [Commands](https://github.com/wysohn/TriggerReactor/wiki/Commands)
+### [Tools](https://github.com/wysohn/TriggerReactor/wiki/Tools)
 
 # Examples
 
