@@ -114,6 +114,18 @@ if you want to set variables in game, use /trg vars command. You can save simple
 |:------|:------:|
 |common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
+|name|String -- name of player|
+|canfly|condition -- true/false|
+|bedlocation|Location -- bed location|
+|canpickup|condition -- true/false|
+|compasstarget|Location -- location of target|
+|displayname|String -- display name of player|
+|exp|experience|
+|eyeheight|eyeheight of player|
+|eyeheightignoresneak|eyeheight of player not considering if the player is sneaking|
+|eyelocation|Location -- location where player is looking at|
+|firetick|Number -- burning time in ticks|
+|worldname|String -- World name where player is currently at|
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
 
@@ -123,6 +135,18 @@ if you want to set variables in game, use /trg vars command. You can save simple
 |:------|:------:|
 |common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
+|name|String -- name of player|
+|canfly|condition -- true/false|
+|bedlocation|Location -- bed location|
+|canpickup|condition -- true/false|
+|compasstarget|Location -- location of target|
+|displayname|String -- display name of player|
+|exp|experience|
+|eyeheight|eyeheight of player|
+|eyeheightignoresneak|eyeheight of player not considering if the player is sneaking|
+|eyelocation|Location -- location where player is looking at|
+|firetick|Number -- burning time in ticks|
+|worldname|String -- World name where player is currently at|
 |from|[Location](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html)|
 |to|[Location](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html)|
 
@@ -132,6 +156,18 @@ if you want to set variables in game, use /trg vars command. You can save simple
 |:------|:------:|
 |common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
+|name|String -- name of player|
+|canfly|condition -- true/false|
+|bedlocation|Location -- bed location|
+|canpickup|condition -- true/false|
+|compasstarget|Location -- location of target|
+|displayname|String -- display name of player|
+|exp|experience|
+|eyeheight|eyeheight of player|
+|eyeheightignoresneak|eyeheight of player not considering if the player is sneaking|
+|eyelocation|Location -- location where player is looking at|
+|firetick|Number -- burning time in ticks|
+|worldname|String -- World name where player is currently at|
 |command|String -- it's the actual command string|
 |args0, args1, ...|String -- the arguments that the player have entered. |
 
