@@ -10,7 +10,7 @@ You can already do much things with Executor; you can do even more things if you
         return null;
     }
 
-This is probably most used Executor, and it's also a good example to take a look. Obviously, Whenever you make an Executor, the name of javascript function has to exactly match with the file name. If it's MESSAGE.js, function name should be MESSAGE. After creating an Executor, simply type /trg reload to see the change.
+This is probably the mostly used Executor, and it's also a good example to take a look. Obviously, Whenever you make an Executor, the name of javascript function has to exactly match with the file name. If it's MESSAGE.js, function name should be MESSAGE. After creating an Executor, simply type /trg reload to see the change.
 
 **(Saving an Exeuctor doesn't verify the syntax. It's a good idea to test it by making a simple Trigger)**
 
