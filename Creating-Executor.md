@@ -41,7 +41,7 @@ Bukkit class is a crucial component when you are working on Bukkit API. There ar
 
 you see how we can access Bukkit class directly? It's quite simple.
 
-### Some predefined variables
+## Some predefined variables
 
 you might wonder how some of the instances like Player are passed to Executor; the answer is that they are already extracted on run-time. For example, PlayerCommandPreProcessEvent contains several important variables (Player for sure), and you might feel like how do you even access it. There is no very 'easy' way to check what variables are available to you, but they are exactly same as they are defined in the class. In PlayerCommandPreProcessEvent, there is a Player field with name 'player', so that's why in Executor, you can directly access this Player instance using 'player' variable. If you do some more research, you might find some more variables, but I think Bukkit class or player variable pretty much all we need.
 
