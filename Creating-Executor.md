@@ -57,7 +57,7 @@ These are four pre-defined 'Class,' and player and other possible variables are 
 
 ### Using class that is not pre-defined
 
-For dose of who never used Nashorn Javascript engine, using Java class in Javascript is quite easy. For example, if you want to instantiate ItemStack, you can do that like this
+For those of who never used Nashorn Javascript engine, using Java class in Javascript is quite easy. For example, if you want to instantiate ItemStack, you can do that like this
 
     var ItemStack = Java.type(org.bukkit.inventory.ItemStack);
     var Material = Java.type(org.bukkit.Material);
