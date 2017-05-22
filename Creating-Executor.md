@@ -20,15 +20,15 @@ Lets see what's inside the Exeucuor.
 
 Obviously, the 'args' variable there is the arguments that are passed from Trigger. For example, if #MESSAGE "Hi" "Hello" has executed, the MESSAGE Executor will receive "HI" in args[0] and "Hello" in args[1].
 
-## Bukkit API
-
-Executor runs in bukkit thread; this means that you don't have to worry about the concurrency issue that gives you headache. Just use Bukkit API; there's nothing to worry about.
-
-### Return value
+## Return value
 
 You usually just return null and everything will work 99% of the time. But there are some return values if you want to specifically control the Trigger's execution steps. If you return Executor.STOP instead of null, any codes under this Executor will be ignored, and the Trigger will terminate immediately. This is exactly how #STOP trigger stops the Trigger. But as I said, you will return null most of the time anyway.
 
 **(I believe it will return by default if you don't specify the return value)**
+
+## Bukkit API
+
+Executor runs in bukkit thread; this means that you don't have to worry about the concurrency issue that gives you headache. Just use Bukkit API; there's nothing to worry about.
 
 ### Accessing Bukkit class
 
