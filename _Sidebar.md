@@ -13,6 +13,8 @@
 
 ## Advanced
 
+### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
+
 # Misc
 
 ### [Commands](https://github.com/wysohn/TriggerReactor/wiki/Commands)
