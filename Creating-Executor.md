@@ -22,7 +22,7 @@ Obviously, the 'args' variable there is the arguments that are passed from Trigg
 
 ## Bukkit API
 
-Executor runs in bukkit thread; this means that you don't have to worry about the concurrency issue that gives you headache. Just write use Bukkit API; there's nothing to worry about.
+Executor runs in bukkit thread; this means that you don't have to worry about the concurrency issue that gives you headache. Just use Bukkit API; there's nothing to worry about.
 
 ### Accessing Bukkit class
 
