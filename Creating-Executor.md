@@ -49,7 +49,7 @@ Executor.class, Bukkit.class, Location.class, ChatColor.class
 
 These are four pre-defined 'Class,' and player and other possible variables are the instance variable of the Bukkit Event.
 
-### Grouping Executors
+## Grouping Executors
 
 for 10~20 Executors, it might be not too difficult to find where each Executors are. But if it's more than 100 or even more? it might be a good idea to group them to make a 'module' of Executors. To do so, just make a folder and put Executor in that folder. And when you write your Trigger, it will be like this:
 
