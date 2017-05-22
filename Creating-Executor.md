@@ -55,6 +55,16 @@ Executor.class, Bukkit.class, Location.class, ChatColor.class
 
 These are four pre-defined 'Class,' and player and other possible variables are the instance variable of the Bukkit Event.
 
+### Using class that is not pre-defined
+
+For dose of who never used Nashorn Javascript engine, using Java class in Javascript is quite easy. For example, if you want to instantiate ItemStack, you can do that like this
+
+    var ItemStack = Java.type(org.bukkit.inventory.ItemStack);
+    var Material = Java.type(org.bukkit.Material);
+    var someItem = new ItemStack(Material.DIAMOND);
+    
+    player.getInventory().addItem(someItem); 
+
 ## Grouping Executors
 
 for 10~20 Executors, it might be not too difficult to find where each Executors are. But if it's more than 100 or even more? it might be a good idea to group them to make a 'module' of Executors. To do so, just make a folder and put Executor in that folder. And when you write your Trigger, it will be like this:
