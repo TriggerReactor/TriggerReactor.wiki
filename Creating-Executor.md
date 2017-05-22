@@ -24,6 +24,10 @@ Obviously, the 'args' variable there is the arguments that are passed from Trigg
 
 Executor runs in bukkit thread; this means that you don't have to worry about the concurrency issue that gives you headache. Just use Bukkit API; there's nothing to worry about.
 
+### Return value
+
+You usually just return null and everything will work 99% of the time. But there are some return values if you want to specifically control the Trigger's execution steps. If you return Executor.STOP instead of null, any codes under this Executor will be ignored, and the Trigger will terminate immediately. This is exactly how #STOP trigger stops the Trigger. But as I said, you will return null most of the time anyway.
+
 ### Accessing Bukkit class
 
 Bukkit class is a crucial component when you are working on Bukkit API. There are so much things (such as scheduler, plugin manager, etc) that can be accessed via Bukkit class. So, I initialized Bukkit class already for you. What you have to do is just code it. For example, if you take a look at CMDOP.js as an example,
