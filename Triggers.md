@@ -107,6 +107,10 @@ if you want to set variables in game, use /trg vars command. You can save simple
     /trg vars Item items.test -- saving the item you are holding on the hand into global variable items.test
     /trg vars some.value 20.0 -- saving 20.0 into global variable some.value (this one has backward order. Be careful!)
 
+# Grouping Named Triggers
+
+To make a large Trigger, it's not a wise idea to put every single code in one Trigger but separate them into multiple Triggers by their job to do. But if there are too much Triggers in one folder, it can be look messy and hard to find what you want. So, you can modulate them by put them into folders. For Named Trigger not inside the folder, you can simply call it using #CALL "NamedTriggerName", but if you want to use the one in side the folder, it's #CALL "SomeFolder:NamedTriggerName". If it's folder inside the folder, then #CALL "SomeFolder:FolderInFolder:NamedTriggerName"
+
 # List of Local Variables
 * Click Trigger
 
