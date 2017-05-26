@@ -14,7 +14,7 @@ For example,
         #BROADCAST "Hi everyone"
     ENDWHILE
 
-This is definitely not a great idea as it will run infinite times until server blow up(or just run forever until server shuts down). So you need to pay attention when you are going to WHILE loop. It's crucial to set the condition invalid inside the loop in order to break the look at some point.
+This is definitely not a great idea as it will run infinite times until server blow up(or just run forever until server shuts down). So you need to pay attention when you are going to WHILE loop. It's crucial to set the condition invalid inside the loop in order to break the loop at some point.
 
 Lets see a working example:
 
