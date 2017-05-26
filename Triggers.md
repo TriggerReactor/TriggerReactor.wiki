@@ -115,7 +115,7 @@ To make a large Trigger, it's not a wise idea to put every single code in one Tr
 
     #CALL "NamedTriggerName"
 
-but if you want to use the one in side the folder, it's
+but if you want to use the one inside the folder, it's
 
     #CALL "SomeFolder:NamedTriggerName".
 
