@@ -5,6 +5,7 @@ There are currently four types of triggers.
 |Click|Activates when a player click a block.|
 |Walk|Activates when a player walk on the trigger(location right above the trigger block)|
 |Command|Activates when a player use command|
+|Inventory|Activates when a player clicked the slot of custom Inventory|
 |Named|This trigger can be used only via #CALL executor. You can call other Named Trigger inside Named Trigger too; however, **don't ever call itself if you don't know what you are doing (infinite loop)**|
 
 # Variables
