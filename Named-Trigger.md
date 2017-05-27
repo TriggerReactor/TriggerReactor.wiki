@@ -1,0 +1,41 @@
+For Named Trigger, you do not have any commands to create it. Instead, you just have create an empty file and start coding from there. 
+
+## Grouping Named Trigger
+
+If your project gets larger, it's always a good idea to put them in the folder to avoid collision. That's why Trigger Reactor supports grouping simply by putting them into folder.
+
+For example, if you have Named Trigger Trigger1, Trigger2, Trigger4, and Trigger6, create a folder named MyTriggers and move your triggers into them.
+
+## Using Named Trigger
+
+Unlike other triggers, named trigger should be called from other triggers.
+
+To do so, use #CALL executor in the other triggers.
+
+For example, in your Command Trigger,
+
+    #CALL "Trigger1"
+
+This will activate Trigger1. But if you have more than one code, it might be confusing
+
+For example,
+
+    #MESSAGE "HEY"
+    #CALL "Trigger1"
+    #MESSAGE "Done!"
+
+this can be a possible scenario. How the execution will go?
+
+First, the #MESSAGE executor will print HEY to the user
+
+Second, the current trigger will hand it's execution process to specified Trigger (Trigger1 in our example), and the specified Trigger will begin working. While the specified Trigger is working, current Trigger will wait for the specified Trigger to be end.
+
+Third, when finally the execution of specified Trigger is done, it will hand the execution process back to the current Trigger, and now current Trigger can continue work on its own work. In our example, Done! will be printed.
+
+### Calling trigger that is in the folder
+
+Very simple. You just have to specified the path of Trigger using ':'
+
+if you have your Trigger5 in folder named MyTriggers, then call it like following code:
+
+    #CALL "MyTriggers:Trigger5"
