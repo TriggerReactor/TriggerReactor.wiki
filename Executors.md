@@ -13,7 +13,7 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 |#CMDOP|[String]|Enforce the current player to execute command ignoring permissions|#CMDOP "spawn"|
 ||[String, Boolean]|    and also append arguments|#CMDOP "spawn" true|
 |#CMDCON|[String]|Execute the command on console|#CMDCON "op "+player.getName()|
-||[String, Boolean]|    and also append arguments|#CMDCON "op " true|
+||[String, Boolean]|    and also append arguments|#CMDCON "op" true|
 |#LOG|[String, String, ...]|Send message to console|#LOG "Hi from "+player.getName()|
 ||||#LOG "Hi from "+player.getName()|
 |#MESSAGE|[String, String, ...]|Send message to current player|#MESSAGE "Hi "+player.getName()|
