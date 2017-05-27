@@ -24,3 +24,15 @@ if you see a message something like
 you are all good!
 
 click on the block to see if it sends HI to yourself
+
+## Editing Click Trigger (coming soon!)
+
+## Deleting Click Trigger
+
+To delete a Click Trigger, hold BONE on your main hand, and left click where the Click Trigger is set.
+
+if you see a message
+
+    A trigger has deleted.
+
+then it's successfully deleted.
