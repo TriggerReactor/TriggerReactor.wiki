@@ -89,3 +89,13 @@ To delete lore
 To reset lore
 
     /trg misc lore set 0 &7New lore!
+
+### Color
+
+You might wonder why the color is not shown but the & sign and color code
+
+the reason is because it will not change it to color code unless you put them into Inventory Trigger
+
+this is because adding color code right into the item is troublesome when it comes to save them into yml file.
+
+some UTF-8 symbols doesn't work with text editors, and minecraft color code is one of them.
