@@ -6,6 +6,8 @@ If your project gets larger, it's always a good idea to put them in the folder t
 
 For example, if you have Named Trigger Trigger1, Trigger2, Trigger4, and Trigger6, create a folder named MyTriggers and move your triggers into them.
 
+**And don't forget to /reload after creating new folder or files!**
+
 ## Using Named Trigger
 
 Unlike other triggers, named trigger should be called from other triggers.
