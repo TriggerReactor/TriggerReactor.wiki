@@ -186,4 +186,4 @@ If it's folder inside the folder, then
 |worldname|String -- World name where player is currently at|
 |command|String -- it's the actual command string|
 |args0, args1, ...|String -- the arguments that the player have entered. |
-
+|argslength|Number -- number of argumenets|
