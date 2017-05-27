@@ -28,7 +28,7 @@ this can be a possible scenario. How the execution will go?
 
 First, the #MESSAGE executor will print HEY to the user
 
-Second, the current trigger will hand it's execution process to specified Trigger (Trigger1 in our example), and the specified Trigger will begin working. While the specified Trigger is working, current Trigger will wait for the specified Trigger to be end.
+Second, the current trigger will hand its execution process to specified Trigger (Trigger1 in our example), and the specified Trigger will begin working. While the specified Trigger is working, current Trigger will wait for the specified Trigger to be end.
 
 Third, when finally the execution of specified Trigger is done, it will hand the execution process back to the current Trigger, and now current Trigger can continue work on its own work. In our example, Done! will be printed.
 
