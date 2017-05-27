@@ -40,7 +40,7 @@ it will delete the icon at index 0
 
 ### Adding trigger to slot
 
-Now you probably populated your Inventory Trigger, it's time to add real functionality to the Inventory Trigger.
+Now you probably populated your Inventory Trigger; it's time to add real functionality to the Inventory Trigger.
 
 to do so, try following command:
 
