@@ -1,0 +1,38 @@
+## Creating new Walk Trigger
+
+As an example, type
+
+    /trg w #MESSAGE "boom"
+
+in game; you will see the message
+
+    Now click the block to set click trigger
+
+Then, just click the block that you want to make as Walk Trigger
+
+if you see a message something like
+
+    - - - - - - - - - -
+    Trigger: Walk
+    Block Type: ?
+    Location: ?@?,?,?
+    
+    Script:
+        #MESSAGE "boom"
+    - - - - - - - - - -
+
+you are all good now
+
+walk right above the block you've clicked and see if it really works!
+
+## Editing Walk Trigger (coming soon!)
+
+## Deleting Click Trigger
+
+To delete a Click Trigger, hold BONE on your main hand, and left click where the Click Trigger is set.
+
+if you see a message
+
+    A trigger has deleted.
+
+then it's successfully deleted.
