@@ -55,6 +55,9 @@ Executor.class, Bukkit.class, Location.class, ChatColor.class
 
 These are four pre-defined 'Class,' and player and other possible variables are the instance variable of the Bukkit Event.
 
+### From 0.1.3
+    new variable 'plugin' is added. This variable is the instance of TriggerReactor itself. 
+
 ### Using class that is not pre-defined
 
 For those of who never used Nashorn Javascript engine, using Java class in Javascript is quite easy. For example, if you want to instantiate ItemStack, you can do that like this
