@@ -18,7 +18,7 @@ You can check plugins/TriggerReactor/InventoryTrigger/ folder to see the followi
     plugins/TriggerReactor/InventoryTrigger/Test.yml
     plugins/TriggerReactor/InventoryTrigger/Test/
 
-# Adding icon
+### Adding icon
 
 Now you made your Inventory Trigger, you need to add the icon that will be shown to the users.
 
@@ -30,7 +30,7 @@ Notice that the index of Inventory starts from 0 not 1.
 
 When you are using /trg i Test item 0 command, you should be holding item that you want to add as an icon
 
-# Deleting icon
+### Deleting icon
 
 Simply, use the same command as add command, but this time, do not hold anything on your hand.
 
@@ -38,7 +38,7 @@ Simply, use the same command as add command, but this time, do not hold anything
 
 it will delete the icon at index 0
 
-# Adding trigger to slot
+### Adding trigger to slot
 
 Now you probably populated your Inventory Trigger, it's time to add real functionality to the Inventory Trigger.
 
@@ -56,7 +56,7 @@ or you can use Executor #GUI to open the inventory
 
     #GUI "Test"
 
-# Deleting slot trigger
+### Deleting slot trigger
 
 Simply, use following command
 
