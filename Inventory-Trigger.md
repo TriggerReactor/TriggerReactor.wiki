@@ -70,3 +70,22 @@ Use following command will delete the Inventory Trigger; this cannot be undone, 
 
     /trg i Test delete
 
+## Set custom title and lore for icons
+
+You can set title and lore using simple command provided by TriggerReactor
+
+To change title
+
+    /trg misc title &aMyTitle
+
+To add lore
+
+    /trg misc lore add &6Lore1
+
+To delete lore
+
+    /trg misc lore remove 0
+
+To reset lore
+
+    /trg misc lore set 0 &7New lore!
