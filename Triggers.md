@@ -6,7 +6,7 @@ These are the currently supported Triggers. (More might be added)
 |[Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)|Activates when a player walk on the trigger(location right above the trigger block)|
 |[Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)|Activates when a player use command|
 |[Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)|Activates when a player clicked the slot of custom Inventory|
-|[Area]()(Planned)|Activates when a player enter/exit the specified region|
+|[Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)|Activates when a player enter/exit the specified region|
 |[Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)|This trigger can be used only via #CALL executor. You can call other Named Trigger inside Named Trigger too; however, **don't ever call itself if you don't know what you are doing (infinite loop)**|
 
 # Variables
