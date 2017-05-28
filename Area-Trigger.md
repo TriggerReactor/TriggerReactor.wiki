@@ -1,0 +1,53 @@
+## Creating new Area Trigger
+
+### Selecting region
+
+In order to create an Area Trigger, you first have to specify the region. (Planned: you can do this with WorldEdit selection)
+
+To do so, use the following command:
+
+    /trg a toggle
+
+This will change your selection mode, and now you can specify the region by clicking the two corners of the box diagonal to each other.
+
+Whenever you selected both corners, it will show the coordinates of corners by **smallest** and **largest**. **smallest** is the minimum value of two corners' x, y, z, and **largest** is maximum value of two corners' x, y, z.
+
+### Creating Area Trigger
+
+If you are satisfied with the selection, you can use following command to create a new Area Trigger:
+
+    /trg a MyAreaTrigger create
+
+### Adding trigger
+
+To add trigger, you have two choices: either upon **entering the area** or upon **leaving the area**.
+
+To set trigger for **entering the area**, use the following command:
+
+    /trg a MyAreaTrigger enter #MESSAGE "Welcome!"
+
+To set trigger for **leaving the area**, use the following command:
+
+    /trg a MyAreaTrigger exit #MESSAGE "Bye!"
+
+And just like other triggers, you can set up multiple lines of code if you want
+
+    /trg a MyAreaTrigger enter
+
+Or
+
+    /trg a MyAreaTrigger exit
+
+This will let you write multiple lines of code with script editing prompt
+
+## Editing Area Trigger
+
+Using same command explained in **Adding trigger** will override the previous codes.
+
+## Deleting Area Trigger
+
+Use following command will delete the Area Trigger:
+
+    /trg a MyAreaTrigger delete
+
+This cannot be undone; be careful!
