@@ -11,7 +11,7 @@ As an example, type
 
     /trg i Test create 90
 
-This will create an Inventory Trigger with capable of 90 slots. **The size should be always multiple of 90.**
+This will create an Inventory Trigger with capable of 90 slots. **The size should be always multiple of 9.**
 
 You can check plugins/TriggerReactor/InventoryTrigger/ folder to see the following two file/folder are created:
 
