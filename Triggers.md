@@ -124,7 +124,6 @@ If it's folder inside the folder, then
     #CALL "SomeFolder:FolderInFolder:NamedTriggerName"
 
 # List of Local Variables
-* Click Trigger
 
 **From version 0.1.6:**
   **functions in 'common' no longer have to be accessed via 'common' variable. For example,**
@@ -136,6 +135,8 @@ If it's folder inside the folder, then
 
     IF random(1) == 0
         ....
+
+* Click Trigger
 
 |Variables|Link|
 |:------|:------:|
