@@ -126,12 +126,13 @@ If it's folder inside the folder, then
 # List of Local Variables
 * Click Trigger
 
-From version 0.1.6:
-  functions in 'common' no longer have to be accessed via 'common' variable. For example,
+**From version 0.1.6:**
+  **functions in 'common' no longer have to be accessed via 'common' variable. For example,**
+
     IF common.random(1) == 0
         ....
 
-to
+**to**
 
     IF random(1) == 0
         ....
