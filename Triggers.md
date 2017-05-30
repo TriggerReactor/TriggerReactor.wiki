@@ -139,7 +139,7 @@ If it's folder inside the folder, then
 
 |Variables|Link|
 |:------|:------:|
-|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
+|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
 |vault|[IVaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/IVaultSupport.java)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 |name|String -- name of player|
@@ -183,7 +183,7 @@ If it's folder inside the folder, then
 
 |Variables|Link|
 |:------|:------:|
-|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
+|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
 |vault|[IVaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/IVaultSupport.java)|(https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 |name|String -- name of player|
@@ -206,7 +206,7 @@ If it's folder inside the folder, then
 
 |Variables|Link|
 |:------|:------:|
-|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
+|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
 |vault|[IVaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/IVaultSupport.java)|(https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 |name|String -- name of player|
