@@ -125,7 +125,7 @@ Like this, you have ability to access the methods. This applies to the other var
 
     #MESSAGE "Your level is "+player.getLevel()
 
-_The reason why you have to put 'player.' unlike previous example is that random() method is provided by TriggerReactor, so you omit the variable which variable you want to access._
+_The reason why you have to put 'player.' unlike previous example is that random() method is provided by TriggerReactor, so you can omit the variable. This only works for CommonFunctions_
 
 And of course, you can use those methods to do a lot of things like kicking the player. For example,
 
