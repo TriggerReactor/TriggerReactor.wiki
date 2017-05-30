@@ -126,6 +126,16 @@ If it's folder inside the folder, then
 # List of Local Variables
 * Click Trigger
 
+From version 0.1.6:
+  functions in 'common' no longer have to be accessed via 'common' variable. For example,
+    IF common.random(1) == 0
+        ....
+
+to
+
+    IF random(1) == 0
+        ....
+
 |Variables|Link|
 |:------|:------:|
 |common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
