@@ -109,19 +109,29 @@ if you want to set variables in game, use /trg vars command. You can save simple
     /trg vars Item items.test -- saving the item you are holding on the hand into global variable items.test
     /trg vars some.value 20.0 -- saving 20.0 into global variable some.value (this one has backward order. Be careful!)
 
-# Grouping Named Triggers
+# Using functions
 
-To make a large Trigger, it's not a wise idea to put every single code in one Trigger but separate them into multiple Triggers by their job to do. But if there are too much Triggers in one folder, it can be look messy and hard to find what you want. So, you can modulate them by put them into folders. For Named Trigger not inside the folder, you can simply call it using 
+In trigger reactor, you can directly access the methods. What are the methods? You can think it as sort of function. I'm pretty sure you have learnt about function in school, and it's almost the same concept. You have input, the method will process it, and it spits out output.
 
-    #CALL "NamedTriggerName"
+For example, we have a method called random() in [CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java), and this method will return some random value depends on the input
 
-but if you want to use the one inside the folder, it's
+lets say that you want to get a random number from 5 to 10. The you can use the random(Integer start, Integer end) function.
 
-    #CALL "SomeFolder:NamedTriggerName".
+    #MESSAGE "Random value is "+random(5, 11)
 
-If it's folder inside the folder, then 
+This will print out Random value is 5 or any random value among 5 and 10
 
-    #CALL "SomeFolder:FolderInFolder:NamedTriggerName"
+Like this, you have ability to access the methods. This applies to the other variable's methods as well. If you take a look at the [Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), you can find bunch of methods you can use. For example, if you want to get exp of player,
+
+    #MESSAGE "Your level is "+player.getLevel()
+
+_The reason why you have to put 'player.' unlike previous example is that random() method is provided by TriggerReactor, so you omit the variable which variable you want to access._
+
+And of course, you can use those methods to do a lot of things like kicking the player. For example,
+
+    player.kickPlayer("You are kicked!")
+
+This will kick the player.
 
 # List of Local Variables
 
