@@ -120,7 +120,7 @@ lets say that you want to get a random number from 5 to 10. The you can use the 
 
     #MESSAGE "Random value is "+random(5, 11)
 
-This will print out Random value is 5 or any random value among 5 and 10
+This will print out Random value is 5 or any random value among 5 to 10
 
 Like this, you have ability to access the methods. This applies to the other variable's methods as well. If you take a look at the [Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), you can find bunch of methods you can use. For example, if you want to get exp of player,
 
