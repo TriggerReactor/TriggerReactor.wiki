@@ -8,6 +8,7 @@ These are the currently supported Triggers. (More might be added)
 |[Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)|Activates when a player clicked the slot of custom Inventory|
 |[Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)|Activates when a player enter/exit the specified region|
 |[Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)|This trigger can be used only via #CALL executor. You can call other Named Trigger inside Named Trigger too; however, **don't ever call itself if you don't know what you are doing (infinite loop)**|
+|[Custom]()(planned)|Activates when a Bukkit related event occurs. PlayerJoinEvent for example.|
 
 # Variables
 
