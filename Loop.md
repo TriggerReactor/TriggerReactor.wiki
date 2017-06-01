@@ -79,7 +79,7 @@ For example,
         #BROADCAST "Hi everyone "+i
     ENDFOR
 
-This seems a little confusing set up, but it's quite easy. In FOR loop, you specify the variable where you want to save the each value of iteration. For the number left and right of ':', you specify the initial value to start with, and maximum limit of variable. So if our example run, variable i will start from 0, and it will eventually stop at 9. You might wonder why it's not 10; it's because we are specifying limit which is exclusive. if it were 5:10, then it will start from 5, and ends at 9. 
+This seems a little confusing set up, but it's quite easy. In FOR loop, you specify the variable where you want to save the each value of iteration. For the number left and right of ':', you specify the initial value to start with, and maximum limit of variable. So if our example run, variable i will start from 0, and it will eventually stops at 9. You might wonder why it's not 10; it's because we are specifying limit which is exclusive. if it were 5:10, then it will start from 5, and ends at 9. 
 
 As a result of running the example above, it will print like this:
 
