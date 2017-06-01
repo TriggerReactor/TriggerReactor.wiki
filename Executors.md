@@ -6,7 +6,7 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 |:------|:------|:------|:------|
 |#STOP|None|Immediately stop the trigger|#STOP|
 |#WAIT|[Number]|Hold on for specified [Number] seconds before next code execution|#WAIT 5|
-|||You cannot use this Executor in sync mode.||
+|||You **CANNOT USE** this Executor in sync mode.||
 |#COOLDOWN|[Number]|Let players to wait [Number] seconds until execute the trigger again|#COOLDOWN 10|
 |#BROADCAST|[String]|Broadcast message to all the players|#BROADCAST "Hello, World!"|
 |#CMD|[String]|Enforce the current player to execute command|#CMD "spawn"|
