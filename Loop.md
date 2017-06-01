@@ -1,4 +1,6 @@
-There is only one loop you can use with TriggerReactor, the WHILE loop.
+There is two loops you can use with TriggerReactor: the WHILE and FOR loop.
+
+## WHILE loop
 
 WHILE loop basically will execute the code between itself and ENDWHILE.
 
@@ -60,3 +62,43 @@ Inside the loop, I'm subtracting 1 from count and put it back into count. Which 
 Then, the rest of the codes will run, and finally, at the very last, it will meet the point where ENDWHILE is stated. At here, TriggerReactor will go back to the WHILE loop we first started with, and check the condition again. Because we just subtracted 1 from count, what will be inside the count now? it's 4. Easy right?
 
 Once again, codes inside the WHILE loop will run, and obviously subtracting 1 part will execute again. Then the value inside the count will be 3, and this keep goes on until when the condition count > 0 eventually become invalid. We can easily imagine this condition will be invalid whenever the 'count' variable hits 0. If that's the case, everything inside the WHILE loop will be ignored, and the next code will run.
+
+## FOR loop
+
+FOR loop basically will execute the code between itself and ENDFOR.
+
+Basic structure look like this
+
+    FOR <variable> = <iterator>
+        <your codes>
+    ENDFOR
+
+For example, 
+
+    FOR i = 0:10
+        #BROADCAST "Hi everyone "+i
+    ENDFOR
+
+This seems a little confusing set up, but it's quite easy. In FOR loop, you specify the variable where you want to save the each value of iteration. For the number left and right of ':', you specify the initial value to start with, and amount of times to execute the loop. So if our example run, variable i will start from 0, and it will eventually stop at 9. You might wonder why it's not 10; it's because we are specifying limit which is exclusive. if it were 5:10, then it will start from 5, and ends at 9. 
+
+As a result of running the example above, it will print like this:
+
+    Hi everyone 0
+    Hi everyone 1
+    ...
+    Hi everyone 8
+    Hi everyone 9
+
+Total of 10 times. (It's easier to count number of iteration this way as whenever you start with 0, the number next to ':' will specify how much times you want to execute the loop.)
+
+### Iterating array
+
+This is a big reason why FOR loop is introduced in TriggerReactor. If you use FOR loop, you can easily iterate through the values in the array.
+
+For example,
+
+    FOR p = getPlayers()
+        p.getInventory().addItem({"items.testItem"})
+    ENDFOR
+
+This will give item saved in global variable "items.testItem" to every player currently online. (getPlayers() will be soon added to CommonFunctions)
