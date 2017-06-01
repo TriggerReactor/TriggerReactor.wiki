@@ -6,6 +6,7 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 |:------|:------|:------|:------|
 |#STOP|None|Immediately stop the trigger|#STOP|
 |#WAIT|[Number]|Hold on for specified [Number] seconds before next code execution|#WAIT 5|
+|||You cannot use this Executor in sync mode.||
 |#COOLDOWN|[Number]|Let players to wait [Number] seconds until execute the trigger again|#COOLDOWN 10|
 |#BROADCAST|[String]|Broadcast message to all the players|#BROADCAST "Hello, World!"|
 |#CMD|[String]|Enforce the current player to execute command|#CMD "spawn"|
@@ -25,3 +26,5 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 |#CALL|[String]|Activate another trigger. **Only Named Trigger can be called.**|#CALL "somecommandtrigger"|
 ||[Location]|Same context is used(which means if it's a command trigger, then subsequent #CALL will be assumed as command trigger as well.|#CALL block.getLocation()|
 |#GUI|[String]|Open Inventory Trigger for specified name|#GUI "MainMenu"|
+|#CANCELEVENT|None|Cancel the event that has activated the Trigger.|#CANCELEVENT|
+|||This Executor is **ONLY** for sync mode.||
