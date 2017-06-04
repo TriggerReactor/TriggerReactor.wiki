@@ -25,7 +25,7 @@ Lets see a working example:
     y = loc.getBlockY()
     z = loc.getBlockZ()
     
-    #MESSAGE "움직이면 캔슬 됩니다."
+    #MESSAGE "Do not move!"
     count = 5
         
     WHILE count > 0
@@ -39,7 +39,7 @@ Lets see a working example:
         z2 = loc2.getBlockZ()
     
         IF x != x2 || y != y2 || z != z2
-            #MESSAGE "캔슬됨"
+            #MESSAGE "Teleport cancelled."
             #STOP
         ENDIF
     ENDWHILE
