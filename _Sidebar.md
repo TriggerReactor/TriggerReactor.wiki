@@ -2,15 +2,45 @@
 ## Beginners
 
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
+- Create a command trigger
+- Understanding how things really work
+  - Triggers and Executors
+    - Triggers
+    - Executors
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
+- Variables
+  - Local Variable
+    - Using Local Variable
+    - Creating local variable
+  - Global Variables
+    - Using Global Variable
+    - Creating Global Variable
+- Using functions
+- List of Local Variables
+  - Click Trigger
+  - Walk Trigger
+  - Command Trigger
+  - Inventory Trigger
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
+- Executors Provided by TriggerReactor
 ### 4. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
-
+- Creating an empty array
+- Storing data into array
+- Read data from array
 ## Intermediate
 
 ### 5. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
+- Conditions
+  - List of simple conditions
+- Logical Operators
+  - &&(AND) operator
+  - ||(OR) operator
 ### 6. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
+- IF ELSE statement
 ### 7. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
+- WHILE loop
+- FOR loop
+  - Iterating array
 
 ## Advanced
 
