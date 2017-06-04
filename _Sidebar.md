@@ -10,7 +10,7 @@
 
 ### 5. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 ### 6. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
-### 7. [Loop](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
+### 7. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
 
 ## Advanced
 
