@@ -175,7 +175,7 @@ This will kick the player.
 |vault|[IVaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/IVaultSupport.java)|(https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 |command|String -- it's the actual command string|
-|args0, args1, ...|String -- the arguments that the player have entered. |
+|args|Array -- the arguments that the player have entered. |
 |argslength|Number -- number of argumenets|
 
 * Inventory Trigger
