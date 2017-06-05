@@ -28,4 +28,4 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 |#GUI|[String]|Open Inventory Trigger for specified name|#GUI "MainMenu"|
 |#CANCELEVENT|None|Cancel the event that has activated the Trigger.|#CANCELEVENT|
 |||This Executor is **ONLY** for sync mode.||
-|#SERVER|[String]|Send player to specified server|#SERVER lobby|
+|#SERVER|[String]|Send player to specified server|#SERVER "lobby"|
