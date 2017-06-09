@@ -10,7 +10,7 @@ As an example, type
 
     /trg custom onJoin Greeting #BROADCAST "&aGreetings, &6"+player.getName()
 
-Then, whenever a player join the server, the broadcase Greetings, <playername> will be shown to everybody on the server.
+Then, whenever a player join the server, the broadcast Greetings, <playername> will be shown to everybody on the server.
 
 ## Deleting custom event
 
