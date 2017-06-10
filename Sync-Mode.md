@@ -1,4 +1,4 @@
-Since version 0.1.6, Sync Mode is introduced to Trigger Reactor. Because of the current design of the Trigger Reactor, every code execution was held in separated thread, not on the server thread. Because of that, Triggers had no way to 'Cancle' the event upon trigger activation. Sync Mode can solve this problem!
+Since version 0.1.6, Sync Mode is introduced to Trigger Reactor. Because of the current design of the Trigger Reactor, every code execution was held in separated thread, not on the server thread. Because of that, Triggers had no way to 'Cancel' the event upon trigger activation. Sync Mode can solve this problem!
 
 ## CANCELEVENT executor
 
