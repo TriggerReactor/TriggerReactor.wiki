@@ -41,7 +41,11 @@
 - WHILE loop
 - FOR loop
   - Iterating array
-
+### 8. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
+- CANCELEVENT executor
+- Setting Sync/Async Mode
+  - Area Trigger
+  - Custom Trigger
 ## Advanced
 
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
