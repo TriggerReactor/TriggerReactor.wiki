@@ -4,7 +4,7 @@ This is possible because Sync Mode will let the Trigger run in the server thread
 
 So be aware that Trigger that runs in Sync mode can drain your server thread's resource; therefore, it can lag the server if you don't code it carefully.
 
-All triggers are Asyn by default, so you need to manually change them into Sync mode if you want to cancel event. Or if you have another reason to use Sync mode(for example, if you want to direct access to Bukkit API such as spawning entity to the world), that's completely valid.
+All triggers are Async by default, so you need to manually change them into Sync mode if you want to cancel event. Or if you have another reason to use Sync mode(for example, if you want to direct access to Bukkit API such as spawning entity to the world), that's completely valid.
 
 ## Setting Sync/Async Mode
 
