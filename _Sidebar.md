@@ -44,8 +44,9 @@
 ### 8. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
-  - Area Trigger
   - Custom Trigger
+  - Area Trigger
+
 ## Advanced
 
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
