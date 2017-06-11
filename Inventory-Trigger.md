@@ -47,7 +47,7 @@ and so on.
 But you might wonder how three events are handled while having only one trigger; the answer is behind the multi-threading. You don't have to understand what 'multi-threading' is. What you have to know is that every time when a trigger is activated, they are translated into a 'task,' and that task is different than the other 'task' that has activated by another. For example, you may can click item in the 0 index of the inventory, and you click it again, then you have total of two 'tasks' running at the same time that does the exact same thing. They run concurrently! 
 
 ### Concurrency issue
-But most of time, I'm pretty sure that you don't want two exact same 'tasks' running at the same time. Imagine the following scenario. You have created an slot machine game with Inventory Trigger, and if people can activate the start button while the previous one is already running, then they eventually have no 'delay' between every game. That's why you need to stop this using local variable. Unlike other triggers, any local variables will be preserved for the 'inventory' until it is closed. For example:
+But most of time, I'm pretty sure that you don't want two exact same 'tasks' running at the same time. Imagine the following scenario: You have created a slot machine game with Inventory Trigger, and if people can activate the start button while the previous one is already running, then they eventually have no 'delay' between every game. That's why you need to stop this using local variable. Unlike other triggers, any local variables will be preserved for the 'inventory' until it is closed. For example:
 
     IF trigger == "click"
         IF slot == 0
