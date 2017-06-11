@@ -79,7 +79,7 @@ Basically, it stops the trigger right away if isRunning is set to true. Whenever
 
 There are a lot of variations to do it, so take your time to come up with the best solution!
 
-**Do not put infinite loop inside the trigger == "close" section. open or click section are safe to use infinite loop because the trigger will just stop when the inventory closes, but TriggerReactor cannot automatically stop the "close" section because it starts after the inventory closes. **
+**WARNING! Do not put infinite loop inside the trigger == "close" section. open or click section are safe to use infinite loop because the trigger will just stop when the inventory closes, but TriggerReactor cannot automatically stop the "close" section because it starts after the inventory closes.**
 
 But you are encouraged to put infinite loop inside the "open," so you can update the item, title, or lore real time. This can be useful if you want to implement animation for your inventory trigger. **But use #WAIT to give some interval is must! Without the #WAIT, it will be updated too fast, and it can suck up all the CPU usage.**
 
