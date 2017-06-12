@@ -5,7 +5,7 @@ These are the currently supported Triggers. (More might be added)
 |[Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)|Activates when a player click a block.|
 |[Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)|Activates when a player walk on the trigger(location right above the trigger block)|
 |[Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)|Activates when a player use command|
-|[Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)|Activates when a player clicked the slot of custom Inventory|
+|[Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)|Activates when GUI is opened, clicked, or closed|
 |[Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)|Activates when a player enter/exit the specified region|
 |[Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)|This trigger can be used only via #CALL executor. You can call other Named Trigger inside Named Trigger too; however, **don't ever call itself if you don't know what you are doing (infinite loop)**|
 |[Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)|Activates when a Bukkit related event occurs. PlayerJoinEvent for example.|
