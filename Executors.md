@@ -29,5 +29,6 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 |||This Executor is **ONLY** for sync mode.||
 |#SERVER|[String]|Send player to specified server|#SERVER "lobby"|
 |#GIVE|[ItemStack...]|Give item(s) to the current player.|#GIVE {"items.0"}|
+|#GIVE|||#GIVE arrayOfItems|
 |#SPAWN|[String]|Spawn entity at player's location. [EntityNames](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)|#SPAWN "CREEPER"|
 ||[Location, String]|Spawn entity at specified location. [EntityNames](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)|#SPAWN {"locations.creeperspawner"} "CREEPER"|
