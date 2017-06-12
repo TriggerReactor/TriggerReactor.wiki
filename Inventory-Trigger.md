@@ -8,7 +8,7 @@ rule. For setting size and icons of the inventory, you put those information in 
     plugins/TriggerReactor/InventoryTrigger/Test/...
 
 ### Since 0.1.8
-I feel sorry for people who made the inventory trigger following the structure of 0.1.7 and before; I highly doubt that the previous design of inventory trigger is so limited, so it loses a lot of potential to freely modifying the inventory and giving functionality. To solve this problem, I had to change the structure entirely. But I am pretty sure that the new design will give you more chance to deal with various GUI problems.
+I feel sorry for people who made the inventory trigger following the structure of 0.1.7 and before; I highly doubt that the previous design of inventory trigger is so limited; it loses a lot of potential to freely modifying the inventory and giving functionality. To solve this problem, I had to change the structure entirely. But I am pretty sure that the new design will give you more chance to deal with various GUI problems.
 
 In new design, you will have one .yml file which saves the Size of inventory, and pre-defined items for the inventory. Then, you have one flat file that has same name with .yml file; that is the actual code file. Unlike the previous design, you have to specify the slot number yourself and define the behaviors depends on the number of slot.
 
