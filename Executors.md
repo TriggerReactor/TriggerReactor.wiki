@@ -21,8 +21,8 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 ||||#LOG "Hi " player.getName()|
 |#TP|[Location]|Teleport the current player to the specified location|#TP {"test.locations.loc1"}|
 ||[Number, Number, Number]||#TP 30 120 40|
-|#SOUND|[Location, String, Number(volume), Number(pitch)]|Play a sound at given location. Can only be heard by player|#SOUND player.getLocation() "LEVEL_UP" 1.0 1.0|
-|#SOUNDALL|[Location, String, Number(volume), Number(pitch)]|Play a sound at given location. Anyone near the location can hear it|#SOUNDALL player.getLocation() "LEVEL_UP" 1.0 1.0|
+|#SOUND|[Location, String, Number(volume), Number(pitch)]|Play a sound at given location. Can only be heard by player. [SoundList](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)|#SOUND player.getLocation() "LEVEL_UP" 1.0 1.0|
+|#SOUNDALL|[Location, String, Number(volume), Number(pitch)]|Play a sound at given location. Anyone near the location can hear it. [SoundList](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)|#SOUNDALL player.getLocation() "LEVEL_UP" 1.0 1.0|
 |#CALL|[String]|Activate another trigger. **Only Named Trigger can be called.**|#CALL "somenamedtrigger"|
 |#GUI|[String]|Open Inventory Trigger for specified name|#GUI "MainMenu"|
 |#CANCELEVENT|None|Cancel the event that has activated the Trigger.|#CANCELEVENT|
