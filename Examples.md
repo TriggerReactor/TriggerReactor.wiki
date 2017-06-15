@@ -36,6 +36,7 @@
     ENDIF
 
 /강화
+
     //author: wez____@naver.com
     #MESSAGE getItemTitle(player.getItemInHand())
     IF getItemTitle(player.getItemInHand()) == "아이템이름"
