@@ -150,6 +150,8 @@ This will kick the player.
 
 * Work on Most Triggers
 
+|Variables|Link|
+|:------|:------:|
 |event|[Child of Event] -- Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)|
 |common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
 |vault|[VaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.java)|
