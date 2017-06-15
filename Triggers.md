@@ -115,7 +115,7 @@ if you want to set variables in game, use /trg vars command. You can save simple
 
 In trigger reactor, you can directly access the methods. What are the methods? You can think it as sort of function. I'm pretty sure you have learnt about function in school, and it's almost the same concept. You have input, the method will process it, and it spits out output.
 
-For example, we have a method called random() in [CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java), and this method will return some random value depends on the input
+For example, we have a method called random() in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.html), and this method will return some random value depends on the input
 
 lets say that you want to get a random number from 5 to 10. The you can use the random(Integer start, Integer end) function.
 
@@ -153,9 +153,9 @@ This will kick the player.
 |Variables|Link|
 |:------|:------:|
 |event|[Child of Event] -- Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)|
-|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
-|vault|[VaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.java)|
-|mcmmo|[McMmoSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/mcmmo/McMmoSupport.java)
+|common|[CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.html)|
+|vault|[VaultSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.html)|
+|mcmmo|[McMmoSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/mcmmo/McMmoSupport.html)
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 
 
