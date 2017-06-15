@@ -148,13 +148,19 @@ This will kick the player.
     IF random(1) == 0
         ....
 
+* Work on Most Triggers
+
+|event|[Child of Event] -- Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)|
+|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
+|vault|[VaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.java)|
+|mcmmo|[McMmoSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/mcmmo/McMmoSupport.java)
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
+
+
 * Click Trigger
 
 |Variables|Link|
 |:------|:------:|
-|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
-|vault|[VaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.java)|
-|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
 
@@ -162,9 +168,6 @@ This will kick the player.
 
 |Variables|Link|
 |:------|:------:|
-|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
-|vault|[VaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.java)|(https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
-|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 |from|[Location](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html)|
 |to|[Location](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html)|
 
@@ -172,20 +175,14 @@ This will kick the player.
 
 |Variables|Link|
 |:------|:------:|
-|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
-|vault|[VaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.java)|(https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
-|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 |command|String -- it's the actual command string|
-|args|Array -- the arguments that the player have entered. |
-|argslength|Number -- number of argumenets|
+|args|Array -- the arguments that the player have entered. args[0] for first argument, args[1] for second, ...|
+|argslength|Number -- number of argumenets. Equivalent to args.length|
 
 * Inventory Trigger
 
 |Variables|Link|
 |:------|:------:|
-|common|[CommonFunctions](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.java)|
-|vault|[VaultSupport](https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.java)|(https://github.com/wysohn/TriggerReactor/blob/master/src/main/java/io/github/wysohn/triggerreactor/core/wrapper/CommonFunctions.java)|
-|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 |inventory|[Inventory](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html)|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
 |slot|Number -- Clicked slot number|
