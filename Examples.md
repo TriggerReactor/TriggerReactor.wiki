@@ -27,7 +27,7 @@
 
 /철괴
 
-    IF common.takeItem(player, 265, 1)
+    IF takeItem(player, 265, 1)
         #SOUND player.getLocation() ENTITY_PLAYER_LEVELUP 1.0 1.0
         #CMDCON "econ add " player.getName() " 10"
         #MESSAGE "&a판매 성공!"
