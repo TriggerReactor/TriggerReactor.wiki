@@ -35,6 +35,7 @@
 - Logical Operators
   - &&(AND) operator
   - ||(OR) operator
+  - !(NOT) operator
 ### 6. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
 - IF ELSE statement
 ### 7. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
