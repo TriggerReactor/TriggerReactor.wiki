@@ -48,3 +48,9 @@ NOT operator simply flip the condition. For example, if it was valid condition a
 |:----:|:----:|
 |**Valid**|Invalid|
 |**Invalid**|Valid|
+
+## And Finally
+
+We have been using the term 'condition' here, but there is a formal name for them: **boolean**
+
+Simply think boolean as a variable type which can hold only 'true' and 'false.' And 'true' is equivalent to 'valid,' and 'false' is equivalent to 'invalid.'
