@@ -38,7 +38,7 @@ Unlike AND, OR can be useful if you want to see if at least one condition is val
 |**Invalid**|Valid|Invalid|
 
 
-### !(NOT) operator
+### !(NOT) operator (Added since 1.0.1)
 
 NOT operator simply flip the condition. For example, if it was valid condition and you NOT it, then it becomes invalid. Same thing happens for other way around. if it was invalid and you NOT it, it becomes valid.
 
