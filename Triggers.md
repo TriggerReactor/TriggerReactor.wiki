@@ -189,3 +189,8 @@ This will kick the player.
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
 |slot|Number -- Clicked slot number|
 |trigger|String -- indicates what event activated this trigger. (open, click, and close)|
+
+* Custom Trigger
+|Variables|Link|
+|:------|:------:|
+|requestedPermission|String -- the exact permission string that was requested with hasPermission()|
