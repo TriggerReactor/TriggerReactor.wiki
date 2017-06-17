@@ -1,0 +1,8 @@
+TriggerReactor has its own Events that Bukkit API doesn't provide. Since CustomTrigger now can hook any kind of events, these events can be hooked as well if you are willing to.
+
+## List of Custom Events
+
+|Event|Brief Desc|
+|:--:|:--:|
+|[PlayerBlockLocationEvent](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/event/PlayerBlockLocationEvent.html)|Fires when a player moves from one block to another block|
+|[PlayerPermissionCheckEvent](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/event/PlayerPermissionCheckEvent.html)|Fires when player checks for permission (specifically when hasPermission() was invoked).|
