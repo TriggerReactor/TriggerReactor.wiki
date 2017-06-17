@@ -57,6 +57,8 @@
 
 ### [Commands](https://github.com/wysohn/TriggerReactor/wiki/Commands)
 ### [Tools](https://github.com/wysohn/TriggerReactor/wiki/Tools)
+### [CustomEvents](https://github.com/wysohn/TriggerReactor/wiki/Custom-Event)
+- List of Custom Events
 
 # Examples
 
