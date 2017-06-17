@@ -170,8 +170,8 @@ This will kick the player.
 
 |Variables|Link|
 |:------|:------:|
-|from|[Location](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html)|
-|to|[Location](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Location.html)|
+|from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/location/SimpleLocation.html)|
+|to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/location/SimpleLocation.html)|
 
 * Command Trigger
 
