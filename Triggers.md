@@ -191,6 +191,7 @@ This will kick the player.
 |trigger|String -- indicates what event activated this trigger. (open, click, and close)|
 
 * Custom Trigger
+
 |Variables|Link|
 |:------|:------:|
 |requestedPermission|String -- the exact permission string that was requested with hasPermission()|
