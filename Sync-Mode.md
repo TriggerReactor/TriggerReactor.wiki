@@ -27,3 +27,15 @@ CANCELEVENT executor can be used when you are using sync mode. For example,
 this simple line of code will cancel the event.
 
 If it was an Area Trigger, and you have #CANCELEVENT in your Enter, player can leave the area but cannot enter the area because the movement event will be canceled.
+
+## Even More Simple Way to Think About
+
+Ok, I know that all this multi-threading or sync/async sounds like alien to you. If you feel that way, you can simply think this way.
+
+### If your trigger doesn't modify anything
+
+For example, if you hook PlayerTeleportEvent and want to cancel this event, you are clearly modifying the natural behavior of the game. So anything that does not change the natural behavior of game, and you think **your trigger only read** data, then you should set **sync mode to false.**
+
+### IF your trigger does modify anything
+
+For example, if you spawn a new Entity to the world, because it's not a natural spawn, it's modifying the natural behavior. Just like that, if you want to cancel movement of player by using #CANCELEVENT in the trigger, you are clearly **modifying the natural behavior of the game**. In these cases, you should set **sync mode to true.**
