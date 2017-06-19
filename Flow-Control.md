@@ -45,3 +45,17 @@ I'm keep inserting tab to organize the code, but it works without a problem rega
         ENDIF
         <outer if code>
     ENDIF
+
+### Null checking (Since 1.0.3)
+
+Sometimes, the variable you want to use can be 'null.' Simply saying, some variable is null means it doesn't exist at all. Obviously, if you try to access the value, functions, or even operations like +, -, *, /, etc. they will all fail. So how would you prevent console from spamming Null Accessing not allowed?
+
+    IF vault
+        vault.give(player, 10.0)
+    ENDIF
+
+it might seems weird as in Logic chapter, we've learn that only condition(true/false) can be used. So what is this? When IF statement look at the variable, it first checks if the variable actually exists. Then, if the variable doesn't exist, it will treat it as false. In the above example, it is quite useful as not all the API supports are available; they are only available when the plugin that API is supporting exists.
+
+So it's a good practice to use IF statement to see if the variable exists.
+
+When variable exists, TriggerReactor will check if the variable is boolean(true/false) first. If it is, it's same as we've learnt in Logic section. But if it's Object(something like Player, Location, etc. that are not boolean or number), it will be treated as true. Because the vault there is Object when it is available, we can safely assume that 'vault' is okay to use.
