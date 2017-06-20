@@ -62,3 +62,47 @@
         #MESSAGE "&7강화가 가능한 아이템이 아닙니다." 
         #STOP 
     ENDIF 
+
+InventoryTrigger
+
+    IF trigger == "open"
+        IF placeholder	
+            WHILE true
+                //sky
+                skyitem = inventory.getItem(0)
+                clearLore(skyitem)
+                addLore(skyitem, placeholder.parse(player, "&7상태&8: &6%pinger_isonline_127.0.0.1:25501%"))
+                addLore(skyitem, placeholder.parse(player, "&7접속자 수&8: &6%pinger_players_127.0.0.1:25501%"))
+                addLore(skyitem, placeholder.parse(player, "&7버전&8: &6%pinger_gameversion_127.0.0.1:25501%"))
+                inventory.setItem(0, skyitem)
+		
+                //war
+                waritem = inventory.getItem(2)
+                clearLore(waritem)
+                addLore(waritem, placeholder.parse(player, "&7상태&8: &6%pinger_isonline_127.0.0.1:25502%"))
+                addLore(waritem, placeholder.parse(player, "&7접속자 수&8: &6%pinger_players_127.0.0.1:25502%"))
+                addLore(waritem, placeholder.parse(player, "&7버전&8: &6%pinger_gameversion_127.0.0.1:25502%"))
+                inventory.setItem(2, waritem)
+		
+                #WAIT 5
+            ENDWHILE
+        ENDIF
+    ENDIF
+
+    IF trigger == "click"
+        IF isCoolddown
+            #STOP
+        ENDIF
+	
+        isCoolddown = true
+	
+        IF slot == 0
+            #SERVER "skyblock"
+        ENDIF
+        IF slot == 2
+            #SERVER "war"
+        ENDIF
+	
+        #WAIT 3
+        isCoolddown = false
+    ENDIF
