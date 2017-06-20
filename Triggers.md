@@ -155,7 +155,8 @@ This will kick the player.
 |event|[Child of Event] -- Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)|
 |common|[CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.html)|
 |vault|[VaultSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.html)|
-|mcmmo|[McMmoSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/mcmmo/McMmoSupport.html)
+|mcmmo|[McMmoSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/mcmmo/McMmoSupport.html)|
+|placeholder|[PlaceHolderSupport|(https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/placeholder/PlaceHolderSupport.html)
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 
 
