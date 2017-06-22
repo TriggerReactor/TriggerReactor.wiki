@@ -55,7 +55,7 @@
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
 ### [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
-  - Get Plugin
+  - Get Third Party Plugin
   - Get Eligibility
   - Use Plugin
 
