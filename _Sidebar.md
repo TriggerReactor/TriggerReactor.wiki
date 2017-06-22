@@ -56,8 +56,8 @@
 ### [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
   - Get Third Party Plugin
-  - Get Eligibility
-  - Use Plugin
+  - Check Eligibility
+  - Use the Plugin
 
 # Misc
 
