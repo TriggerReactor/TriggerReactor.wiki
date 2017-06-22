@@ -2,7 +2,7 @@ It's quite simple(?) to support third party plugin in Executors, but it wasn't s
 
 ## Check and Use.
 
-### Get Plugin
+### Get Third Party Plugin
 
 If you know exact name of the third party plugin's name, you can use following code to retrieve the Plugin object.
 
