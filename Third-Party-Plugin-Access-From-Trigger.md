@@ -8,8 +8,18 @@ If you know exact name of the third party plugin's name, you can use following c
 
 This will save factions plugin object into tt variable.
 
+But before actually using it, you need to check whether the tt is set or not.
+
+    IF tt
+        some actions with tt...
+    ENDIF
+
+the IF statement is capable of checking the eligibility of the variable.
+
 Then, to access the public methods, simply use .(dot) like always
 
-    tt.someMethod()
+    IF tt
+        tt.someMethod()
+    ENDIF
 
 The is quite limited as some plugins use static method to provide API support, but still, it's better than nothing.
