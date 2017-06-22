@@ -1,12 +1,16 @@
 It's quite simple(?) to support third party plugin in Executors, but it wasn't so easy in Trigger. Since 1.1.0, you can directly access third party plugins using plugin() function. I will teach you how it works.
 
-## Check if plugin is enabled.
+## Check and Use.
+
+### Get Plugin
 
 If you know exact name of the third party plugin's name, you can use following code to retrieve the Plugin object.
 
     tt = plugin("Factions")
 
 This will save factions plugin object into tt variable.
+
+### Check Eligibility
 
 But before actually using it, you need to check whether the tt is set or not.
 
@@ -15,6 +19,8 @@ But before actually using it, you need to check whether the tt is set or not.
     ENDIF
 
 the IF statement is capable of checking the eligibility of the variable.
+
+### Use Plugin
 
 Then, to access the public methods, simply use .(dot) like always
 
