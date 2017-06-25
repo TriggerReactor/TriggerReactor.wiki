@@ -159,6 +159,7 @@ This will kick the player.
 |placeholder|[PlaceHolderSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/placeholder/PlaceHolderSupport.html)|
 |factions|[FactionsSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/faction/FactionsSupport.html)|
 |coreprotect|[CoreprotectSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/coreprotect/CoreprotectSupport.html)|
+|protocollib|[ProtocolLibSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/protocollib/ProtocolLibSupport.html)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 
 
