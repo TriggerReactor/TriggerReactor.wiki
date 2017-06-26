@@ -193,3 +193,9 @@ This will kick the player.
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
 |slot|Number -- Clicked slot number|
 |trigger|String -- indicates what event activated this trigger. (open, click, and close)|
+
+* Repeat Trigger
+
+|Variables|Link|
+|:------|:------:|
+|trigger|String -- indicates what event activated this trigger. (init, repeat, and stop)|
