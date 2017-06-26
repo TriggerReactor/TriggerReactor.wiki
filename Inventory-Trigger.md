@@ -1,16 +1,7 @@
-### 0.1.7 and before
-In trigger reactor, Inventory Trigger will be saved in plugins/TriggerReactor/InventoryTrigger/ folder following this 
-rule. For setting size and icons of the inventory, you put those information in <trigger name>.yml file. And the actually Trigger codes will be placed inside the folder <trigger name>. For example, if you've created an Inventory Trigger named Test, then you will have Test.yml under InventoryTrigger folder, and a folder named Test under InventoryTrigger. Each file in the Inventory Trigger should be named for the index of slot. If it's slot 5 of Inventory Trigger, then the Trigger file should have name 5.
+In new design, you will have one .yml file which saves the Size of inventory, and pre-defined items for the inventory. Then, you have one flat file that has same name with .yml file; that is the actual code file. Unlike the previous design, you have to specify the slot number yourself and define the behaviors depends on the number of slot.
 
     plugins/TriggerReactor/InventoryTrigger/Test.yml
-    plugins/TriggerReactor/InventoryTrigger/Test/5
-    plugins/TriggerReactor/InventoryTrigger/Test/12
-    plugins/TriggerReactor/InventoryTrigger/Test/...
-
-### Since 0.1.8
-I feel sorry for people who made the inventory trigger following the structure of 0.1.7 and before; I highly doubt that the previous design of inventory trigger is so limited; it loses a lot of potential to freely modifying the inventory and giving functionality. To solve this problem, I had to change the structure entirely. But I am pretty sure that the new design will give you more chance to deal with various GUI problems.
-
-In new design, you will have one .yml file which saves the Size of inventory, and pre-defined items for the inventory. Then, you have one flat file that has same name with .yml file; that is the actual code file. Unlike the previous design, you have to specify the slot number yourself and define the behaviors depends on the number of slot.
+    plugins/TriggerReactor/InventoryTrigger/Test
 
 ## Creating new Inventory Trigger
 
