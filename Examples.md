@@ -107,6 +107,10 @@ InventoryTrigger
         isCoolddown = false
     ENDIF
 
+
+
+Interacting with MinigamesLib
+
     // 'targetPluginName' 
     // 'arenaName'
 
