@@ -36,7 +36,7 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 ## WORLD module
 
 |Executor|Arguments|Description|Usage|
-|:------|:------|:------|:------|
+|:------|:------|:------:|:------|
 |#WORLD:DOORCLOSE|[Location]|||
 |#WORLD:DOOROPEN|[Location]|||
 |#WORLD:DOORTOGGLE|[Location]|||
