@@ -106,3 +106,33 @@ InventoryTrigger
         #WAIT 3
         isCoolddown = false
     ENDIF
+
+    // 'targetPluginName' 
+    // 'arenaName'
+
+    // 'currentUsers'
+    // 'maxUsers'
+
+    pluginMiniGame = plugin("MinigamesLib")
+
+    IF pluginMiniGame
+        plugin = plugin(targetPluginName)
+	
+        IF plugin
+                pinstance = pluginMiniGame.getPluginInstance(plugin)
+		
+                IF pinstance
+                    arena = pinstance.getArenaByName(arenaName)
+			
+                    IF arena
+                        currentUsers = arena.getAllPlayers().size()
+                    ENDIF
+			
+                    arenaSetup = pinstance.arenaSetup
+			
+                IF arenaSetup
+                    maxUsers = arenaSetup.getPlayerCount(plugin, arenaName, true)
+                ENDIF
+            ENDIF
+        ENDIF
+    ENDIF
