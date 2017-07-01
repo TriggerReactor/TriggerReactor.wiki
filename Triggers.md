@@ -13,7 +13,7 @@ These are the currently supported Triggers. (More might be added)
 
 # Variables
 
-Variables are Simple storage where **data **can be stored. **data **is any kind of information. There are two types of variables in TriggerReactor: **local variable** and **global variable.**
+Variables are Simple storage where **data** can be stored. **data **is any kind of information. There are two types of variables in TriggerReactor: **local variable** and **global variable.**
 
 ## Local Variable
 
