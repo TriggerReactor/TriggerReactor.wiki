@@ -43,7 +43,7 @@ PlayerJoinEvent is one of the example of 'simple event name.' You can find more 
 
 For example
 
-    /trg custom PlayerJoinEvent Greeting Greeting #BROADCAST "&aGreetings, &6"+player.getName()
+    /trg custom PlayerJoinEvent Greeting #BROADCAST "&aGreetings, &6"+player.getName()
 
 ### Full Event Name
 
