@@ -153,13 +153,13 @@ This will kick the player.
 |Variables|Link|
 |:------|:------:|
 |event|[Child of Event] -- Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)|
-|**common**|[CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.html)|
-|vault|[VaultSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/vault/VaultSupport.html)|
-|mcmmo|[McMmoSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/mcmmo/McMmoSupport.html)|
-|placeholder|[PlaceHolderSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/placeholder/PlaceHolderSupport.html)|
-|factions|[FactionsSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/faction/FactionsSupport.html)|
-|coreprotect|[CoreprotectSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/coreprotect/CoreprotectSupport.html)|
-|protocollib|[ProtocolLibSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/api/protocollib/ProtocolLibSupport.html)|
+|**common**|[CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html)|
+|vault|[VaultSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/vault/VaultSupport.html)|
+|mcmmo|[McMmoSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/mcmmo/McMmoSupport.html)|
+|placeholder|[PlaceHolderSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/placeholder/PlaceHolderSupport.html)|
+|factions|[FactionsSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/faction/FactionsSupport.html)|
+|coreprotect|[CoreprotectSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/coreprotect/CoreprotectSupport.html)|
+|protocollib|[ProtocolLibSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/protocollib/ProtocolLibSupport.html)|
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 
 
@@ -174,8 +174,8 @@ This will kick the player.
 
 |Variables|Link|
 |:------|:------:|
-|from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/location/SimpleLocation.html)|
-|to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/location/SimpleLocation.html)|
+|from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
+|to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
 
 * Command Trigger
 
