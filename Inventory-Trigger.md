@@ -94,6 +94,14 @@ Simply, use the same command as add command, but this time, do not hold anything
 
 it will delete the icon at index 0
 
+## Editing Inventory Trigger
+
+Simply use
+
+    /trg i <name> edit
+
+Command.
+
 ## Deleting Inventory Trigger
 
 Use following command will delete the Inventory Trigger; this cannot be undone, so be careful!
