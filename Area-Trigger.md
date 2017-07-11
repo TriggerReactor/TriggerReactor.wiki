@@ -42,7 +42,7 @@ This will let you write multiple lines of code with script editing prompt
 
 ## Editing Area Trigger
 
-Using same command explained in **Adding trigger** will override the previous codes.
+Using same command explained in **Adding trigger** to open up the code editor.
 
 ## Deleting Area Trigger
 
