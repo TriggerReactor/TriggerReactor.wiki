@@ -12,7 +12,21 @@ As an example, type
 
 Then, whenever a player join the server, the broadcast Greetings, <playername> will be shown to everybody on the server.
 
-## Deleting custom event
+## Editing Custom Trigger
+
+use the following command to edit the trigger:
+
+    /trg custom <anything> <name>
+
+The anything part can be anything as the whole purpose of <anything> is to fulfill the number of arguments needed.
+
+For example:
+
+    /trg custom pewpew Greeting
+
+will open editor with Greeting's script on it.
+
+## Deleting Custom Trigger
 
 use the following command will delete the custom trigger
 
