@@ -25,7 +25,9 @@ you are all good!
 
 click on the block to see if it sends HI to yourself
 
-## Editing Click Trigger (coming soon!)
+## Editing Click Trigger
+
+you may edit the trigger by shift-right click on the ClickTrigger with a bone in your hand.
 
 ## Deleting Click Trigger
 
