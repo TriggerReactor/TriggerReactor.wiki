@@ -25,7 +25,9 @@ you are all good now
 
 walk right above the block you've clicked and see if it really works!
 
-## Editing Walk Trigger (coming soon!)
+## Editing Walk Trigger
+
+you may edit the trigger by shift-right click on the WalkTrigger with a bone in your hand.
 
 ## Deleting Click Trigger
 
