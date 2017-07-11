@@ -12,7 +12,21 @@ now type
 
 to see if it really works!
 
-## Editing Command Trigger(coming soon!)
+## Editing Command Trigger
+
+Simply retype the command you used to create the CommandTrigger.
+
+For example, if you typed 
+
+    /trg cmd test
+
+or 
+
+    /trg cmd test #MESSAGE "HI"
+
+Then you can edit it by
+
+    /trg cmd test
 
 ## Deleting Command Trigger
 
