@@ -18,7 +18,7 @@ use the following command to edit the trigger:
 
     /trg custom <anything> <name>
 
-The anything part can be anything as the whole purpose of <anything> is to fulfill the number of arguments needed.
+The anything part can be anything as the whole purpose of 'anything' is to fulfill the number of arguments needed.
 
 For example:
 
