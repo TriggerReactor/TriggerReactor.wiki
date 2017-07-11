@@ -67,6 +67,14 @@ However, if you have two values with same unit, they will add up to one value. F
 
 This will be add up to 170 seconds.
 
+## Editing Repeat Trigger
+
+Simply use the command you used for creating repeating trigger.
+
+For example
+
+    /trg r MyRepeat
+
 ## Start Automatically
 
 Usually, people who make the repetition want them to start automatically on server start up, and doing so is not too hard. Just use the following command:
