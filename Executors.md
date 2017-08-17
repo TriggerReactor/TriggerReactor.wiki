@@ -23,7 +23,7 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 ||[Number, Number, Number]||#TP 30 120 40|
 |#SOUND|[Location, String, Number(volume), Number(pitch)]|Play a sound at given location. Can only be heard by player. [SoundList](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)|#SOUND player.getLocation() "LEVEL_UP" 1.0 1.0|
 |#SOUNDALL|[Location, String, Number(volume), Number(pitch)]|Play a sound at given location. Anyone near the location can hear it. [SoundList](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)|#SOUNDALL player.getLocation() "LEVEL_UP" 1.0 1.0|
-|#CALL|[String]|Activate another trigger. **Only Named Trigger can be called.**|#CALL "somenamedtrigger"|
+|#CALL|[String, Boolean]|Activate another trigger. **Only Named Trigger can be called.** the second boolean parameter tells TriggerReactor that you want to execute the NamedTrigger Synchronously or not. Set it false will spawn a new thread that executes NamedTrigger concurrently.|#CALL "somenamedtrigger" false|
 |#GUI|[String]|Open Inventory Trigger for specified name|#GUI "MainMenu"|
 |#CANCELEVENT|None|Cancel the event that has activated the Trigger.|#CANCELEVENT|
 |||This Executor is **ONLY** for sync mode.||
