@@ -182,7 +182,7 @@ This will kick the player.
 |Variables|Link|
 |:------|:------:|
 |command|String -- it's the actual command string|
-|args|Array -- the arguments that the player have entered. args[0] for first argument, args[1] for second, ...|
+|args|Array(of String) -- the arguments that the player have entered. args[0] for first argument, args[1] for second, ...|
 |argslength|Number -- number of argumenets. Equivalent to args.length|
 
 * Inventory Trigger
