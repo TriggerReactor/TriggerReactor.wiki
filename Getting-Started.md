@@ -22,7 +22,7 @@ For example, if a player enter /test command, the server will receive it and wil
 
 ### Trigger
 
-Anyway, if an 'event' happens, TriggerReactor will look for an appropriate Trigger. If you have followed and have succeeded on the 'Create a command trigger' part, by now you will have a Command Trigger named 'test'. And obviously, if an user type /test command, your Command Trigger, 'test', will run. And trigger will execute one or more Executors depends on how you wrote them.
+Anyway, if an 'event' happens, TriggerReactor will look for an appropriate Trigger. If you have followed and have succeeded on the 'Create a command trigger' part, by now you will have a **Command _Trigger_** named '**test**'. And obviously, if an user type /test command, your **Command Trigger, 'test', will react to the event**. And trigger will execute codes including zero or more Executors.
 
 ### Executor
 
