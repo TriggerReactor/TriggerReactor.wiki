@@ -5,17 +5,12 @@
 - Create a command trigger
 - Understanding how things really work
   - Triggers and Executors
-    - Triggers
-    - Executors
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 - Variables
   - Local Variable
-    - Using Local Variable
-    - Creating local variable
   - Global Variables
-    - Using Global Variable
-    - Creating Global Variable
 - Using functions
+  - Handling Enum
 - List of Local Variables
   - Click Trigger
   - Walk Trigger
