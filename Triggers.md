@@ -91,12 +91,6 @@ You will need to use assignment operator which is '='.
 
 For example, this code will create a new global variable if not exist. Though, if one already exists, it will be replaced with new value.
 
-~~#MESSAGE "Going to assign 20.0 into global variable x.y"~~
-
-~~{x.y} = 20.0~~
-
-~~#MESSAGE {x.y}~~
-
     #MESSAGE "Going to assign 20.0 into global variable x.y"
     {"x.y"} = 20.0
     #MESSAGE {"x.y"}
