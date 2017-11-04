@@ -7,7 +7,7 @@ In TriggerReactor, the codes are **read from left to right, and then top to butt
 
 How is this code going to be interpreted by TriggerReactor? Just like I said, it reads from left to right, and then top to buttom.
 
-**In the code above, we have two lines of code; the first line has one #MESSAGE executor, and we call these kind of language 'a statement.' A statement is just a code that contains one task at a time to be executed.**
+**In the code above, we have two lines of code; the first line has two #MESSAGE executors, separated by semicolon. We call these kind of language 'a statement.' A statement is just a code that contains one task at a time to be executed.**
 
 ### Separating Statement
 
