@@ -17,7 +17,7 @@ In the above code example, the first line terminate one statement with semicolon
 
     #MESSAGE "hi" #MESSAGE "hi2"
 
-Trigger reactor will process them as one statement, and it will cause error. Unlike we can simply distinguishing those two statements, TriggerReactor will simply process that the statement as whole, and as a result, instead of two separated statements, it becomes on #MESSAGE execution with three arguments passed. 
+Trigger reactor will process them as one statement, and it will cause error. Unlike we can simply distinguishing those two statements, TriggerReactor will simply process that the statement as whole, and as a result, instead of two separated statements, it becomes one #MESSAGE executor with three arguments passed. 
 
     //executor arg1 executor arg1 -- This is when semicolon or enter is used correctly
     #MESSAGE "hi"; #MESSAGE "hi2"
