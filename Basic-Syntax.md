@@ -11,7 +11,7 @@ How is this code going to be interpreted by TriggerReactor? Just like I said, it
 
 ### Separating Statement
 
-**So how TriggerReactor knows which statement is separate from which statement? To notify that, you have to use Either 'enter' or ';(semicolon)' at the end of your statement.**
+**So how TriggerReactor knows which statement is separate from which statement? To notify that, you have to use either 'enter' or ';(semicolon)' at the end of your statement.**
 
 In the above code example, the first line terminate one statement with semicolon; therefore, TriggerReactor can cut ont statement, #MESSAGE "hi", so that the following code, #MESSAGE "hi2", can be separated by the prior statement. If you were missing the semicolon
 
