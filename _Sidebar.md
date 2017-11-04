@@ -6,6 +6,9 @@
 - Understanding how things really work
   - Triggers and Executors
 ### 2. [Basic Syntax]()
+- Left to Right and Top to Buttom
+  - Separating Statement
+- Comments
 ### 3. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 - Variables
   - Local Variable
