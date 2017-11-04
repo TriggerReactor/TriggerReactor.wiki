@@ -5,7 +5,8 @@
 - Create a command trigger
 - Understanding how things really work
   - Triggers and Executors
-### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
+### 2. [Basic Syntax]()
+### 3. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 - Variables
   - Local Variable
   - Global Variables
@@ -16,15 +17,15 @@
   - Walk Trigger
   - Command Trigger
   - Inventory Trigger
-### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
+### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
-### 4. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
+### 5. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
 - Storing data into array
 - Read data from array
 ## Intermediate
 
-### 5. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
+### 6. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Conditions
   - List of simple conditions
 - Logical Operators
@@ -32,14 +33,14 @@
   - ||(OR) operator
   - !(NOT) operator
 - And Finally
-### 6. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
+### 7. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
 - IF ELSE statement
   - Null checking
-### 7. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
+### 8. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
 - WHILE loop
 - FOR loop
   - Iterating array
-### 8. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
+### 9. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
