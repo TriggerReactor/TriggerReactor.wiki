@@ -37,4 +37,4 @@ Even though I already used them in example, the comments are useful tool when yo
 
 The first comment is the **'double slash' comment**. The double slash comment can be used when you want TriggerReactor to ignore the entire line next to it before the next line. In example, the first code will be ignore as the double slash is commenting the code next to it. Next line will be not affected.
 
-Another comment is **using /* */.** Unline the double slash comment, this comment can be used when you want to specify the region of codes you want to ignore. In the example, the third line starts with /* comment, and at the forth line, */ is closing the comment section. Therefore, the code between /* and */ will be all treated as comment, and it will be ignored by interpreter.
+Another comment is **using '/\* \*/'.** Unline the double slash comment, this comment can be used when you want to specify the region of codes you want to ignore. In the example, the third line starts with /\* comment, and at the forth line, \*/ is closing the comment section. Therefore, the code between /\* and \*/ will be all treated as comment, and it will be ignored by interpreter.
