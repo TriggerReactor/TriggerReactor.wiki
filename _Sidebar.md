@@ -5,7 +5,7 @@
 - Create a command trigger
 - Understanding how things really work
   - Triggers and Executors
-### 2. [Basic Syntax]()
+### 2. [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax)
 - Left to Right and Top to Buttom
   - Separating Statement
 - Comments
