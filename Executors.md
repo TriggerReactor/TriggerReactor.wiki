@@ -2,8 +2,8 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 
 # Executors Provided by TriggerReactor
 
-|Executor|Arguments|Description|Usage|
-|:------|:------|:------|:------|
+|Executor|Arguments|Description|Usage|VT|Skript|
+|:------|:------|:------|:------|:------|:------|
 |#STOP|None|Immediately stop the trigger|#STOP|
 |#WAIT|[Number]|Hold on for specified [Number] seconds before next code execution|#WAIT 5|
 |||You **CANNOT USE** this Executor in sync mode.||
