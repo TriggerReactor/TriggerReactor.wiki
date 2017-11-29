@@ -89,7 +89,7 @@ Using following command can toggle between Start/Stop status
 
     /trg r MyRepeat toggle
 
-This will completely shutting down or flesh start the repetition task; this means "init" and "stop" will be used alongside the "repeat"
+This will completely shutting down or fresh start the repetition task; this means "init" and "stop" will be used alongside the "repeat"
 
 ## Pause/Un-pause Repeat Trigger
 
