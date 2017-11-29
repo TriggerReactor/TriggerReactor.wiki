@@ -46,7 +46,7 @@ If you want the Named Trigger to be running concurrently, you may add an additio
 
 This code will spawn a new task that will be running concurrently besides the Trigger that just started the MyTrigger1.
 
-**But in this case, the variables will be 'copied' to the Named Trigger, and will not be shared with the caller Trigger. **
+**But in this case, the variables will be \'copied\' to the Named Trigger, and will not be shared with the caller Trigger.**
 
 ### Calling trigger that is in the folder
 
