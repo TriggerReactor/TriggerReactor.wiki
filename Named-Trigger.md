@@ -34,6 +34,20 @@ Second, the current trigger will hand its execution process to specified Trigger
 
 Third, when finally the execution of specified Trigger is done, it will hand the execution process back to the current Trigger, and now current Trigger can continue work on its own work. In our example, Done! will be printed.
 
+### Variable sharing
+
+By default, Named Trigger shares the local variable with the caller Trigger. So any local variable in the caller Trigger can be used in the Named Trigger, and local variable created from Named Trigger can be used in the caller Trigger too.
+
+### Concurrency
+
+If you want the Named Trigger to be running concurrently, you may add an additional parameter to the #CALL executor. For example:
+
+    #CALL "MyTrigger1" false
+
+This code will spawn a new task that will be running concurrently besides the Trigger that just started the MyTrigger1.
+
+**But in this case, the variables will be 'copied' to the Named Trigger, and will not be shared with the caller Trigger. **
+
 ### Calling trigger that is in the folder
 
 Very simple. You just have to specified the path of Trigger using ':'
