@@ -28,7 +28,10 @@
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
 ## Intermediate
-### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+### 5. Variables
+- [Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Internal-Variables)
+- [Local Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
+- [Global Variables](https://github.com/wysohn/TriggerReactor/wiki/Global-Variables)
 ### 6. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### 7. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Conditions
