@@ -1,6 +1,9 @@
 # Plugin Description
-## Beginners
+
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions)
+### [Tools](https://github.com/wysohn/TriggerReactor/wiki/Tools)
+
+## Beginners
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
 - Create a command trigger
 - Understanding how things really work
@@ -62,7 +65,6 @@
 
 # Misc
 
-### [Tools](https://github.com/wysohn/TriggerReactor/wiki/Tools)
 ### [CustomEvents](https://github.com/wysohn/TriggerReactor/wiki/Custom-Event)
 - List of Custom Events
 
