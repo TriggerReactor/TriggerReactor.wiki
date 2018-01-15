@@ -20,16 +20,11 @@
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
-### 5. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
-- Creating an empty array
-- Storing data into array
-- Read data from array
 ## Intermediate
-
-### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
 - [List of Trigger Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/List-of-Trigger-Internal-Variables)
-### 7. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
-### 8. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
+### 6. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
+### 7. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Conditions
   - List of simple conditions
 - Logical Operators
@@ -37,9 +32,13 @@
   - ||(OR) operator
   - !(NOT) operator
 - And Finally
-### 9. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
+### 8. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
 - IF ELSE statement
   - Null checking
+### 9. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
+- Creating an empty array
+- Storing data into array
+- Read data from array
 ### 10. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
 - WHILE loop
 - FOR loop
