@@ -18,11 +18,13 @@
 - [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
+
+[List of Trigger Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/List-of-Trigger-Internal-Variables)
+
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
 ## Intermediate
 ### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
-- [List of Trigger Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/List-of-Trigger-Internal-Variables)
 ### 6. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### 7. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Conditions
