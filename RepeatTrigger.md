@@ -1,3 +1,5 @@
+_**Repeat itself within specified interval**_
+
 Repeat Trigger is to repeat some tasks over specified interval. You can start/stop or pause/unpause it at any time in-game.
 
 ## Creating new Repeat Trigger
