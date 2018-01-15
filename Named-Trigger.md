@@ -1,3 +1,5 @@
+_**This trigger can be used only via #CALL executor. You can call other Named Trigger inside Named Trigger too; however, don't ever call itself if you don't know what you are doing (infinite loop)**_
+
 For Named Trigger, you do not have any commands to create it. Instead, you just have create an empty file and start coding from there. 
 
 ## Grouping Named Trigger
