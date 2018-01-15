@@ -1,5 +1,7 @@
 ## Creating new Area Trigger
 
+_**Activates when a player enter/exit the specified region**_
+
 ### Selecting region
 
 In order to create an Area Trigger, you first have to specify the region. (Planned: you can do this with WorldEdit selection)
