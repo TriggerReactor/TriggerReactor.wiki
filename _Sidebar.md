@@ -1,6 +1,6 @@
 # Plugin Description
 ## Beginners
-### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands)
+### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions)
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
 - Create a command trigger
 - Understanding how things really work
