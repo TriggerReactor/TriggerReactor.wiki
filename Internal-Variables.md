@@ -1,4 +1,4 @@
-# List of Local Variables
+# Internal Variables
 
 * Work on Most Triggers
 
