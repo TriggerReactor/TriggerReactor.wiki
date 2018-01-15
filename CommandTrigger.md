@@ -1,5 +1,5 @@
 ## Creating new Command Trigger
-
+_**Activates when a player use command**_
 As an example, type
 
     /trg cmd hi #MESSAGE "Hello "+player.getName()
