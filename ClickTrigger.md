@@ -1,5 +1,7 @@
 ## Creating new Click Trigger
 
+_**Activates when a player click a block.**_
+
 As an example, type
 
     /trg c #MESSAGE "HI"
