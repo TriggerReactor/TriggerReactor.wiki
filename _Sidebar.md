@@ -1,5 +1,6 @@
 # Plugin Description
 
+### [Home](https://github.com/wysohn/TriggerReactor/wiki)
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions)
 ### [Tools](https://github.com/wysohn/TriggerReactor/wiki/Tools)
 
