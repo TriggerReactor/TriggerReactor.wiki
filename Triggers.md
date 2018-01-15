@@ -143,17 +143,6 @@ In this case, just like playSound(), TriggerReactor will first try to conver Str
 
 # List of Local Variables
 
-**From version 0.1.6:**
-  **functions in 'common' no longer have to be accessed via 'common' variable. For example,**
-
-    IF common.random(1) == 0
-        ....
-
-**to**
-
-    IF random(1) == 0
-        ....
-
 * Work on Most Triggers
 
 |Variables|Link|
