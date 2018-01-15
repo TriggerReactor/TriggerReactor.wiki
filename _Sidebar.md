@@ -9,7 +9,7 @@
 - Left to Right and Top to Buttom
   - Separating Statement
 - Comments
-### 3. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
+### 3. Triggers
 - [Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)
 - [Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)
 - [Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)
