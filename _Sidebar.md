@@ -23,8 +23,6 @@
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
 
-[List of Trigger Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/List-of-Trigger-Internal-Variables)
-
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
 ## Intermediate
