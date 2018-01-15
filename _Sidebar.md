@@ -26,9 +26,9 @@
 - Read data from array
 ## Intermediate
 
-### 6. [Variables]()
-- [List of Trigger Internal Variables]()
-### 7. [Functions]()
+### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+- [List of Trigger Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/List-of-Trigger-Internal-Variables)
+### 7. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### 8. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Conditions
   - List of simple conditions
