@@ -28,7 +28,9 @@
 - Read data from array
 ## Intermediate
 
-### 6. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
+### 6. [Variables]
+### 7. [Functions]
+### 8. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Conditions
   - List of simple conditions
 - Logical Operators
@@ -36,14 +38,14 @@
   - ||(OR) operator
   - !(NOT) operator
 - And Finally
-### 7. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
+### 9. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
 - IF ELSE statement
   - Null checking
-### 8. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
+### 10. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
 - WHILE loop
 - FOR loop
   - Iterating array
-### 9. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
+### 11. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
