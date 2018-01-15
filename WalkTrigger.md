@@ -1,5 +1,7 @@
 ## Creating new Walk Trigger
 
+_**Activates when a player walk on the trigger(location right above the trigger block)**_
+
 As an example, type
 
     /trg w #MESSAGE "boom"
