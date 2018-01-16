@@ -1,10 +1,6 @@
 # Local Variables
 
-Variables are Simple storage where **data** can be stored. **data** is any kind of information. There are three types of variables in TriggerReactor: **local variables**, **global variables**, and **internal variables**.
-
-## Local Variable
-
-When you think about **local variable**, you can imagine that **a small storage** that is placed **inside a box**. That means, you can access to this storage while you are in this box. The box here is the Trigger we make, and **any local variables in this trigger can be only used by this trigger**. Local variables **will be lost when the trigger execution ends** (This doesn't mean that the changes you made on the variables like 'player' will be gone! Just anything in this box called trigger will disappear).
+When you think about a **local variable**, you can imagine that **a small storage** that is placed **inside a box**. That means, you can access to this storage while you are in this box. The box here is the Trigger we make, and **any local variables in this trigger can be only used by this trigger**. Local variables **will be lost when the trigger execution ends** (This doesn't mean that the changes you made on the variables like 'player' will be gone! Just anything in this box called trigger will disappear).
 
 ### Creating local variable
 
@@ -26,7 +22,7 @@ This would output **2**, because 5 - 3 equals 2.
 
 ----------------
 
-Variable can also hold other data types, such as strings. Strings are just a fancy term for **text**.
+Variables can also hold other data types, such as strings. Strings are just a fancy term for **text**.
 
     temp3 = "text"
     #MESSAGE temp3
@@ -46,18 +42,19 @@ Some variables are used by bukkit. These are called internal variables. If we tr
 
 You are going to lose access to all the player information. So be careful not use any internal variables when creating local variables.
 
-### Using Local Variable.
+### Working with Variables
 
-When trigger first run, it will be initialized with some of the preprocessed data, and you can use them in your trigger. For example, most of the triggers have 'player' variable; this variable contains several information about the player who activated our trigger.
+You will come across cases where simply putting in a single variable will not be enough. You may need to work with multiple variables and data types in a single executor.
 
-For example, if you want to message how much health the user has:
+    age = 16
+    #MESSAGE "My age is " + age + "."
 
-    #MESSAGE "Your health is " + player.getHealth();
+This would output "My age is 16." The double quotes tell TR that it is a string and to output the text as is. If there are no double quotes, TR will know that it is a variable. The plus sign is the **concatenation operator**. This adds the strings and variables together so it will output the full sentence.
 
-Notice that, "Your health is", is surrounded by **double quote**, and player.getHealth() is not. Why is this? Consider the following below:
+    age = 16
+    year = 2018
+    #MESSAGE "My birthday was in the year of " + (year - age) + "."
 
-    #MESSAGE Your health is + player.getHealth();
+This would output "My birthday was in the year of 2002." If you are familiar with the order of operations, you should know that the subtraction within the brackets will be done first. After that, TR will parse the variables, then it will add the strings together.
 
-In this example, TriggerReactor will think that you are passing four variables: Your, health, is, and +player.getHealth(). Since none of these variables are defined it will start throwing errors. But if we quoted it correctly, it will first access the player variables, getHealth() function, and it will append the health of player next to "Your health is " string.
-
-If it was a Click Trigger, it will show _Your health is 20.0_ to the player who clicked the trigger. It's 20.0 because that's the health when a player has full health, but it can be different depends on how much health the player has.
+This is just the basics of variables. It is highly recommended you experiment and try out new things. Good luck!
