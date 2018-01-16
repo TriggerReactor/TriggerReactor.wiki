@@ -9,11 +9,7 @@
 - Create a command trigger
 - Understanding how things really work
   - Triggers and Executors
-### 2. [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax)
-- Left to Right and Top to Buttom
-  - Separating Statement
-- Comments
-### 3. Triggers
+### 2. Triggers
 - [Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)
 - [Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)
 - [Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)
@@ -22,14 +18,17 @@
 - [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
-
-### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
+### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
-## Intermediate
-### 5. Variables
+### 4. Variables
 - [Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Internal-Variables)
 - [Local Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
 - [Global Variables](https://github.com/wysohn/TriggerReactor/wiki/Global-Variables)
+### 5. [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax)
+- Left to Right and Top to Buttom
+  - Separating Statement
+- Comments
+## Intermediate
 ### 6. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### 7. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Conditions
