@@ -43,9 +43,8 @@ This is where things get a bit complex, but it is also where global variables re
 
     playeruuid = player.getUniqueID()
     {playeruuid + ".isActive"} = "true"
-    #MESSAGE {playeruuid + ".isActive"}
 
-This will output "true". Notice how we use the concatenation operator "+" to add variables and strings together within the global variable. If we opened **var.yml**:
+Notice how we use the concatenation operator "+" to add variables and strings together within the global variable. If we opened **var.yml**:
 
     85532811-ddf2-44b4-83d0-e8b5f2e2ac48:
       isActive: true
