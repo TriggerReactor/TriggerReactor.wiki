@@ -21,9 +21,10 @@
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
 ### 4. Variables
-- [Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Internal-Variables)
+- [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - [Local Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
 - [Global Variables](https://github.com/wysohn/TriggerReactor/wiki/Global-Variables)
+- [Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Internal-Variables)
 ### 5. [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax)
 - Left to Right and Top to Buttom
   - Separating Statement
