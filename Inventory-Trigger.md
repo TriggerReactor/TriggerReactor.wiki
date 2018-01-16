@@ -70,6 +70,8 @@ In this case, the start button in slot index 0 will start the FOR loop for 10 se
 
 Basically, it stops the trigger right away if isRunning is set to true. Whenever the FOR loop of previous 'task' is done, the isRunning will set back to false, so user can click the slot 0 button again.
 
+**This is possible because all the ''tasks'' share the variables together. So you can safely assume that the isRunning will be both shared between two ''tasks''**
+
 There are a lot of variations to do it, so take your time to come up with the best solution!
 
 **WARNING! Do not put infinite loop inside the trigger == "close" section. open or click section are safe to use infinite loop because the trigger will just stop when the inventory closes, but TriggerReactor cannot automatically stop the "close" section because it starts after the inventory closes.**
