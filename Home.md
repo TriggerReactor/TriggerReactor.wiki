@@ -2,9 +2,6 @@
 
 TriggerReactor is created to replace Variable Triggers. Variable Triggers had been so great that a lot of servers used it, but the author somewhat abandoned it for long time. I believe TriggerReactor can be a good replacement for Variable Triggers.
 
-* Spigot: https://www.spigotmc.org/resources/triggerreactor-script-for-everything.40987/
-* Development Builds: http://104.199.115.214:8080/job/TriggerReactor/
-
 ## Features
 * Multi-threading capability (No lagging guaranteed)
 * Similar syntax to VariableTriggers' grammar
@@ -21,3 +18,8 @@ Please join our discord if you need help, have suggestions, or just want to say 
 
 * English: https://discord.gg/Df8vgut
 * Korean: https://discord.gg/KubaFcd
+
+## Useful Links
+
+* Spigot: https://www.spigotmc.org/resources/triggerreactor-script-for-everything.40987/
+* Development Builds: http://104.199.115.214:8080/job/TriggerReactor/
