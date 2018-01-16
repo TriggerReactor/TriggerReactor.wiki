@@ -1,53 +1,55 @@
-## Global Variables
+# Global Variables
 
-It's not always so easy to gather information just using the provided local variables. So you can create **your own variable that can be shared among all triggers!** Then you will have to save **the data outside of this box**, and that's the whole purpose of global variable. _And these variables will be permanent unless you manually delete them._
+Global variables are very similar to local variables. The main differences is you can use them from anywhere in TR, and they will not disappear when your script is complete.
 
-### Using Global Variable
+## Creating Global Variables
 
-In fact, its usage is not so different than using local variables. Just **you need curly bracket ({ and }) around the variable name.** Unlike the dot(.) of local variable, the **dot in global variable** is not used as accessing the data inside the variable. Instead, it **represent the data tree representation in yaml file**. If you remember how config.yml looks like, they have tree like structure.
+### Global Variables Using Triggers
 
-For example
+The main way of creating global variables in by putting them inside your triggers. They are surrounded by curly brackets and are assigned the same as if it was a local variable.
+
+    {Plugin.Enabled} = "true"
+    #MESSAGE {"Plugin.Enabled"}
+
+This would output "true". Notice that we use double quotes inside the curly brackets. This is because global variables are **strings**.
+
+After running the script above, if you open up **var.yml** you will find the following:
 
     Plugin:
         Enabled: true
 
-In one string, we can represent it as **Plugin.Enabled**. So if you write {"Plugin.Enabled"} in TriggerReactor, it will try to acceess the value of Enable under the parent node Plugin inside the yaml file. _These variables can be found in the Plugin folder's vars.yml._
+This is how TR stores your global variables. It can be accessed from anywhere in TR. Notice how "Enabled" is a child node of "Parent". We use the "." operator to organize global variables in a yaml structure.
 
-So if you understand the yaml stuff, everything is quite simple. If you want to message something in vars.yml,
+### Global Variables Using Commands
 
-~~#MESSAGE {Plugin.Enabled}~~
+You can also create variable in game by using **/trg variables {name} {value}**. If you omit **{value}**, and just do **/trg variables {name}**, it will return the current value of the variable.
 
-is all you need to do. The Player will see 'true' message on the chat box.
+* **/trg variables Plugin.Enabled true** - This will create the same variable as above.
+* **/trg variables Plugin.Enabled** - This will return "true".
 
-**Starting from version 0.1.1:**
-**Global Variable id should now be String!**
+### Location and Item Variables
 
-    #MESSAGE {"Plugin.Enabled"}
+You can save item and location data into a variable by using the **/trg variables** command.
 
-**Because the id is String, you can append it like this**
+* **/trg vars Location locations.test** - This will save your current location into global variable locations.test
+* **/trg vars Item items.test** - This will save the item you are holding into global variable items.test
+* **/trg vars some.value 20.0** - This will save the number 20.0 into global variable some.value
 
-    #MESSAGE {"players."+player.getName()+".points"}
+Note that when setting Location and Item data, the syntax is actually in reverse! "Location" and "Item" come before the variable name. This is intentional.
 
-### Creating Global Variable
+## Concatenation within Variables
 
-There are two ways of creating global variable: either inside the trigger or inside the game.
+This is where things get a bit complex, but it is also where global variables really shine.
 
-* inside the trigger
+    playeruuid = player.getUniqueID()
+    {playeruuid + ".isActive"} = "true"
+    #MESSAGE {playeruuid + ".isActive"}
 
-You will need to use assignment operator which is '='.
+This will output "true". Notice how we use the concatenation operator "+" to add variables and strings together within the global variable. If we opened **var.yml**:
 
-For example, this code will create a new global variable if not exist. Though, if one already exists, it will be replaced with new value.
+    85532811-ddf2-44b4-83d0-e8b5f2e2ac48:
+      isActive: true
 
-    #MESSAGE "Going to assign 20.0 into global variable x.y"
-    {"x.y"} = 20.0
-    #MESSAGE {"x.y"}
+Using this method, we can give each user their own variable based on their uuid.
 
-yes, use **curly bracket** to notify TriggerReactor to know you want it as global variable.
-
-* In game
-
-if you want to set variables in game, use **/trg vars** command. You can save simple variables using /trg vars, but you can also save item or location.
-
-    /trg vars Location locations.test -- saving your current location into global variable locations.test
-    /trg vars Item items.test -- saving the item you are holding on the hand into global variable items.test
-    /trg vars some.value 20.0 -- saving 20.0 into global variable some.value (this one has backward order. Be careful!)
+This is just the basics of global variables. There is a near infinite amount of things that you can do with global variables.
