@@ -1,6 +1,6 @@
-## Left to Right and Top to Buttom
+## Left to Right and Top to Bottom
 
-In TriggerReactor, the codes are **read from left to right, and then top to buttom**.
+In TriggerReactor, the codes are **read from left to right, and then top to bottom**.
 
     #MESSAGE "hi"; #MESSAGE "hi2"
     #MESSAGE "hi3"
