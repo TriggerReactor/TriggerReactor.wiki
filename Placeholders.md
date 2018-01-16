@@ -4,9 +4,7 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 
 ### Player
 
-|Variable|Description|Type|Notes|
-|:------|:------|:------|:------|
-|\<PlayerName>|Delete the trigger at the location|String|
-|\<PlayerExp>|Paste the cut trigger|Number|
-
-## Accessing internal variables and methods
+|Variable|Type|
+|:------|:------|
+|\<PlayerName>|String|
+|\<PlayerExp>|Number|
