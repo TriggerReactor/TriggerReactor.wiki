@@ -1,4 +1,21 @@
 # Internal Variables
+### Using Internal Variables.
+
+When trigger first run, it will be initialized with some of the preprocessed data, and you can use them in your trigger. For example, most of the triggers have 'player' variable; this variable contains several information about the player who activated our trigger.
+
+For example, if you want to message how much health the user has:
+
+    #MESSAGE "Your health is " + player.getHealth();
+
+Notice that, "Your health is", is surrounded by **double quote**, and player.getHealth() is not. Why is this? Consider the following below:
+
+    #MESSAGE Your health is + player.getHealth();
+
+In this example, TriggerReactor will think that you are passing four variables: Your, health, is, and +player.getHealth(). Since none of these variables are defined it will start throwing errors. But if we quoted it correctly, it will first access the player variables, getHealth() function, and it will append the health of player next to "Your health is " string.
+
+If it was a Click Trigger, it will show _Your health is 20.0_ to the player who clicked the trigger. It's 20.0 because that's the health when a player has full health, but it can be different depends on how much health the player has.
+
+### List of Internal Variables
 
 * Work on Most Triggers
 
