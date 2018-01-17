@@ -16,7 +16,7 @@ Anyway, if an 'event' happens, TriggerReactor will look for an appropriate Trigg
 
 Now for Executor, it is one form of code that makes your life easier. Instead of lines of codes, some tasks can be simply done with Executors. You can find the list of Executors in the Executors section.
 
-For any Executors, it has form of #<executor name> <argument1> <argument2> <...> and so on. It may have no argument depends on what Executor you are using. For very basic, lets look at the #MESSAGE executor. #MESSAGE executor is the one that send message to the player who has activated the Trigger. So in most cases, #MESSAGE is valid. **Command Trigger* for example, it will be activated when a command is used right? And if we have this #MESSAGE Executor with argument "HI" is passed, the player will see the message **HI** when they used the command.
+For any Executors, it has form of #\<executor name> \<argument1> \<argument2> \<...> and so on. It may have no argument depends on what Executor you are using. For very basic, lets look at the #MESSAGE executor. #MESSAGE executor is the one that send message to the player who has activated the Trigger. So in most cases, #MESSAGE is valid. **Command Trigger* for example, it will be activated when a command is used right? And if we have this #MESSAGE Executor with argument "HI" is passed, the player will see the message **HI** when they used the command.
     
     #MESSAGE "HI"
 
