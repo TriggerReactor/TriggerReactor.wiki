@@ -60,7 +60,6 @@
 ## Advanced
 
 ### [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Internal-Variables)
-- Directly accessing java methods
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
 ### [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
