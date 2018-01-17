@@ -10,11 +10,15 @@ For example, if a player enter /test command, the server will receive it and wil
 
 ### Trigger
 
-Anyway, if an 'event' happens, TriggerReactor will look for an appropriate Trigger. If you have followed and have succeeded on the 'Create a command trigger' part, by now you will have a **Command _Trigger_** named '**test**'. And obviously, if an user type **/test** command, your **Command Trigger, 'test', will react to the event**. And trigger will execute codes including zero or more Executors.
+Anyway, if an 'event' happens, TriggerReactor will look for an appropriate Trigger. If you have created a **Command _Trigger_** named '**test**', when an user type **/test** command, your **Command Trigger, 'test', will react to the event**. And if trigger contains executor in the code, it will execute codes including zero or more Executors.
 
 ### Executor
 
-And if you remember, we have entered something like #MESSAGE "blahblah" at the end of the command. What is it? #<executor name> is the actual executor. When you call an executor, you can pass as much as parameters depends on the executor you are calling. For example, let's say we have one line of Trigger code like #MESSAGE "1" 2 "34", it will show 1234 to the user who entered /test command. MESSAGE executor can accept almost infinite number of arguments, and what it does is simply combine those arguments into one string and print it to the user who has triggered the Trigger. If you are familiar with both Bukkit API and javascript, you can take a look inside the Executor folder. If you are not, then you will have to depend on the documentation of each Executors.
+Now for Executor, it is one form of code that makes your life easier. Instead of lines of codes, some tasks can be simply done with Executors. You can find the list of Executors in the Executors section.
+
+For any Executors, it has form of #<executor name> <argument1> <argument2> <...> and so on. It may have no argument depends on what Executor you are using. For very basic, lets look at the #MESSAGE executor. #MESSAGE executor is the one that send message to the player who has activated the Trigger. So in most cases, #MESSAGE is valid. **Command Trigger* for example, it will be activated when a command is used right? And if we have this #MESSAGE Executor with argument "HI" is passed, the player will see the message **HI** when they used the command.
+    
+    #MESSAGE "HI"
 
 # How TR Interprets Your Scripts
 
