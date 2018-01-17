@@ -18,18 +18,7 @@ Anyway, if an 'event' happens, TriggerReactor will look for an appropriate Trigg
 
 And if you remember, we have entered something like #MESSAGE "blahblah" at the end of the command. What is it? #<executor name> is the actual executor. When you call an executor, you can pass as much as parameters depends on the executor you are calling. For example, let's say we have one line of Trigger code like #MESSAGE "1" 2 "34", it will show 1234 to the user who entered /test command. MESSAGE executor can accept almost infinite number of arguments, and what it does is simply combine those arguments into one string and print it to the user who has triggered the Trigger. If you are familiar with both Bukkit API and javascript, you can take a look inside the Executor folder. If you are not, then you will have to depend on the documentation of each Executors.
 
-# Create a command trigger
-
-to create a command trigger, use the following command:
-
-    /trg cmd test #MESSAGE "Hey, you entered 'test' command!"
-
-Then, try if /test command works!
-
-if it shows the message, Hey, you entered 'test' command!, then you are all good.
-
-
-Simple enough? Take some time to dig around.
+# How TR Interprets Your Scripts
 
 ## Left to Right and Top to Bottom
 
