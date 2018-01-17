@@ -1,4 +1,4 @@
-# Understanding how things really work
+# Getting Started
 
 ## Triggers and Executors
 
