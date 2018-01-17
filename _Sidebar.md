@@ -5,7 +5,7 @@
 ### [Tools](https://github.com/wysohn/TriggerReactor/wiki/Tools)
 
 ## Beginners
-### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
+### 1. [How Things Work](https://github.com/wysohn/TriggerReactor/wiki/How-Things-Work)
 - Create a command trigger
 - Understanding how things really work
   - Triggers and Executors
