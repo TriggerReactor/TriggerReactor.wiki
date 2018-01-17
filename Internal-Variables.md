@@ -15,7 +15,7 @@ In this example, TriggerReactor will think that you are passing four variables: 
 
 If it was a Click Trigger, it will show _Your health is 20.0_ to the player who clicked the trigger. It's 20.0 because that's the health when a player has full health, but it can be different depends on how much health the player has.
 
-### List of Internal Variables
+### List of Java Docs
 
 * Work on Most Triggers
 
