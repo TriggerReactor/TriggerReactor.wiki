@@ -25,13 +25,7 @@
 - Executors Provided by TriggerReactor
 ### 4. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
 - Local Variables
-  - Creating Local Variables
-  - Working with Variables
 - Global Variables
-  - Global Variables Using Triggers
-  - Global Variables Using Commands
-  - Location and Item Data
-  - Concatenation within Variables
 ### 5. [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax)
 - Left to Right and Top to Buttom
   - Separating Statement
