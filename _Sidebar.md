@@ -26,10 +26,6 @@
 ### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
 - Local Variables
 - Global Variables
-### 6. [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax)
-- Left to Right and Top to Buttom
-  - Separating Statement
-- Comments
 ## Intermediate
 ### 7. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### 8. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
