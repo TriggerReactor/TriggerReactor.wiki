@@ -9,7 +9,7 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 
 ### Player
 
-|Variable|Type|
+|Placeholder|Type|
 |:------|:------|
-|\<PlayerName>|String|
-|\<PlayerExp>|Number|
+|$PlayerName|String|
+|$PlayerExp|Number|
