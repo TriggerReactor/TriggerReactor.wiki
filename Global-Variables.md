@@ -8,7 +8,7 @@ Global variables are very similar to local variables. The main differences is yo
 
 The main way of creating global variables in by putting them inside your triggers. They are surrounded by curly brackets and are assigned the same as if it was a local variable.
 
-    {“Plugin.Enabled”} = "true"
+    {“Plugin.Enabled”} = true
     #MESSAGE {"Plugin.Enabled"}
 
 This would output "true". Notice that we use double quotes inside the curly brackets. This is because global variables are **strings**.
