@@ -41,7 +41,7 @@ Note that when setting Location and Item data, the syntax is actually in reverse
 This is where things get a bit complex, but it is also where global variables really shine.
 
     playeruuid = player.getUniqueID()
-    {playeruuid + ".isActive"} = "true"
+    {playeruuid + ".isActive"} = true
 
 Notice how we use the concatenation operator "+" to add variables and strings together within the global variable. If we opened **var.yml**:
 
