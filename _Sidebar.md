@@ -9,6 +9,9 @@
 - Create a command trigger
 - Understanding how things really work
   - Triggers and Executors
+### 2. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
+- Using Placeholder API
+- TR Placeholders
 ### 2. Triggers
 - [Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)
 - [Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)
@@ -20,11 +23,15 @@
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
-### 4. Variables
-- [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
-- [Local Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
-- [Global Variables](https://github.com/wysohn/TriggerReactor/wiki/Global-Variables)
-- [Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Internal-Variables)
+### 4. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
+- Local Variables
+  - Creating Local Variables
+  - Working with Variables
+- Global Variables
+  - Global Variables Using Triggers
+  - Global Variables Using Commands
+  - Location and Item Data
+  - Concatenation within Variables
 ### 5. [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax)
 - Left to Right and Top to Buttom
   - Separating Statement
@@ -58,6 +65,8 @@
 
 ## Advanced
 
+### [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Internal-Variables)
+- Directly accessing java methods
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
 ### [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
