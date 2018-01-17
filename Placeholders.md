@@ -11,5 +11,5 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 
 |Placeholder|Type|
 |:------|:------|
-|$PlayerName|String|
-|$PlayerExp|Number|
+|$PlayerName$|String|
+|$PlayerExp$|Number|
