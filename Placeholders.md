@@ -11,5 +11,17 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 
 |Placeholder|Type|
 |:------|:------|
-|$PlayerName$|String|
-|$PlayerExp$|Number|
+|$playername|String|
+|$playerprefix|String|
+|$playersuffix|String|
+|$helditemname|String|
+|$helditemdisplayname|String|
+|$helditemid|Number|
+|$playerloc|String|
+|$playerlocexact|String|
+|$issprinting|Boolean|
+|$issneaking|Boolean|
+|$health|Number|
+|$worldname|String|
+|$biome|String|
+|$gamemode|String|
