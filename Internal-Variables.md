@@ -1,5 +1,5 @@
-# Internal Variables
-### Using Internal Variables.
+# Access Methods
+### Reading Java Docs
 
 When trigger first run, it will be initialized with some of the preprocessed data, and you can use them in your trigger. For example, most of the triggers have 'player' variable; this variable contains several information about the player who activated our trigger.
 
