@@ -1,5 +1,3 @@
-For those of you who used Variable Triggers before, you might want to jump right into the main point, but I would like to explain it from the very basic stuff.
-
 # Understanding how things really work
 
 ## Triggers and Executors
