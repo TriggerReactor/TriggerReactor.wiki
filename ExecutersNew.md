@@ -1,8 +1,8 @@
 Executors are the command you can use in the trigger. #MESSAGE is one of the executors provided, and if you are willing to, you can create your own Executor as well. 
 
-## Common Executers
+## Common Executors
 
-This is a list of the executers you will use most often. Be careful when putting in arguments. 
+This is a list of the executors you will use most often. Be careful when putting in arguments. 
 
 Things to note:
 * **Strings have double quotes, while numbers, variables, and boolean do not.**
@@ -40,4 +40,33 @@ Sends a message to the player.
 ### #TP `#TP 100 60 100`
 Teleports the player to coordinates x, y, and x. You can also use a global variable in place of coordinates.
 
-### #SOUND `#SOUND player.getLocation() "LEVEL_UP"`
+### #SOUND `#SOUND player.getLocation() "LEVEL_UP" 1.0 1.0`
+Plays a sound to the player at the given location. The numbers after the sound name are volume, then pitch. 
+
+* [List of Sounds](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
+* **Volume:** Should be 0.0 to 1.0.
+* **Pitch:** Can be 0.5 to 2.0.
+
+### #SOUNDALL `#SOUNDALL player.getLocation() "LEVEL_UP" 1.0 1.0`
+Same as #SOUND, except all players can hear it. Volume is a bit different here. It can be higher than 1.0, but it will not increase in volume. Instead, it will start to increase the distance that players can hear the sound.
+
+### #CALL `#CALL "NamedTrigger"`
+Execute a named trigger. 
+* **Advanced Users:** By default, named triggers will run synchronously. To run concurrently: `#CALL "NamedTrigger" false`
+
+### #GUI `#GUI "MainMenu"`
+Opens an inventory trigger.
+
+### #CANCELEVENT `#CANCELEVENT`
+Cancel the event that has activated the trigger.
+
+### #SERVER `#SERVER "lobby"`
+For bungeecord setups. Sends the player to specified server.
+
+### #GIVE `#GIVE {"items.0"}`
+Gives an item to the player. The item must be saved as a global variable.
+
+### #SPAWN `#SPAWN "CREEPER"`
+Spawn an entity at the players location.
+* [List of Entities](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
+* You can use a global variable to set the location: `#SPAWN {"locations.creeperspawner"} "CREEPER"`
