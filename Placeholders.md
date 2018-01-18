@@ -10,6 +10,7 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |Placeholder|Type|
 |:------|:------|
 |$playername|String|
+|$playeruuid|String|
 |$helditemname|String|
 |$helditemdisplayname|String|
 |$helditemid|Number|
