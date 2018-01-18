@@ -12,8 +12,6 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |Placeholder|Type|
 |:------|:------|
 |$playername|String|
-|$playerprefix|String|
-|$playersuffix|String|
 |$helditemname|String|
 |$helditemdisplayname|String|
 |$helditemid|Number|
