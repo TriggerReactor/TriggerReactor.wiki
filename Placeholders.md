@@ -25,6 +25,8 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 
 ##Planned
 
+|Placeholder|Type|
+|:------|:------|
 |$food|Number|
 |$exp|Number|
 |$air|Number|
