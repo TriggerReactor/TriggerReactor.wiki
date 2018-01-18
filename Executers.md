@@ -1,6 +1,6 @@
 Executors are the command you can use in the trigger. #MESSAGE is one of the executors provided, and if you are willing to, you can create your own Executor as well. 
 
-## Common Executors
+# Common Executors
 
 This is a list of the executors you will use most often. Be careful when putting in arguments. 
 
