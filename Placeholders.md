@@ -30,3 +30,4 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |$food|Number|
 |$exp|Number|
 |$air|Number|
+|$isOp|Boolean|
