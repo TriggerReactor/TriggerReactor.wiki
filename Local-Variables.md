@@ -57,8 +57,6 @@ This would output "My age is 16." The double quotes tell TR that it is a string 
 
 This would output "My birthday was in the year of 2002." If you are familiar with the order of operations, you should know that the subtraction within the brackets will be done first. After that, TR will parse the variables, then it will add the strings together.
 
-This is just the basics of variables. It is highly recommended you experiment and try out new things. Good luck!
-
 ![Hopefully this image helps a little](https://wysohn.github.io/images/11221122.jpg)
 
 # Global Variables
@@ -112,5 +110,3 @@ Notice how we use the concatenation operator "+" to add variables and strings to
       isActive: true
 
 Using this method, we can give each user their own variable based on their uuid.
-
-This is just the basics of global variables. There is a near infinite amount of things that you can do with global variables.
