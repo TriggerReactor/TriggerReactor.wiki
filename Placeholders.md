@@ -22,3 +22,8 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |$worldname|String|
 |$biome|String|
 |$gamemode|String|
+
+##Planned
+|$food|Number|
+|$exp|Number|
+|$air|Number|
