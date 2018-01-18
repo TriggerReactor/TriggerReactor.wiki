@@ -23,7 +23,7 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |$biome|String|
 |$gamemode|String|
 
-##Planned
+## Planned
 
 |Placeholder|Type|
 |:------|:------|
