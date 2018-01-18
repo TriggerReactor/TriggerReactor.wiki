@@ -40,7 +40,7 @@ Some variables are used by bukkit. These are called internal variables. If we tr
 
     player = 5.0
 
-You are going to lose access to all the player information. So be careful not use any internal variables when creating local variables.
+You are going to lose access to all the player information within the trigger. So be careful not use any internal variables when creating local variables.
 
 ### Working with Variables
 
