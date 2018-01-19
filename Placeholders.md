@@ -22,17 +22,17 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |$worldname|String|
 |$biome|String|
 |$gamemode|String|
-
-## Planned
-
-|Placeholder|Type|
-|:------|:------|
 |$food|Number|
 |$exp|Number|
 |$air|Number|
 |$isop|boolean|
 |$isflying|boolean|
 |$haspermission:{String}|boolean|
+
+## Planned
+
+|Placeholder|Type|
+|:------|:------|
 |$server_name:{String}|boolean|
 |$server_motd:{String}|boolean|
 |$server_online_player:{String}|boolean|
