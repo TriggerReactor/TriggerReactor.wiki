@@ -1,5 +1,5 @@
 # Access Methods
-### List of Java Docs
+### List of Java Docs and Internal Variables
 
 * Work on Most Triggers
 
