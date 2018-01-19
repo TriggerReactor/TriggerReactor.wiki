@@ -8,7 +8,7 @@ TriggerReactor is created to replace Variable Triggers. Variable Triggers had be
 * Can create your own Executor(built-in commands) to expand more functionality (such as interacting with another plugins)
 * Dynamic variables
 * Can access third party plugin's API without a problem.
-* No predefined placeholders. You can directly access the objects. Instead of <playername>, player.getName() will do the magic for you. Or any other methods you can find in https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html
+* You can either choose to use placeholder or directly access the BukkitAPI. Instead of $playername, player.getName() will do the exact same thing for you. Or any other methods you can find in https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html
 * Commonly used plugins support. For example, you can use PlaceholderAPI by #MESSAGE placeholder.parse("Hi %player%), or use Vault by #MESSAGE "You have "+vault.balance(player), or any other plugins that is supported by plugin. If it's not predefined, you can use plugin("PluginName") to directly access the plugin you want to support.
 
 
