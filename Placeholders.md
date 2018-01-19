@@ -33,3 +33,7 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |$isop|boolean|
 |$isflying|boolean|
 |$haspermission:{String}|boolean|
+|$server_name:{String}|boolean|
+|$server_motd:{String}|boolean|
+|$server_online_player:{String}|boolean|
+|$server_max_player:{String}|boolean|
