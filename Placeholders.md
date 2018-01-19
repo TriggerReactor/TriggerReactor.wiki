@@ -32,3 +32,4 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |$air|Number|
 |$isop|boolean|
 |$isflying|boolean|
+|$haspermission:{String}|boolean|
