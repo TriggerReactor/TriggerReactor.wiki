@@ -7,27 +7,28 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 
 ### Player
 
-|Placeholder|Type|
-|:------|:------|
-|$playername|String|
-|$playeruuid|String|
-|$helditemname|String|
-|$helditemdisplayname|String|
-|$helditemid|Number|
-|$playerloc|String|
-|$playerlocexact|String|
-|$issprinting|Boolean|
-|$issneaking|Boolean|
-|$health|Number|
-|$worldname|String|
-|$biome|String|
-|$gamemode|String|
-|$food|Number|
-|$exp|Number|
-|$air|Number|
-|$isop|boolean|
-|$isflying|boolean|
-|$haspermission:{String}|boolean|
+|Placeholder|Type|Desc|
+|:------|:------||
+|$playername|String||
+|$playeruuid|String||
+|$helditemname|String||
+|$helditemdisplayname|String||
+|$helditemid|Number||
+|$playerloc|String||
+|$playerlocexact|String||
+|$issprinting|Boolean||
+|$issneaking|Boolean||
+|$health|Number||
+|$worldname|String||
+|$biome|String||
+|$gamemode|String||
+|$food|Number||
+|$exp|Number||
+|$air|Number||
+|$isop|boolean||
+|$isflying|boolean||
+|$haspermission:{String}|boolean||
+|$helditemlore:{Number}|String||
 
 ## Planned
 
