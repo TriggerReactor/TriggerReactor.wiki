@@ -79,6 +79,7 @@ Close the inventory which the player is currently watching.
 
 ### #MODIFYPLAYER `#MODIFYPLAYER "HEALTH" 10`
 Modify the current player.
+
 |Type|Value|Desc|
 |:------|:------|:------|
 |HEALTH|Number|20 is MAX heart for vanilla|
@@ -88,5 +89,5 @@ Modify the current player.
 |WALKSPEED|Number|0.2 is the default|
 |FLYSPEED|Number|0.1 is the default|
 |FLY|Boolean|true for enable; false for disable|
-|GAMEMODE|String|[GameMode](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/GameMode.html)|
+|GAMEMODE|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(may not work for old versions)|
 |MAXHEALTH|Number|Max health of player. Similar to HEALTH|
