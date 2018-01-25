@@ -70,3 +70,23 @@ Gives an item to the player. The item must be saved as a global variable.
 Spawn an entity at the players location.
 * [List of Entities](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
 * You can use a global variable to set the location: `#SPAWN {"locations.creeperspawner"} "CREEPER"`
+
+### #CLEARCHAT `#CLEARCHAT`
+Clear current player's chat. 
+
+### #CLOSEGUI `#CLOSEGUI`
+Close the inventory which the player is currently watching.
+
+### #MODIFYPLAYER `#MODIFYPLAYER "HEALTH" 10`
+Modify the current player.
+|Type|Value|Desc|
+|:------|:------|:------|
+|HEALTH|Number|20 is MAX heart for vanilla|
+|FOOD|Number|20 is MAX food for vanilla|
+|SATURATION|Number|not sure what it does|
+|EXP|Number|0.0 to 1.0. 1.0 is full bar|
+|WALKSPEED|Number|0.2 is the default|
+|FLYSPEED|Number|0.1 is the default|
+|FLY|Boolean|true for enable; false for disable|
+|GAMEMODE|String|[GameMode](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/GameMode.html)|
+|MAXHEALTH|Number|Max health of player. Similar to HEALTH|
