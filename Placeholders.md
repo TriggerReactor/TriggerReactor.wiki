@@ -8,7 +8,7 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 ### Player
 
 |Placeholder|Type|Desc|
-|:------|:------||
+|:------|:------|:------|
 |$playername|String||
 |$playeruuid|String||
 |$helditemname|String||
