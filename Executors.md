@@ -64,7 +64,10 @@ Cancel the event that has activated the trigger.
 For bungeecord setups. Sends the player to specified server.
 
 ### #GIVE `#GIVE {"items.0"}`
-Gives an item to the player. The item must be saved as a global variable.
+Gives an item to the player.
+* You can use item() function to create a new item instead. 
+    * `#GIVE item(1, 2)` - Give two stones
+    * `#GIVE item(1, 2, 3)` - Give two diorites
 
 ### #SPAWN `#SPAWN "CREEPER"`
 Spawn an entity at the players location.
