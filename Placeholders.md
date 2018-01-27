@@ -19,6 +19,10 @@ or
         #MESSAGE "hey you have permission"
     ENDIF
 
+But you should **be aware of the 'context' of what Event has activated the Trigger**. 
+
+For example, $playername can definitely work with ClickTrigger as it is obvious that the **current player is the player who clicked the trigger**, but if it is like custom trigger that hooks PluginReloadEvent, **there is no current player associated with the event**; therefore, $playername will be nothing but empty String. (or error if I didn't code it carefully)
+
 ### Player
 
 |Placeholder|Type|Desc|
