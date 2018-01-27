@@ -1,5 +1,9 @@
 # Commands and Permissions
 
+### Changes
+
+_/trg misc -> /trg item_
+
 ## Commands
 
 * **/trg walk {script}** - create a walk trigger
@@ -29,11 +33,11 @@
     * **/trg repeat {name} delete** - delete trigger
 * **/trg custom {event} {name} {script}** - create a custom trigger
 * **/trg synccustom {name}** - toggle sync/async mode of a custom trigger
-* **/trg misc** - show miscellaneous commands
-    * **/trg misc title {item title}** - change the title of held item
-    * **/trg misc lore add {lore)** - add lore to held item
-    * **/trg misc lore set {line} {lore}** - set lore at specified line
-    * **/trg misc lore remove {line}** - remove lore at specified line
+* **/trg item** - show item commands
+    * **/trg item title {item title}** - change the title of held item
+    * **/trg item lore add {lore)** - add lore to held item
+    * **/trg item lore set {line} {lore}** - set lore at specified line
+    * **/trg item lore remove {line}** - remove lore at specified line
 * **/trg variables {name} {value}** - sets value of a global variable. Omit value to retrieve the value.
 * **/trg run {script}** - run a basic script
 * **/trg delete {trigger/variable} {name}** - deletes a variable/trigger
