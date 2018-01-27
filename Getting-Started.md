@@ -22,7 +22,7 @@ For any Executors, it has form of #\<executor name> \<argument1> \<argument2> \<
 
 ## Placeholders
 
-And to aid you even more, Placeholder is added since version 1.4.0. Placeholders can be found in the Placeholder Section.
+And to aid you even more, Placeholder is added since version 1.4.0. Placeholders can be found in the Placeholders Section.
 
 Placeholders are just like the Executors; it simplifies the long and complex code into simple one. If you are familiar with the VariableTrigger, for example, $playername is equivalent to the <playername> of VariableTrigger.
 
