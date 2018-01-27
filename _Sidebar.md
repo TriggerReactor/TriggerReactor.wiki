@@ -6,9 +6,6 @@
 
 ## Beginners
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
-- Create a command trigger
-- Understanding how things really work
-  - Triggers and Executors
 ### 2. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
 - TR Placeholders
