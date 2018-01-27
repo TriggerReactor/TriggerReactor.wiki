@@ -71,7 +71,7 @@ For example
 
 ## Hook Third Party Plugins' Events
 
-**Since 1.0.0, you can hook any third party plugins' events without a problem. To do so, you need to provide full class name for the event.**
+**To do so, you need to provide full class name for the event.**
 
 If you look for Zrips' Jobs Reborn plugin's [JobsJoinEvent](https://github.com/Zrips/Jobs/blob/master/src/main/java/com/gamingmesh/jobs/api/JobsJoinEvent.java), it's in the **package com.gamingmesh.jobs.api**. So the full class name for JobsJoinEvent will be **com.gamingmesh.jobs.api.JobsJoinEvent**
 
