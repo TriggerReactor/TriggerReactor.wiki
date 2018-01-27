@@ -19,12 +19,6 @@ or
         #MESSAGE "hey you have permission"
     ENDIF
 
-But you should **be aware of the 'context' of what Event has activated the Trigger**. 
-
-For example, $playername can definitely work with ClickTrigger as it is obvious that the **current player is the player who clicked the trigger**, but if it is like custom trigger that hooks PluginReloadEvent, **there is no current player associated with the event**; therefore, $playername will be nothing but empty String. (or error if I didn't code it carefully)
-
-Plus, there is no guarantee if you are hooking the third party plugin's event. It really depends on how the original author of that plugin implemented the event. If it's like a custom event that doesn't inherit PlayerEvent, there are 99% of possibility that placeholders like $playername will not work.
-
 ### Player
 
 |Placeholder|Type|Desc|
@@ -58,3 +52,11 @@ Plus, there is no guarantee if you are hooking the third party plugin's event. I
 |$server_motd:{String}|boolean|
 |$server_online_player:{String}|boolean|
 |$server_max_player:{String}|boolean|
+
+# Remarks
+
+You should **be aware of the 'context' of what Event has activated the Trigger**. 
+
+For example, $playername can definitely work with ClickTrigger as it is obvious that the **current player is the player who clicked the trigger**, but if it is like custom trigger that hooks PluginReloadEvent, **there is no current player associated with the event**; therefore, $playername will be nothing but empty String. (or error if I didn't code it carefully)
+
+Plus, there is no guarantee if you are hooking the third party plugin's event. It really depends on how the original author of that plugin implemented the event. If it's like a custom event that doesn't inherit PlayerEvent, there are 99% of possibility that placeholders like $playername will not work.
