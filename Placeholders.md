@@ -1,9 +1,23 @@
 # Placeholders
 
-TR has placeholders for commonly used variables. For even more placeholders, install [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+## PlaceholderAPI
+
+TR supports placeholderAPI. [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 - #MESSAGE and #BROADCAST automatically parse the placeholder if PlaceHolderAPI is installed. (#MESSAGE "Hi %playername%")
 - You also can directly parse it using placeholder. placeholder.parse(Player, String) (#MESSAGE placehoder.parse(player, "Hi %playername%"))
+
+## TriggerReactor Placeholders
+
+These are the placeholder you can use (mostly)anywhere around the code. A good example can be
+
+    #MESSAGE $playername
+
+or
+
+    IF $haspermission:"some.permission"
+        #MESSAGE "hey you have permission"
+    ENDIF
 
 ### Player
 
@@ -14,6 +28,7 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |$helditemname|String||
 |$helditemdisplayname|String||
 |$helditemid|Number||
+|$helditemlore:{Number}|String||
 |$playerloc|String||
 |$playerlocexact|String||
 |$issprinting|Boolean||
@@ -28,7 +43,6 @@ TR has placeholders for commonly used variables. For even more placeholders, ins
 |$isop|boolean||
 |$isflying|boolean||
 |$haspermission:{String}|boolean||
-|$helditemlore:{Number}|String||
 
 ## Planned
 
