@@ -35,6 +35,10 @@ or
 |$issneaking|Boolean||
 |$health|Number||
 |$worldname|String||
+|$world|[World](https://jd.bukkit.org/org/bukkit/World.html)||
+|$x|Number||
+|$y|Number||
+|$z|Number||
 |$biome|String||
 |$gamemode|String||
 |$food|Number||
@@ -43,6 +47,7 @@ or
 |$isop|boolean||
 |$isflying|boolean||
 |$haspermission:{String}|boolean||
+|$money|Number||
 
 ## Planned
 
