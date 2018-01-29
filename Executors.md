@@ -94,3 +94,71 @@ Modify the current player.
 |FLY|Boolean|true for enable; false for disable|
 |GAMEMODE|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(may not work for old versions)|
 |MAXHEALTH|Number|Max health of player. Similar to HEALTH|
+
+### #LIGHTNING `#LIGHTNING $worldname 100 70 100`
+Strikes lightning at location
+
+### #EXPLOSION `#EXPLOSION $worldname 100 70 100`
+Creates explosion at location
+* You can use the following parameters
+    * power - the explosion power. 4.0 is the TNT explosion.
+        *`#LIGHTNING $worldname 100 70 100 4.0`
+    * fire - set it if you want to set up fire for explosion.
+        *`#LIGHTNING $worldname 100 70 100 4.0 true`
+
+### #TIME `#TIME $worldname 12000`
+Change the time of the world
+
+### #WEATHER `#WEATHER $world true`
+Set weather of the world. Set it true means the world will snow/rain.
+
+### #CLEARENTITY `#CLEARENTITY 5`
+Clear all entities around current player's radius.
+
+### #POTION `#POTION "LUCK" 100`
+Gives player a potion effect.
+
+* Potion duration should be set with ticks(20ticks = 1second)
+* You may specify the potion level
+    * #POTION "LUCK" 100 1
+        * Potion level starts from 0. For example, last parameter 1 is level 2 potion effect.
+
+### #KILL`#KILL`
+Kill current player immediately.
+
+* Only applies to the player who has health (Survival or Adventure)
+
+### #CLEARCHAT `#CLEARCHAT`
+Clear current player's chat.
+
+### #PERMISSION `#PERMISSION "my.permission"`
+Give permission to current player
+
+* Error will occur if Vault is not installed.
+* You may delete permission by giving negative sign in front of the permission.
+    * #PERMISSION "-my.permission"
+
+### #MONEY `#MONEY 100`
+Give money to the current player.
+
+* Error will occur if Vault is not installed.
+* You can give negative money to take money instead to give money.
+    * #MONEY -100
+
+### #VELOCITY `#VELOCITY 0 2 0`
+Set velocity of the current player.
+
+### #MODIFYHELDITEM`#MODIFYHELDITEM "TITLE" "ThisIsMyItem"`
+Modify the current item's information
+
+|Type|Value|Usage|
+|:------|:------|:------|
+|TITLE|String|#MODIFYHELDITEM "TITLE" "ThisIsMyItem"|
+|LORE|String, String, String, Number(optional)|#MODIFYHELDITEM "LORE" "ADD" "ThisIsMyItem" 4|
+|LORE|String, String, String, Number|#MODIFYHELDITEM "LORE" "SET" "ThisIsMyItem" 4|
+|LORE|String, String, Number|#MODIFYHELDITEM "LORE" "REMOVE" 4|
+
+* Remarks
+    * using LORE ADD with index out of the range will add the line to the end of item lore anyway.
+    * using LORE SET with index out of the range will fill the lore with empty string until the specified index.
+    * LORE DELETE silently fails if index is out of range.
