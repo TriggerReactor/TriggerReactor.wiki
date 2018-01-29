@@ -4,8 +4,10 @@
 
 TR supports placeholderAPI. [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
-- #MESSAGE and #BROADCAST automatically parse the placeholder if PlaceHolderAPI is installed. (#MESSAGE "Hi %playername%")
-- You also can directly parse it using placeholder. placeholder.parse(Player, String) (#MESSAGE placehoder.parse(player, "Hi %playername%"))
+- #MESSAGE and #BROADCAST automatically parse the placeholder if PlaceHolderAPI is installed. 
+    - #MESSAGE "Hi %playername%")
+- You also can directly parse it using placeholder. 
+    - placeholder.parse(Player, String) `#MESSAGE placehoder.parse(player, "Hi %playername%")`
 
 ## TriggerReactor Placeholders
 
