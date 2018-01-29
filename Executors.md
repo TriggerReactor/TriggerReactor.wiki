@@ -106,9 +106,9 @@ Strikes lightning at location
 Creates explosion at location
 * You can use the following parameters
     * power - the explosion power. 4.0 is the TNT explosion.
-        *`#LIGHTNING $worldname 100 70 100 4.0`
+        * `#LIGHTNING $worldname 100 70 100 4.0`
     * fire - set it if you want to set up fire for explosion.
-        *`#LIGHTNING $worldname 100 70 100 4.0 true`
+        * `#LIGHTNING $worldname 100 70 100 4.0 true`
 
 ### #TIME `#TIME $worldname 12000`
 Change the time of the world
