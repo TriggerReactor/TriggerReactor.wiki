@@ -64,6 +64,6 @@ or
 
 You should **be aware of the 'context' of what Event has activated the Trigger**. 
 
-For example, $playername can definitely work with ClickTrigger as it is obvious that the **current player is the player who clicked the trigger**, but if it is like custom trigger that hooks PluginReloadEvent, **there is no current player associated with the event** (well, player is not related to plugin reloading isn't it?); therefore, $playername will be nothing but empty String. (or error if I didn't code it carefully)
+For example, $playername can definitely work with ClickTrigger because of following reason; it is obvious that the **current player is the player who clicked the trigger**, but if it is like custom trigger that hooks PluginReloadEvent, **there is no current player associated with the event** (well, player is not related to plugin reloading isn't it?); therefore, $playername will be nothing but empty String. (or error if I didn't code it carefully)
 
 Plus, there is no guarantee if you are hooking the third party plugin's event. It really depends on how the original author of that plugin implemented the event. If it's like a custom event that doesn't inherit PlayerEvent, there are 99% of possibility that placeholders like $playername will not work.
