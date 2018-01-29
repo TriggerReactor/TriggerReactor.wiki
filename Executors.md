@@ -109,7 +109,7 @@ Creates explosion at location
 ### #TIME `#TIME $worldname 12000`
 Change the time of the world
 
-### #WEATHER `#WEATHER $world true`
+### #WEATHER `#WEATHER $worldname true`
 Set weather of the world. Set it true means the world will snow/rain.
 
 ### #CLEARENTITY `#CLEARENTITY 5`
