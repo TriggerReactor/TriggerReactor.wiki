@@ -62,6 +62,7 @@ Opens an inventory trigger.
 
 ### #CANCELEVENT `#CANCELEVENT`
 Cancel the event that has activated the trigger.
+* **Advanced Users:** This has no effect if your Trigger is running asynchronously. The event is already processed and out of your hand at the point if the Trigger is running asynchronously.
 
 ### #SERVER `#SERVER "lobby"`
 For bungeecord setups. Sends the player to specified server.
