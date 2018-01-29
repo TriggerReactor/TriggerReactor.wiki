@@ -38,7 +38,10 @@ Sends a message to console.
 Sends a message to the player.
 
 ### #TP `#TP 100 60 100`
-Teleports the player to coordinates x, y, and z. You can also use a global variable in place of coordinates.
+Teleports the player to coordinates x, y, and z. 
+
+* You can also use a global variable in place of coordinates.
+    * #TP {"some.place.to.tp"}
 
 ### #SOUND `#SOUND player.getLocation() "LEVEL_UP" 1.0 1.0`
 Plays a sound to the player at the given location. The numbers after the sound name are volume, then pitch. 
