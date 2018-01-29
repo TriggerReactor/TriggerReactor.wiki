@@ -8,7 +8,7 @@ Things to note:
 * **Strings have double quotes, while numbers, variables, and boolean do not.**
 
 ### #STOP `#STOP`
-Immediately stop the script. The Trigger will stop immediately, and next codes will not be interpreted.
+Immediately stop the script. The Trigger will stop immediately, and any next script will not be interpreted.
 
 ### #WAIT `#WAIT 5`
 Pause the script for a time in seconds.
