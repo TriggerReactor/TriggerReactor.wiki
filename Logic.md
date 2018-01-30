@@ -19,25 +19,25 @@ Boolean is special kind of data type, and it has only two values: **true** and *
 
 # Logical Operators
 
-Most of the time, you will need to check more than one condition at the same time. For example, you might want to check if player's X position is same as 5 and also Y position is same as 10. How to do that? Use logical operators. You have only two options: &&(AND) and ||(OR).
+Most of the time, you will need to check more than one logic at the same time. For example, you might want to check if player's X position is same as 5 and also Y position is same as 10. How to do that? Use logical operators. You have only two options: &&(AND) and ||(OR).
 
 ### &&(AND) operator
 
 AND operator checks the condition on its left and right, and will check if both left and right condition is valid. For example, X == 5 && Y == 10 will first check if X == 5 is valid, Y == 10 is valid, and check if both conditions are valid as well. The result is condition; Which means you can add up as much as possible AND operators. X == 5 && y == 10 && z == 20 && player.isSprining() ...
 
-|&&(AND)|Valid|Invalid|
+|&&(AND)|True|False|
 |:----:|:----:|:----:|
-|**Valid**|Valid|Invalid|
-|**Invalid**|Invalid|Invalid|
+|**True**|True|False|
+|**False**|False|False|
 
 ### ||(OR) operator
 
 Unlike AND, OR can be useful if you want to see if at least one condition is valid. For example, X == 5 || y == 10 || z == 20 will be valid if at least one of the three conditions is valid. So if X == 5 is invalid, y == 10 is invalid, and z == 20 is valid, then it's still valid.
 
-|\|\|(OR)|Valid|Invalid|
+|\|\|(OR)|True|False|
 |:----:|:----:|:----:|
-|**Valid**|Valid|Valid|
-|**Invalid**|Valid|Invalid|
+|**True**|True|True|
+|**False**|True|False|
 
 
 ### !(NOT) operator (Added since 1.0.1)
@@ -48,11 +48,18 @@ NOT operator simply flip the condition. For example, if it was valid condition a
 
 |!(NOT)||
 |:----:|:----:|
-|**Valid**|Invalid|
-|**Invalid**|Valid|
+|**True**|False|
+|**False**|True|
 
-## And Finally
+## Short Circuit
 
-We have been using the term 'condition' here, but there is a formal name for them: **boolean**
+Since TR 1.4.1, a new concept called 'short circuit' was added. To simply explain it, lets look at the example:
 
-Simply think boolean as a variable type which can hold only 'true' and 'false.' And 'true' is equivalent to 'valid,' and 'false' is equivalent to 'invalid.'
+    IF player != null && player.getName() == "wysohn"
+    ENDIF
+
+before TR 1.4.1, this logic failed because TR always evaluate both left and right operand to work on the Logical Operators. But because Short Circuit feature is added, above statement can work.
+
+Lets think about the case where player was null. The left comparison `player != null` is return false because the variable player is now **null**, and `!=` operator becomes **true** only when left operand and right operand are not the same. At this time, it's not the case as left is **null** and right operand is also a **null**; therefore, it becomes **false**.
+
+The thing is that, even before `&&` operator will work on `player.getName() == "wysohn"`, you already know that the result will be **false** regardless of the result of `player.getName() == "wysohn"`. In order for `&&` to evaluate into **true**, both operand must be **true**, but we already know the left operand is **false**. This is where the Short Circuit kicks in. Short Circuit checks to see if Logical Operation should be continued depends on the left operand. In our example, the left operand `player != null` became **false**, so TR will just evaluate the whole Logical Operation as **false**.
