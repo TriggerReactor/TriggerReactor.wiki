@@ -26,17 +26,16 @@
 ## Intermediate
 ### 7. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### 8. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
-- Conditions
-  - List of simple conditions
+- Boolean
+  - List of boolean operations
 - Logical Operators
   - &&(AND) operator
   - ||(OR) operator
   - !(NOT) operator
-- And Finally
+- Short circuit
 ### 9. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
 - IF ELSE statement
   - Null checking
-  - Short circuit
 ### 10. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
 - Storing data into array
