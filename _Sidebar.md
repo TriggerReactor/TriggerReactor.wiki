@@ -23,6 +23,7 @@
 ### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
 - Local Variables
 - Global Variables
+- Null
 ## Intermediate
 ### 7. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### 8. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
