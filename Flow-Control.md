@@ -46,7 +46,7 @@ I'm keep inserting tab to organize the code, but it works without a problem rega
         <outer if code>
     ENDIF
 
-### Null checking (Since 1.0.3)
+# Null checking (Since 1.0.3)
 
 Sometimes, the variable you want to use can be 'null.' Simply saying, some variable is null means it doesn't exist at all. Obviously, if you try to access the value, functions, or even operations like +, -, *, /, etc. they will all fail. So how would you prevent console from spamming Null Accessing not allowed?
 
