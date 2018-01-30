@@ -26,7 +26,7 @@
 - Null
 ## Intermediate
 ### 7. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
-### 8. [Logic(Condition)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
+### 8. [Logic(Boolean)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Boolean
   - List of boolean operations
 - Logical Operators
