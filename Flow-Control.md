@@ -59,3 +59,15 @@ it might seems weird as in Logic chapter, we've learn that only condition(true/f
 So it's a good practice to use IF statement to see if the variable exists.
 
 When variable exists, TriggerReactor will check if the variable is boolean(true/false) first. If it is, it's same as we've learnt in Logic section. But if it's Object(something like Player, Location, etc. that are not boolean or number), it will be treated as true. Because the vault there is Object when it is available, we can safely assume that 'vault' is okay to use.
+
+## Direct comparison
+
+Since TR 1.4.1, you can directly compare null value if you want to
+
+    IF value != null
+
+or
+
+    IF value
+
+will act as the same
