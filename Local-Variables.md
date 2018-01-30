@@ -112,3 +112,7 @@ Notice how we use the concatenation operator "+" to add variables and strings to
       isActive: true
 
 Using this method, we can give each user their own variable based on their uuid.
+
+# NULL
+
+null is special kind of value that indicates no existence. If the specified variable does not exist, it becomes **null**
