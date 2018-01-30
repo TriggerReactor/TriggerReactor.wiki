@@ -91,7 +91,7 @@ Modify the current player.
 |:------|:------|:------|
 |HEALTH|Number|20 is MAX heart for vanilla|
 |FOOD|Number|20 is MAX food for vanilla|
-|SATURATION|Number|not sure what it does|
+|SATURATION|Number|20 is MAX saturation for vanilla|
 |EXP|Number|0.0 to 1.0. 1.0 is full bar|
 |WALKSPEED|Number|0.2 is the default|
 |FLYSPEED|Number|0.1 is the default|
