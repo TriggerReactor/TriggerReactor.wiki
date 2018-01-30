@@ -37,7 +37,6 @@ or
 |$issneaking|Boolean||
 |$health|Number||
 |$worldname|String||
-|$world|[World](https://jd.bukkit.org/org/bukkit/World.html)||
 |$x|Number||
 |$y|Number||
 |$z|Number||
