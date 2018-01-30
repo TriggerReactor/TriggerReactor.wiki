@@ -8,14 +8,14 @@ Boolean is special kind of data type, and it has only two values: **true** and *
 
 |comparison|boolean|
 |:------|:------|
-|Number1 > Number2|if Number1 is bigger than Number2, this is **true**, otherwise **false**|
-|Number1 < Number2|if Number1 is smaller than Number2, this is **true**, otherwise **false**|
-|Number1 >= Number2|if Number1 is bigger or equal to Number2, this is **true**, otherwise **false**|
-|Number1 >= Number2|if Number1 is smaller or equal to Number2, this is **true**, otherwise **false**|
-|Number1 == Number2|if Number1 is same as Number2, this is **true**, otherwise **false**|
-|String1 == String2|if String1 is exact match of String2, this is **true**, otherwise **false**|
-|Number1 != Number2|if Number1 is not same Number2, this is **true**, otherwise **false**|
-|String1 != String2|if String1 is not exact match of String2, this is **true**, otherwise **false**|
+|num1 > num2|if num1 is bigger than num2, this is **true**, otherwise **false**|
+|num1 < Number2|if num1 is smaller than num2, this is **true**, otherwise **false**|
+|num1 >= Number2|if num1 is bigger or equal to num2, this is **true**, otherwise **false**|
+|num1 >= Number2|if num1 is smaller or equal to num2, this is **true**, otherwise **false**|
+|num1 == Number2|if num1 is same as num2, this is **true**, otherwise **false**|
+|string1 == string2|if string1 is exact match of string2, this is **true**, otherwise **false**|
+|num1 != Number2|if num1 is not same num2, this is **true**, otherwise **false**|
+|string1 != string2|if string1 is not exact match of string2, this is **true**, otherwise **false**|
 
 # Logical Operators
 
