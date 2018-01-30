@@ -25,8 +25,8 @@
 - Global Variables
 - Null
 ## Intermediate
-### 7. [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
-### 8. [Logic(Boolean)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
+
+### 6. [Logic(Boolean)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Boolean
   - List of boolean operations
 - Logical Operators
@@ -34,18 +34,18 @@
   - ||(OR) operator
   - !(NOT) operator
 - Short circuit
-### 9. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
+### 7. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
 - IF ELSE statement
   - Null checking
-### 10. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
+### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
 - Storing data into array
 - Read data from array
-### 11. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
+### 9. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
 - WHILE loop
 - FOR loop
   - Iterating array
-### 12. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
+### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
@@ -53,6 +53,7 @@
 
 ## Advanced
 
+### [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods)
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
 ### [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
