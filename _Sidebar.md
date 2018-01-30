@@ -36,6 +36,7 @@
 ### 9. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
 - IF ELSE statement
   - Null checking
+  - Short circuit
 ### 10. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
 - Storing data into array
