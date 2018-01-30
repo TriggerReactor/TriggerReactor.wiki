@@ -1,19 +1,21 @@
-# Conditions
+# Boolean
 
-The next topic will be about flow control and loop, but in order to understand them, you need to know how logic work. What logic is that, to simply put, some condition. For example, you can have such condition like 1 > 5. Is it a valid statement or invalid statement? Answer is invalid. Because 1 is definitely smaller than 5 right? This is the logic, and I will call this 'condition.'
+The next topic will be about flow control and loop, but in order to understand them, you need to know how logic work. What logic is that, to simply put, some condition. For example, you can have such condition like 1 > 5. Is it a valid statement or invalid statement? Answer is invalid. Because 1 is definitely smaller than 5 right? This comparison will evaluate to **false**, and this kind of value is called **boolean**.
 
-### List of simple conditions
+Boolean is special kind of data type, and it has only two values: **true** and **false**
 
-|conditions|valid or invalid|
+### List of boolean operations
+
+|comparison|boolean|
 |:------|:------|
-|Number1 > Number2|if Number1 is bigger than Number2, this is valid condition|
-|Number1 < Number2|if Number1 is smaller than Number2, this is valid condition|
-|Number1 >= Number2|if Number1 is bigger or equal to Number2, this is valid condition|
-|Number1 >= Number2|if Number1 is smaller or equal to Number2, this is valid condition|
-|Number1 == Number2|if Number1 is same as Number2, this is valid condition|
-|String1 == String2|if String1 is exact match of String2, this is valid condition|
-|Number1 != Number2|if Number1 is not same Number2, this is valid condition|
-|String1 != String2|if String1 is not exact match of String2, this is valid condition|
+|Number1 > Number2|if Number1 is bigger than Number2, this is **true**, otherwise **false**|
+|Number1 < Number2|if Number1 is smaller than Number2, this is **true**, otherwise **false**|
+|Number1 >= Number2|if Number1 is bigger or equal to Number2, this is **true**, otherwise **false**|
+|Number1 >= Number2|if Number1 is smaller or equal to Number2, this is **true**, otherwise **false**|
+|Number1 == Number2|if Number1 is same as Number2, this is **true**, otherwise **false**|
+|String1 == String2|if String1 is exact match of String2, this is **true**, otherwise **false**|
+|Number1 != Number2|if Number1 is not same Number2, this is **true**, otherwise **false**|
+|String1 != String2|if String1 is not exact match of String2, this is **true**, otherwise **false**|
 
 # Logical Operators
 
