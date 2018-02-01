@@ -30,7 +30,7 @@ or
 |$helditemname|String||
 |$helditemdisplayname|String||
 |$helditemid|Number||
-|$helditemlore:{Number}|String|`$helditemlore:0 == "+100 damage`|
+|$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage`|
 |$playerloc|String||
 |$playerlocexact|String||
 |$issprinting|Boolean||
