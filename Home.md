@@ -23,3 +23,4 @@ Please join our discord if you need help, have suggestions, or just want to say 
 
 * Spigot: https://www.spigotmc.org/resources/triggerreactor-script-for-everything.40987/
 * Development Builds: http://104.199.115.214:8080/job/TriggerReactor/
+* 한국어 튜토리얼: [링크](http://paranstudentsgames.tistory.com/category/%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8/%ED%8A%B8%EB%A6%AC%EA%B1%B0%20%EB%A6%AC%EC%95%A1%ED%84%B0)
