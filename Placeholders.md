@@ -23,14 +23,14 @@ or
 
 ### Player
 
-|Placeholder|Type|Desc|
+|Placeholder|Type|Usage|
 |:------|:------|:------|
 |$playername|String||
 |$playeruuid|String||
 |$helditemname|String||
 |$helditemdisplayname|String||
 |$helditemid|Number||
-|$helditemlore:{Number}|String||
+|$helditemlore:{Number}|String|`$helditemlore:0 == "+100 damage`|
 |$playerloc|String||
 |$playerlocexact|String||
 |$issprinting|Boolean||
@@ -47,7 +47,7 @@ or
 |$air|Number||
 |$isop|boolean||
 |$isflying|boolean||
-|$haspermission:{String}|boolean||
+|$haspermission:{String}|boolean|`IF $haspermission:"some.per.mission"`|
 |$money|Number||
 
 ## Planned
