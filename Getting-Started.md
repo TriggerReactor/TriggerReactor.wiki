@@ -12,6 +12,12 @@ For example, if a player enter /test command, the server will receive it and wil
 
 Anyway, if an 'event' happens, TriggerReactor will look for an appropriate Trigger. If you have created a **Command _Trigger_** named '**test**', when an user type **/test** command, your **Command Trigger, 'test', will react to the event**. And if trigger contains executor in the code, it will execute codes including zero or more Executors.
 
+**Try it yourself!**
+
+`/trg cmd myFirstCommand #MESSAGE "Well done "+$playername+"!"`
+
+`/myFirstCommand`
+
 ### Executor
 
 Now for Executor, it is one form of code that makes your life easier. Instead of lines of codes, some tasks can be simply done with Executors. You can find the list of Executors in the Executors section.
