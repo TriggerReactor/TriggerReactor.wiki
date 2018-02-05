@@ -9,15 +9,10 @@
 ### 2. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
 - TR Placeholders
-### 3. Triggers
+### 3. Triggers (Beginners)
 - [Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)
 - [Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)
 - [Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)
-- [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)
-- [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)
-- [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
-- [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
-- [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
 ### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
@@ -25,7 +20,6 @@
 - Global Variables
 - Null
 ## Intermediate
-
 ### 6. [Logic(Boolean)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
 - Boolean
   - List of boolean operations
@@ -45,7 +39,13 @@
 - WHILE loop
 - FOR loop
   - Iterating array
-### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
+### 10. Triggers (Intermediate)
+- [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)
+- [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)
+- [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
+- [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
+- [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
+### 11. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
