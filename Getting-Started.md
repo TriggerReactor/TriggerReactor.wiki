@@ -42,7 +42,7 @@ It's tedious and lots of work to code everything, and the hardest place is where
 
 `/trg run #BROADCAST "Hello everyone in server!"`
 
-    //Look closely at the **semi-colon** next to **server."**.
+    //Look closely at the 'semi-colon' next to 'server."'.
     //This will be explained below.
     /trg run #MESSAGE "Moving you to lobby server."; #SERVER "lobby"
 
