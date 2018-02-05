@@ -58,11 +58,11 @@ In TriggerReactor, the codes are **read from left to right, and then top to bott
 
 How is this code going to be interpreted by TriggerReactor? Just like I said, it reads from left to right, and then top to buttom.
 
-**In the code above, we have two lines of code; the first line has two #MESSAGE executors, separated by semicolon. We call these kind of language 'a statement.' A statement is just a code that contains one task at a time to be executed.**
+**In the code above, we have two lines of code; the first line has two #MESSAGE executors, separated by semicolon, and one another #MESSAGE executor right below them. We call these each chunk of codes 'statements.' A statement is just a code that contains one task at a time to be executed.** So if you have two statements, it means those codes will be executed one by one via TR. (Obviously, this can be a little different story if concurrency is involved. But if you are not familiar with what 'concurrency' is, just ignore it.)
 
 ### Separating Statement
 
-**So how TriggerReactor knows which statement is separate from which statement? To notify that, you have to use either 'enter' or ';(semicolon)' at the end of your statement.**
+So how TriggerReactor knows which statement is separate from which statement? To notify that, you have to use either **enter or ;(semicolon)** at the end of your statement.
 
 In the above code example, the first line terminate one statement with semicolon; therefore, TriggerReactor can cut out statement, #MESSAGE "hi", so that the following code, #MESSAGE "hi2", can be separated by the prior statement. 
 
