@@ -34,6 +34,19 @@ Placeholders are just like the Executors; it simplifies the long and complex cod
 
     #MESSAGE "Hi "+$playername
 
+## Very Useful Tip
+
+It's tedious and lots of work to code everything, and the hardest place is where you encounter the **errors**. Because you are not used to the debugging the code, I highly recommend you to play around with `/trg run` command first. `/trg run` is a **temporary Command Trigger** that just act like `/trg cmd` except it is temporary; therefore, code will not be saved. This is a great place to try the codes.
+
+`/trg run #MESSAGE "Your name is "+$playername`
+
+`/trg run #BROADCAST "Hello everyone in server!"`
+
+    //Look closely at the **semi-colon** next to **server."**.
+    //This will be explained below.
+    /trg run #MESSAGE "Moving you to lobby server."; #SERVER "lobby"
+
+
 # How TR Interprets Your Scripts
 
 ## Left to Right and Top to Bottom
