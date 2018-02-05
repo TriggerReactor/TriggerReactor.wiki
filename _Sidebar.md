@@ -13,6 +13,8 @@
 - [Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)
 - [Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)
 - [Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)
+
+*_More Triggers available in Intermdeate section._
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
 ### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
