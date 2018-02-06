@@ -18,9 +18,11 @@ Do you see the difference? For the String, the + sign appended the 1 to the end 
     
 Example Code
 
-    //Notice the bracket is used to do arithmetic operation first instead of String concatenation.
-    //If you remember the first chapter, codes read from left to right, hence, without the bracket,
-    //the result will be 'sum is 1020' instead of 'sum is 30'
+    //Notice the bracket is used to do arithmetic operation first instead of 
+    //  String concatenation.
+    //If you remember the first chapter, codes read from left to right,
+    //  hence, without the bracket,
+    //  the result will be 'sum is 1020' instead of 'sum is 30'
     #MESSAGE "sum is "+(10+20) //sum is 30
     #MESSAGE "sub is "+(10-20) //sub is -10
     #MESSAGE "product is "+(10*20) //product is 200
@@ -28,7 +30,7 @@ Example Code
     //Remark: For integer by integer division, decimal points will be dropped.
     //For example, 2/5 will be 0 instead of 0.4
     //If you specifically want it to be decimal, one of left operand or right operand
-    //must be decimal.
+    //    must be decimal.
     //For example, 2.0/5 or 2/5.0 will be 0.4
 
 - Boolean
