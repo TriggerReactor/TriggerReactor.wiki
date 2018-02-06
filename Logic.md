@@ -46,7 +46,7 @@ NOT operator simply flip the condition. For example, if it was valid condition a
 
     !false is same as true, and !true is same as false
 
-|!(NOT)||
+||!(NOT)|
 |:----:|:----:|
 |**True**|False|
 |**False**|True|
