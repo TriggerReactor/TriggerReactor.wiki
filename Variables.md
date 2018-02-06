@@ -1,4 +1,4 @@
-# Types of variabls
+# Types of variables
 
 All variables(internal, local, global) can have different type, and you have to be aware the types. For basic, you only have to know about these three variables: **Number, String,** and **Boolean**. 
 
