@@ -1,3 +1,38 @@
+# Types of variabls
+
+All variables(internal, local, global) can have different type, and you have to be aware the types. For basic, you only have to know about these three variables: **Number, String,** and **Boolean**. 
+
+- String
+    - String is some special datatype which represents collection of characters. Most importantly, String are wrapped with the double quotes. `"HI"`
+    - For example, we might can have a Number 111 and a String "111". What are their difference? It becomes very obvious just looking at the example
+
+Example Code:
+
+    #MESSAGE "111" + 1 // 1111
+    #MESSAGE 111 + 1 // 112
+
+Do you see the difference? For the String, the + sign appended the 1 to the end of it, but For Number, the + sign did arithmetic operation, so the result is 112. For String, + is not addition but **String Concatenation**, which will append whatever value next to + sign to the left String operand.
+
+- Number
+    - Pretty much self explanatory. This type regard any number, and because Number type is number just like its name, you can do arithmetic operations on it.
+    
+Example Code
+
+    //Notice the bracket is used to do arithmetic operation first instead of String concatenation.
+    //If you remember the first chapter, codes read from left to right, hence, without the bracket,
+    //the result will be 'sum is 1020' instead of 'sum is 30'
+    #MESSAGE "sum is "+(10+20) //sum is 30
+    #MESSAGE "sub is "+(10-20) //sub is -10
+    #MESSAGE "product is "+(10*20) //product is 200
+    #MESSAGE "div is" + (10/20) //div is 0 *Strange huh
+    //Remark: For integer by integer division, decimal points will be dropped.
+    //For example, 2/5 will be 0 instead of 0.4
+    //If you specifically want it to be decimal, one of left operand or right operand must be decimal.
+    //For example, 2.0/5 or 2/5.0 will be 0.4
+
+- Boolean
+    - Boolean is a special kind of type that has only two values: **true** and **false**. You will learn more about this in later chapters.
+
 # Local Variables
 
 When you think about a **local variable**, you can imagine that **a small storage** that is placed **inside a box**. That means, you can access to this storage while you are in this box. The box here is the Trigger we make, and **any local variables in this trigger can be only used by this trigger**. Local variables **will be lost when the trigger execution ends** (This doesn't mean that the changes you made on the variables like 'player' will be gone! Just anything in this box called trigger will disappear).
