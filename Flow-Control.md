@@ -4,10 +4,10 @@ To make the trigger more controllable, it's fundamental to understand how flow c
 
 Basic structure should look like this:
 
-    IF <some condition here>
-        <your codes when the condition is valid>
+    IF <some boolean>
+        <your codes when provided boolean is true>
     ELSE
-        <your codes when the condition is not valid>
+        <your codes when provided boolean is false>
     ENDIF
 
 First of all, When you use IF ELSE statement, it should always end with ENDIF. ELSE statement can be omitted, though.
@@ -17,12 +17,10 @@ Now lets learn from example:
     IF common.takeItem(player, 265, 1)
         #SOUND player.getLocation() LEVEL_UP 1.0 1.0
         #CMDCON "econ add " player.getName() " 10"
-        #MESSAGE "&a판매 성공!"
+        #MESSAGE "&aSold!"
     ELSE
-        #MESSAGE "&c철괴가 부족합니다."
+        #MESSAGE "&cYou do not have an iron."
     ENDIF
-
-there are some Korean languages, but you can ignore it.
 
 One thing to notice is that each statement ends with 'enter'. IF common.takeItem(player,265,1) is one statement, and #SOUND player.getLocation LEVEL_UP 1.0 1.0 is another statement as well. Which means, in order to separate each statement to each statement, you need to enter every time.
 
