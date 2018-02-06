@@ -27,7 +27,8 @@ Example Code
     #MESSAGE "div is" + (10/20) //div is 0 *Strange huh
     //Remark: For integer by integer division, decimal points will be dropped.
     //For example, 2/5 will be 0 instead of 0.4
-    //If you specifically want it to be decimal, one of left operand or right operand must be decimal.
+    //If you specifically want it to be decimal, one of left operand or right operand
+    //must be decimal.
     //For example, 2.0/5 or 2/5.0 will be 0.4
 
 - Boolean
