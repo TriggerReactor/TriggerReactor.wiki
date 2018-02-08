@@ -1,5 +1,4 @@
-/스폰
-
+/spawn
     //Save previous location
     previous = $playerloc
     
