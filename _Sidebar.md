@@ -17,7 +17,7 @@
 *_More Triggers available in Intermdeate section._
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
-### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Local-Variables)
+### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
 - Local Variables
 - Global Variables
 - Null
