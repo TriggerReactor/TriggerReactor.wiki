@@ -1,29 +1,23 @@
 /스폰
 
-    loc = player.getLocation()
-    x = loc.getBlockX()
-    y = loc.getBlockY()
-    z = loc.getBlockZ()
+    //Save previous location
+    previous = $playerloc
     
-    #MESSAGE "움직이면 캔슬 됩니다."
+    #MESSAGE "Do not move!"
     count = 5
         
-    WHILE count > 0
-        #WAIT 1
-        #MESSAGE count
-       count = count - 1
-    
-        loc2 = player.getLocation()
-        x2 = loc2.getBlockX()
-        y2 = loc2.getBlockY()
-        z2 = loc2.getBlockZ()
-    
-        IF x != x2 || y != y2 || z != z2
-            #MESSAGE "캔슬됨"
-            #STOP
+    WHILE count > 0 //loop while count is larger than 0
+        #WAIT 1 //pause trigger for 1 second to make delay
+        #MESSAGE count //print the current counter
+        count = count - 1 //decrease count by 1
+
+        IF previous != $playerloc //if current location is not same
+            #MESSAGE "Cancelled!" //send message
+            #STOP //stop trigger immediately
         ENDIF
     ENDWHILE
-    #CMDOP spawn
+    
+    #CMDOP "spawn" //we wait for 'count' seconds, so now use command
 
 /철괴
 
