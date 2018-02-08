@@ -1,4 +1,5 @@
 /spawn
+
     //Save previous location
     previous = $playerloc
     
