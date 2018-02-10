@@ -26,20 +26,15 @@ or
 |Placeholder|Type|Usage|
 |:------|:------|:------|
 |$playername|String||
-|$playeruuid|String||
 |$helditemname|String||
 |$helditemdisplayname|String||
 |$helditemid|Number||
-|$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
 |$playerloc|String||
 |$playerlocexact|String||
 |$issprinting|Boolean||
 |$issneaking|Boolean||
 |$health|Number||
 |$worldname|String||
-|$x|Number||
-|$y|Number||
-|$z|Number||
 |$biome|String||
 |$gamemode|String||
 |$food|Number||
@@ -47,8 +42,33 @@ or
 |$air|Number||
 |$isop|boolean||
 |$isflying|boolean||
+
+* Since 1.4.1
+|Placeholder|Type|Usage|
+|:------|:------|:------|
+|$playeruuid|String||
+|$x|Number||
+|$y|Number||
+|$z|Number||
+|$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
 |$haspermission:{String}|boolean|`IF $haspermission:"some.per.mission"`|
 |$money|Number||
+
+* Since 1.4.2
+|Placeholder|Type|Usage|
+|:------|:------|:------|
+|$haseffect:{String}|Boolean||
+|$explevel|Number||
+|$maxhealth|Number||
+|$ip|String||
+|$isburning|Boolean||
+|$tps|Number||
+|$time|Number||
+|$onlineplayers|Number||
+|$money|Number||
+|$group|String||
+|$random:{Number}|Number|`#MESSAGE "From 0 to 5: "+$random:6`|
+|$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: +$ramdon:1:7`|
 
 ## Planned
 
