@@ -59,16 +59,16 @@ or
 
 |Placeholder|Type|Usage|
 |:------|:------|:------|
-|$haseffect:{String}|Boolean||
+|$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [TypeNames](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)|
 |$explevel|Number||
 |$maxhealth|Number||
 |$ip|String||
 |$isburning|Boolean||
-|$tps|Number||
+|$tps|Number|0 ~ 20.0|
 |$time|Number||
 |$onlineplayers|Number||
-|$money|Number||
-|$group|String||
+|$money|Number|Current economy balance. **Vault is required**|
+|$group|String|Permission group. **Vault is required**|
 |$random:{Number}|Number|`#MESSAGE "From 0 to 5: "+$random:6`|
 |$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: +$ramdon:1:7`|
 
