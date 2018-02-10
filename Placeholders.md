@@ -23,41 +23,41 @@ or
 
 ### Player
 
-|Placeholder|Type|Usage|
+|Placeholder|Type|Remark|
 |:------|:------|:------|
-|$playername|String||
-|$helditemname|String||
-|$helditemdisplayname|String||
-|$helditemid|Number||
-|$playerloc|String||
-|$playerlocexact|String||
+|$playername|String|current player name|
+|$helditemname|String|held item material name|
+|$helditemdisplayname|String|held item display name if exists|
+|$helditemid|Number|held item id|
+|$playerloc|String|`someworld@100,10,100`|
+|$playerlocexact|String|`someworld@100.5, 10.34, 233.55`|
 |$issprinting|Boolean||
 |$issneaking|Boolean||
 |$health|Number||
 |$worldname|String||
 |$biome|String||
-|$gamemode|String||
+|$gamemode|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR|
 |$food|Number||
 |$exp|Number||
 |$air|Number||
 |$isop|boolean||
-|$isflying|boolean||
+|$isflying|boolean|If player's fly is enabled. _doesn't necessary flying above ground_|
 
 * Since 1.4.1
 
-|Placeholder|Type|Usage|
+|Placeholder|Type|Remark|
 |:------|:------|:------|
 |$playeruuid|String||
-|$x|Number||
-|$y|Number||
-|$z|Number||
+|$x|Number|block coordinate. _No decimal points_|
+|$y|Number|block coordinate. _No decimal points_|
+|$z|Number|block coordinate. _No decimal points_|
 |$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
 |$haspermission:{String}|boolean|`IF $haspermission:"some.per.mission"`|
-|$money|Number||
+|$money|Number|`#MESSAGE "you have "+$money+" dollars!"`|
 
 * Since 1.4.2
 
-|Placeholder|Type|Usage|
+|Placeholder|Type|Remark|
 |:------|:------|:------|
 |$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [TypeNames](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)|
 |$explevel|Number||
