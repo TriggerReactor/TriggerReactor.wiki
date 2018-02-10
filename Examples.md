@@ -102,6 +102,32 @@ InventoryTrigger
     ENDIF
 
 
+/trg custom io.github.wysohn.triggerreactor.bukkit.manager.event.PlayerBlockLocationEvent CustomTrigg
+
+    IF currentArea(player) != "1" //1이란 구역에 서있지 않으면
+    #STOP //트리거 종료
+    ENDIF
+
+    count = {$playeruuid+"riseCount"} //카운트 불러움
+
+    IF event.getFrom().getY() > event.getTo().getY() //만약 내려가는거면
+    IF count != null && count > 0 //만약 카운트가 존재하고 0보다 크면
+    count = count - 1 //카운트 1 감소
+    {$playeruuid+"riseCount"} = count //감소한 값 다시 저장
+    ENDIF
+    #STOP //트리거 종료
+    ENDIF
+
+    IF count == null //만약 카운트가 없으면
+    count = 0 //0으로 설정
+    ENDIF
+
+    count = count + 1 //카운트에 1 즈가
+
+    IF count >= 10 //카운트가 10이상이면
+    #POTION "POISON" 100 //독 5초
+    {$playeruuid+"riseCount"} = null //저장된 값 삭제 
+    ENDIF
 
 Interacting with MinigamesLib
 
