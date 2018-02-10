@@ -44,6 +44,7 @@ or
 |$isflying|boolean||
 
 * Since 1.4.1
+
 |Placeholder|Type|Usage|
 |:------|:------|:------|
 |$playeruuid|String||
@@ -55,6 +56,7 @@ or
 |$money|Number||
 
 * Since 1.4.2
+
 |Placeholder|Type|Usage|
 |:------|:------|:------|
 |$haseffect:{String}|Boolean||
