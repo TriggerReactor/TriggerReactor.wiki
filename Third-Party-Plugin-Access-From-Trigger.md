@@ -28,4 +28,18 @@ Then, to access the public methods, simply use .(dot) like always
         tt.someMethod()
     ENDIF
 
-The is quite limited as some plugins use static method to provide API support, but still, it's better than nothing.
+### If other plugins use static method for API
+
+You have [staticMethod()](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) which will allow you to execute static method.
+
+Though, you still have to check if the plugin is available
+
+    IF tt
+        staticMethod("some.full.class.name", "someMethodName")
+    ENDIF
+
+or if you have to pass arguments
+
+    IF tt
+        staticMethod("some.full.class.name", "someMethodName", <optional arguments>)
+    ENDIF
