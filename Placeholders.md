@@ -30,7 +30,7 @@ or
 |$helditemdisplayname|String|held item display name if exists|
 |$helditemid|Number|held item id|
 |$playerloc|String|`someworld@100,10,100`|
-|$playerlocexact|String|`someworld@100.5, 10.34, 233.55`|
+|$playerlocexact|String|`someworld@100.5,10.34,233.55`|
 |$issprinting|Boolean||
 |$issneaking|Boolean||
 |$health|Number||
