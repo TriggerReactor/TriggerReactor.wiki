@@ -114,4 +114,4 @@ If your placeholder is not working, it might be because of an invalid trigger co
 
 For example, `$playername` will always work in a click trigger. A player needs to click on the trigger in order for the script to run, therefore you will always have player information that you can reference in this event. However, if you are using a custom trigger that hooks into the PluginReloadEvent, `$playername` will fail. There is no player information in the context of this event, so you will either get an empty string or an error.
 
-This is especially important to consider when hooking into third party plugin events. If the event doesn't inherit PlayerEvent, there is a 99% chance that placeholders like $playername will fail.
+This is especially important to consider when hooking into third party plugin events. If the event doesn't inherit PlayerEvent, there is a 99% chance that placeholders like `$playername` will fail.
