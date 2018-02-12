@@ -1,17 +1,19 @@
 # Placeholders
 
-## PlaceholderAPI
+Placeholders are used to reference variables within your server. For example, if you want to
+get the name of the player who triggered your script, you can use the `$playername` placeholder.
 
-TR supports placeholderAPI. [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
-
-- #MESSAGE and #BROADCAST automatically parse the placeholder if PlaceHolderAPI is installed. 
-    - `#MESSAGE "Hi %playername%"`
-- You also can directly parse it using placeholder. 
-    - placeholder.parse(Player, String) `#MESSAGE placehoder.parse(player, "Hi %playername%")`
+These are very often used in [IF ELSE statements](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control). Many
+of the examples here use IF ELSE statements, so it is recommended you read that page first if you aren't familiar with them.
 
 ## TriggerReactor Placeholders
 
-These are the placeholder you can use (mostly)anywhere around the code. A good example can be
+This is the complete list of placeholders currently available in Trigger Reactor. If your placeholder isn't listed here,
+you can access internal methods and variables directly from the javadocs!
+
+https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
+
+**Make sure you are using the most recent version of Trigger Reactor, or some of these placeholders WILL NOT work!**
 
     #MESSAGE $playername
 
@@ -22,57 +24,72 @@ or
     ENDIF
 
 ### Player
-
 |Placeholder|Type|Remark|
 |:------|:------|:------|
 |$playername|String|current player name|
-|$helditemname|String|held item material name|
-|$helditemdisplayname|String|held item display name if exists|
-|$helditemid|Number|held item id|
-|$playerloc|String|example output) `someworld@100,10,100`|
-|$playerlocexact|String|example output) `someworld@100.5,10.34,233.55`|
-|$issprinting|Boolean||
-|$issneaking|Boolean||
-|$health|Number||
-|$worldname|String||
-|$biome|String||
+|$playeruuid|String||
+|$ip|String||
 |$gamemode|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR|
+|$health|Number||
+|$maxhealth|Number||
 |$food|Number||
-|$exp|Number||
 |$air|Number||
+|$exp|Number||
+|$explevel|Number||
 |$isop|boolean||
 |$isflying|boolean|If player's fly is enabled. _doesn't necessary flying above ground_|
+|$issprinting|Boolean||
+|$isburning|Boolean||
+|$issneaking|Boolean||
+|$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [TypeNames](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)|
 
-* Since 1.4.1
-
+### Location
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-|$playeruuid|String||
+|$playerloc|String|example output) `someworld@100,10,100`|
+|$playerlocexact|String|example output) `someworld@100.5,10.34,233.55`|
 |$x|Number|block coordinate. _No decimal points_|
 |$y|Number|block coordinate. _No decimal points_|
 |$z|Number|block coordinate. _No decimal points_|
+|$biome|String||
+
+### World
+|Placeholder|Type|Remark|
+|:------|:------|:------|
+|$time|Number||
+|$worldname|String||
+
+### Server
+|Placeholder|Type|Remark|
+|:------|:------|:------|
+|$onlineplayers|Number||
+|$tps|Number|0 ~ 20.0|
+
+### Items
+|Placeholder|Type|Remark|
+|:------|:------|:------|
+|$helditemname|String|held item material name|
+|$helditemdisplayname|String|held item display name if exists|
+|$helditemid|Number|held item id|
 |$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
+
+### Vault
+|Placeholder|Type|Remark|
+|:------|:------|:------|
+|$group|String|Permission group. **Vault is required**|
 |$haspermission:{String}|boolean|`IF $haspermission:"some.per.mission"`|
 |$money|Number|`#MESSAGE "you have "+$money+" dollars!"`|
 
-* Since 1.4.2
-
+### Special
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-|$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [TypeNames](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)|
-|$explevel|Number||
-|$maxhealth|Number||
-|$ip|String||
-|$isburning|Boolean||
-|$tps|Number|0 ~ 20.0|
-|$time|Number||
-|$onlineplayers|Number||
-|$money|Number|Current economy balance. **Vault is required**|
-|$group|String|Permission group. **Vault is required**|
 |$random:{Number}|Number|`#MESSAGE "From 0 to 5: "+$random:6`|
 |$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: +$ramdon:1:7`|
+-----------------------------------
 
 ## Planned
+
+These placeholders are currently not usable!
 
 |Placeholder|Type|
 |:------|:------|
@@ -81,10 +98,25 @@ or
 |$server_online_player:{String}|boolean|
 |$server_max_player:{String}|boolean|
 
-# Remarks
+-------------------------------
+## PlaceholderAPI
 
-You should **be aware of the 'context' of what Event has activated the Trigger**. 
+Trigger Reactor supports PlaceholderAPI. Get it here: [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
-For example, $playername can definitely work with ClickTrigger because of following reason; it is obvious that the **current player is the player who clicked the trigger**, but if it is like custom trigger that hooks PluginReloadEvent, **there is no current player associated with the event** (well, player is not related to plugin reloading isn't it?); therefore, $playername will be nothing but empty String. (or error if I didn't code it carefully)
+### Parsing PlaceholderAPI placeholders
 
-Plus, there is no guarantee if you are hooking the third party plugin's event. It really depends on how the original author of that plugin implemented the event. If it's like a custom event that doesn't inherit PlayerEvent, there are 99% of possibility that placeholders like $playername will not work.
+The `#MESSAGE` and `#BROADCAST` executors automatically parse the PlaceholderAPI placeholders. Simply put the placeholder into the script like normal.
+
+    #MESSAGE "Hi %playername%
+
+For any other executors, you will need to force the compiler to parse the placeholder. You can do this like so:
+
+    #MESSAGE placehoder.parse(player, "Hi %playername%")
+
+# Trigger Context (Advanced)
+
+If your placeholder is not working, it might be because of an invalid trigger context. This happens when you are trying to reference information that is not available in the event you are trying to access.
+
+For example, `$playername` will always work in a click trigger. A player needs to click on the trigger in order for the script to run, therefore you will always have player information that you can reference in this event. However, if you are using a custom trigger that hooks into the PluginReloadEvent, `$playername` will fail. There is no player information in the context of this event, so you will either get an empty string or an error.
+
+This is especially important to consider when hooking into third party plugin events. If the event doesn't inherit PlayerEvent, there is a 99% chance that placeholders like $playername will fail.
