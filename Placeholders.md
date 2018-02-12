@@ -3,10 +3,13 @@
 Placeholders are used to reference variables within your server. For example, if you want to
 get the name of the player who triggered your script, you can use the `$playername` placeholder.
 
-These are very often used in [IF ELSE statements](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control). Many
-of the examples here use IF ELSE statements, so it is recommended you read that page first if you aren't familiar with them.
+To use these in your script, place them in like so:
 
-## TriggerReactor Placeholders
+    #MESSAGE "Hello" + $playername + "."
+
+If my IGN was MidnightSugar, this would output "Hello MidnightSugar.".
+
+## List of Placeholders
 
 This is the complete list of placeholders currently available in Trigger Reactor. If your placeholder isn't listed here,
 you can access internal methods and variables directly from the javadocs!
@@ -14,14 +17,6 @@ you can access internal methods and variables directly from the javadocs!
 https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 
 **Make sure you are using the most recent version of Trigger Reactor, or some of these placeholders WILL NOT work!**
-
-    #MESSAGE $playername
-
-or
-
-    IF $haspermission:"some.permission"
-        #MESSAGE "hey you have permission"
-    ENDIF
 
 ### Player
 |Placeholder|Type|Remark|
