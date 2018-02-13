@@ -3,8 +3,6 @@
 ### [Home](https://github.com/wysohn/TriggerReactor/wiki)
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions)
 ### [Tools](https://github.com/wysohn/TriggerReactor/wiki/Tools)
-
-## Beginners
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
 ### 2. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
@@ -18,10 +16,8 @@
 - [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
-
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
-## Intermediate
 ### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
 - Local Variables
 - Global Variables
