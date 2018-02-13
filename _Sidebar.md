@@ -22,32 +22,26 @@
 - Global Variables
 - Null
 ## Intermediate
-### 6. [Logic(Boolean)](https://github.com/wysohn/TriggerReactor/wiki/Logic)
-- Boolean
-  - List of boolean operations
+### 6. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)
+- Creating Conditions
+  - Boolean Expressions
 - Logical Operators
-  - &&(AND) operator
-  - ||(OR) operator
-  - !(NOT) operator
-- Short circuit
-### 7. [Flow Control](https://github.com/wysohn/TriggerReactor/wiki/Flow-Control)
-- IF ELSE statement
-  - Null checking
-### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
+- Null Checking
+### 7. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
 - Storing data into array
 - Read data from array
-### 9. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
+### 8. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
 - WHILE loop
 - FOR loop
   - Iterating array
-### 10. Triggers (Intermediate)
+### 9. Triggers (Intermediate)
 - [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)
 - [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)
 - [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
-### 11. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
+### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
