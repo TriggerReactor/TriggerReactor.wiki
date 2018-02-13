@@ -50,9 +50,9 @@ In order for this condition to pass, one or both of the expressions must be true
 ### !(NOT) Operator
 This operator will flip the condition. It the condition was original false, using the NOT operator will make it true.
 
-* '!(5 != 5)' - PASS
-* '!(5 == 5 && 5 != 5)' - PASS
-* '!(5 > 10 || 1 > 3)' - PASS
+* `!(5 != 5)` - PASS
+* `!(5 == 5 && 5 != 5)` - PASS
+* `!(5 > 10 || 1 > 3)` - PASS
 
 ## Null Checking
 Null basically means "Does not exist". For example, if you trying to compare a value to a undefined variable, it will return as "Null". Here is an example of null checking:
