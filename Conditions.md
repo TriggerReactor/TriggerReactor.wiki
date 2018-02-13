@@ -73,4 +73,33 @@ You can also omit the part of the expression if you like. These two examples wil
 
     IF value   
 
+## Examples
 
+Here are a few examples to help you understand this concept.
+
+    IF $health == 20
+        #MESSAGE "&cYou already have full health!"
+    ELSE
+        #MODIFYPLAYER "HEALTH" 20
+        #MESSAGE "&6You have been healed!"
+    ENDIF
+
+
+
+    IF $y >= 128 && $worldname = "world_nether"
+        #MESSAGE "&aI am on top of the nether!!"
+    ENDIF
+
+
+
+    IF $gamemode == "SURVIVAL"
+        IF $money >= 1000
+            #GIVE item(276 1)
+            #MONEY -1000
+            #MESSAGE "&a$1000 has been deducted from your account!"
+        ELSE
+            #MESSAGE "&cYou do not have sufficient funds!"
+        ENDIF
+    ELSE
+        #MESSAGE "&cYou must be in survival mode!"
+    ENDIF
