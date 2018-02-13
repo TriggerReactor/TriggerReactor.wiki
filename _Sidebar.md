@@ -13,6 +13,11 @@
 - [Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)
 - [Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)
 - [Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)
+- [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)
+- [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)
+- [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
+- [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
+- [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
 
 *_More Triggers available in Intermdeate section._
 ### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
@@ -34,20 +39,13 @@
 - WHILE loop
 - FOR loop
   - Iterating array
-### 9. Triggers (Intermediate)
-- [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)
-- [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)
-- [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
-- [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
-- [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
+
+## Advanced
 ### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
   - Area Trigger
-
-## Advanced
-
 ### [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods)
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
