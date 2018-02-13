@@ -43,9 +43,9 @@ In order for this condition to pass, both expressions must be true. If one or bo
 ### ||(OR) Operator
 In order for this condition to pass, one or both of the expressions must be true. If both are false however, then the condition will fail.
 
-* `1 == 1 && 2 == 2` - PASS
-* `1 == 2 && 2 == 2` - PASS
-* `1 == 2 && 1 == 2` - FAIL
+* `1 == 1 || 2 == 2` - PASS
+* `1 == 2 || 2 == 2` - PASS
+* `1 == 2 || 1 == 2` - FAIL
 
 ### !(NOT) Operator
 This operator will flip the condition. It the condition was original false, using the NOT operator will make it true.
