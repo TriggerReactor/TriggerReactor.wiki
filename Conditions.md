@@ -55,7 +55,7 @@ This operator will flip the condition. It the condition was original false, usin
 * `!(1 == 2 || 1 == 2)` - PASS
 
 ## Null Checking
-Null basically means "Does not exist". For example, if you trying to compare a value to a undefined variable, it will return as "Null". Here is an example of null checking:
+Null basically means "does not exist". For example, if you trying to compare a value to a undefined variable, it will return as "Null". Here is an example of null checking:
 
     IF {"points"} == null
         {"points"} == 10
