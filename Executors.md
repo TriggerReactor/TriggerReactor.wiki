@@ -69,9 +69,8 @@ For bungeecord setups. Sends the player to specified server.
 
 ### #GIVE `#GIVE {"items.0"}`
 Gives an item to the player.
-* You can use item() function to create a new item instead. 
-    * `#GIVE item(1, 2)` - Give two stones
-    * `#GIVE item(1, 2, 3)` - Give two diorites
+* You can give vanilla items using the item() function. The data value is optional.
+    * `#GIVE item(ID, Amount, Data Value)`
 
 ### #SPAWN `#SPAWN "CREEPER"`
 Spawn an entity at the players location.
