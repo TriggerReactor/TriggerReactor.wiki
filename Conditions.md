@@ -25,7 +25,7 @@ A boolean expression is an expression that can be either **TRUE** of **FALSE**. 
 
 Here are some examples of valid boolean expressions.
 
-* `$isop == "true"` - Checks is player is OP.
+* `$isop == "true"` - Checks if player is OP.
 * `myLocalVariable != 10` - Checks if local variable does not equal 10.
 * `{"myGlobalVariable"} >= 10` - Checks if global variable is greater or equal to 10.
 
