@@ -8,14 +8,11 @@
 - Using Placeholder API
 - TR Placeholders
 ### 3. Triggers
-#### **Beginner**
 - [Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)
 - [Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)
 - [Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)
-#### **Intermediate**
 - [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)
 - [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
-#### **Advanced**
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
 - [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
