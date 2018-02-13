@@ -1,0 +1,52 @@
+Conditions in Trigger Reactor are very powerful. You can compare any two values together and run scripts based on whether it passes or not.
+
+## Creating Conditions
+
+Conditions are created by using IF ELSE statements. This is the basic structure:
+
+    IF <Boolean Expression>
+        <SCRIPT to run if condition passes>
+    ELSE
+        <SCRIPT to run if condition fails>
+    ENDIF
+
+### Boolean Expressions
+
+A boolean expression is an expression that can be either **TRUE** of **FALSE**. They evaluate two values with the use of boolean operators ==, !=, >, <, >=, and <=.
+
+|Operator|Comparison|
+|:------|:------|
+|a == b|a equals b|
+|a != b|a does not equal b|
+|a > b|a is greater than b|
+|a < b|a is less than b|
+|a >= b|a is greater than or equal to b|
+|a <= b|a is less than or equal to b|
+
+Here are some examples of valid boolean expressions.
+
+* `$isop == "true"` - Checks is player is OP.
+* `myLocalVariable != 10` - Checks if local variable does not equal 10.
+* `{"myGlobalVariable"} >= 10` - Checks if global variable is greater or equal to 10.
+
+## Logical Operators
+
+There are times where you will need to check more than one expression at the same time. Instead of stacking IF ELSE statements, you can use these additional operators in your conditions.
+
+### &&(AND) Operator
+In order for this condition to pass, both expressions must be true. If one or both of them are false, then the entire condition will fail.
+
+* `1 == 1 && 2 == 2` - PASS
+* `1 == 2 && 2 == 2` - FAIL
+* `1 == 2 && 1 == 2` - FAIL
+
+### ||(OR) Operator
+In order for this condition to pass, one or both of the expressions must be true. If both are false however, then the condition will fail.
+
+* `1 == 1 && 2 == 2` - PASS
+* `1 == 2 && 2 == 2` - PASS
+* `1 == 2 && 1 == 2` - FAIL
+
+### !(NOT) Operator
+This operator will flip the condition. It the condition was original false, using the NOT operator will make it true.
+
