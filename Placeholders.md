@@ -79,7 +79,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |Placeholder|Type|Remark|
 |:------|:------|:------|
 |$random:{Number}|Number|`#MESSAGE "From 0 to 5: "+$random:6`|
-|$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: +$ramdon:1:7`|
+|$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: "+$ramdon:1:7`|
 -----------------------------------
 
 ## Planned
