@@ -41,7 +41,7 @@ Sends a message to the player.
 * To send multiple lines of messages, separate them with spaces
     * `#MESSAGE "Hello There!" "How are you?" "Welcome!"`
 
-### #TP `#TP 100 60 100`
+### #TP `#TP 100,60,100`
 Teleports the player to coordinates x, y, and z. 
 
 * You can also use a global variable in place of coordinates.
