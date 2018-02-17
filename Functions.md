@@ -4,9 +4,9 @@ In trigger reactor, **you can directly access the methods**. What are the method
 
 ## CommonFunctions
 
-Trigger reactor provides some of the pre-defined functions that can be used to make your life easier. Anything in the [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.html) can be used in any Trigger.
+Trigger reactor provides some of the pre-defined functions that can be used to make your life easier. Anything in the [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) can be used in any Trigger.
 
-For example, we have a method called random() in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/manager/trigger/share/CommonFunctions.html), and this method will return some random value depends on the input
+For example, we have a method called random() in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html), and this method will return some random value depends on the input
 
 lets say that you want to get a random number from 5 to 10. The you can use the random(Integer start, Integer end) function.
 
