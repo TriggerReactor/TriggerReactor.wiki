@@ -12,7 +12,7 @@ Conditions are created by using IF ELSE statements. This is the basic structure:
 
 ### Boolean Expressions
 
-A boolean expression is an expression that can be either **TRUE** or **FALSE**. They evaluate two values with the use of boolean operators ==, !=, >, <, >=, and <=.
+A boolean expression is an expression that can be either **TRUE** or **FALSE** which are called **boolean**s. They evaluate two values with the use of boolean operators ==, !=, >, <, >=, and <=.
 
 |Operator|Comparison|
 |:------|:------|
