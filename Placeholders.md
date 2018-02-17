@@ -102,11 +102,13 @@ Trigger Reactor supports PlaceholderAPI. Get it here: [PlaceHolderAPI](https://w
 
 The `#MESSAGE` and `#BROADCAST` executors automatically parse the PlaceholderAPI placeholders. Simply put the placeholder into the script like normal.
 
-    #MESSAGE "Hi %playername%
+    #MESSAGE "Hi %playername%"
 
 For any other executors, you will need to force the compiler to parse the placeholder. You can do this like so:
 
     #MESSAGE placehoder.parse(player, "Hi %playername%")
+
+* Notice that the placeholder is **inside the String**. Unlike the TR placeholder, placeholder of PlaceholderAPI works as String. So do not be confused by that
 
 # Trigger Context (Advanced)
 
