@@ -80,10 +80,10 @@ is identical to
 
 Here are a few examples to help you understand this concept.
 
-    IF $health == 20
+    IF $health == $maxhealth
         #MESSAGE "&cYou already have full health!"
     ELSE
-        #MODIFYPLAYER "HEALTH" 20
+        #MODIFYPLAYER "HEALTH" $maxhealth
         #MESSAGE "&6You have been healed!"
     ENDIF
 
