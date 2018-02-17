@@ -109,6 +109,8 @@ For any other executors, you will need to force the compiler to parse the placeh
     #MESSAGE placehoder.parse(player, "Hi %playername%")
 
 * Notice that the placeholder is **inside the String**. Unlike the TR placeholder, placeholder of PlaceholderAPI works as String. So do not be confused by that
+    * Using TR : `#MESSAGE "Hi "+$playername`
+    * Using PlaceholderAPI : `#MESSAGE "Hi %playername%"`
 
 # Trigger Context (Advanced)
 
