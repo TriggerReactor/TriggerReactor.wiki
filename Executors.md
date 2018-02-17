@@ -48,7 +48,7 @@ Teleports the player to coordinates x, y, and z.
     * `/trg vars Location some.place.to.tp`
     * `#TP {"some.place.to.tp"}`
 
-### #SOUND `#SOUND player.getLocation(),"LEVEL_UP",1.0,1.0`
+### #SOUND `#SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0`
 Plays a sound to the player at the given location. The numbers after the sound name are volume, then pitch. 
 
 * [List of Sounds](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
