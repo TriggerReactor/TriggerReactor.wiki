@@ -227,9 +227,9 @@ some UTF-8 symbols doesn't work with text editors, and minecraft color code is o
     IF placeholder //check if PlaceholderAPI exists.
         item = inventory.getItem(index) // get item in the 'index'th slot of the inventory
         clearLore(item) // first delete all lores
-        addLore(item, placeholder.parse(player, "&7상태&8: &6%pinger_isonline_"+address+"%"))
-        addLore(item, placeholder.parse(player, "&7접속자 수&8: &6%pinger_players_"+address+"%"))
-        addLore(item, placeholder.parse(player, "&7버전&8: &6%pinger_gameversion_"+address+"%"))
+        addLore(item, placeholder.parse(player, "&7Status&8: &6%pinger_isonline_"+address+"%"))
+        addLore(item, placeholder.parse(player, "&7Online Players&8: &6%pinger_players_"+address+"%"))
+        addLore(item, placeholder.parse(player, "&7Version&8: &6%pinger_gameversion_"+address+"%"))
         addLore(item, "")
         addLore(item, color(message))
         inventory.setItem(index, item) // you put item back the inventory
