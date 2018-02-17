@@ -34,7 +34,7 @@ Example Code
     //For example, 2.0/5 or 2/5.0 will be 0.4
 
 - Boolean
-    - Boolean is a special kind of type that has only two values: **true** and **false**. You will learn more about this in later chapters.
+    - Boolean is a special kind of type that has only two values: **true** and **false**. You will learn more about this in next chapter, [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions).
 
 # Local Variables
 
