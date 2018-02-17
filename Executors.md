@@ -41,7 +41,7 @@ Sends a message to the player.
 * To send multiple lines of messages, separate them with spaces
     * `#MESSAGE "Hello There!" "How are you?" "Welcome!"`
 
-### #TP `#TP 100,60,100`
+### #TP `#TP 100, 60, 100`
 Teleports the player to coordinates x, y, and z. 
 
 * You can also use a global variable in place of coordinates.
@@ -55,7 +55,7 @@ Plays a sound to the player at the given location. The numbers after the sound n
 * **Volume:** Should be 0.0 to 1.0.
 * **Pitch:** Can be 0.5 to 2.0.
 
-### #SOUNDALL `#SOUNDALL player.getLocation(),"LEVEL_UP",1.0,1.0`
+### #SOUNDALL `#SOUNDALL player.getLocation(), "LEVEL_UP", 1.0, 1.0`
 Same as #SOUND, except all players can hear it. Volume is a bit different here. It can be higher than 1.0, but it will not increase in volume. Instead, it will start to increase the distance that players can hear the sound.
 
 ### #CALL `#CALL "NamedTrigger"`
@@ -103,16 +103,16 @@ Modify the current player.
 |GAMEMODE|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(may not work for old versions)|
 |MAXHEALTH|Number|Max health of player. Similar to HEALTH|
 
-### #LIGHTNING `#LIGHTNING $worldname 100 70 100`
+### #LIGHTNING `#LIGHTNING $worldname, 100, 70, 100`
 Strikes lightning at location
 
-### #EXPLOSION `#EXPLOSION $worldname 100 70 100`
+### #EXPLOSION `#EXPLOSION $worldname, 100, 70, 100`
 Creates explosion at location
 * You can use the following parameters
     * power - the explosion power. 4.0 is the TNT explosion.
-        * `#LIGHTNING $worldname 100 70 100 4.0`
+        * `#LIGHTNING $worldname 100, 70, 100, 4.0`
     * fire - set it if you want to set up fire for explosion.
-        * `#LIGHTNING $worldname 100 70 100 4.0 true`
+        * `#LIGHTNING $worldname 100, 70, 100, 4.0, true`
 
 ### #TIME `#TIME $worldname 12000`
 Change the time of the world
@@ -129,7 +129,6 @@ Gives player a potion effect.
 * Potion duration should be set with ticks(20ticks = 1second)
 * You may specify the potion level
     * #POTION "LUCK" 100 1
-        * Potion level starts from 0. For example, last parameter 1 is level 2 potion effect.
 
 ### #KILL`#KILL`
 Kill current player immediately.
@@ -153,7 +152,7 @@ Give money to the current player.
 * You can give negative money to take money instead to give money.
     * #MONEY -100
 
-### #VELOCITY `#VELOCITY 0 2 0`
+### #VELOCITY `#VELOCITY 0, 2, 0`
 Set velocity of the current player.
 
 ### #MODIFYHELDITEM`#MODIFYHELDITEM "TITLE" "ThisIsMyItem"`
