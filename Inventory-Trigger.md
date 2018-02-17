@@ -141,3 +141,96 @@ the reason is because TriggerReactor will not change it to color code unless you
 this is because adding color code right into the item is troublesome when it comes to save them into yml file.
 
 some UTF-8 symbols doesn't work with text editors, and minecraft color code is one of them.
+
+
+### Long example
+
+.../plugins/TriggerReactor/InventoryTrigger/menu.trg
+
+    IF trigger == "open" // This only happens when the inventory first open
+        WHILE true // infinite loop is safe in the "open" as closing the inventory will terminate it later.
+            //sky
+            index = 0 //set index variable to zero before calling "Bungee:ItemServerInfo" NamedTrigger
+            address = "127.0.0.1:25501" //set address variable
+            message = "&a>> Click to move to wild server" //set message variable
+            #CALL "Bungee:ItemServerInfo" //now let the "Bungee:ItemServerInfo" NamedTrigger to handle the rest
+            //war
+            index = 2
+            address = "127.0.0.1:25502"
+            message = "&a>> Click to move to pvp server"
+            #CALL "Bungee:ItemServerInfo"
+            //mini
+            index = 4
+            address = "127.0.0.1:25503"
+            message = "&a>> Click to move to minigames server"
+            #CALL "Bungee:ItemServerInfo"
+
+            #WAIT 1 //be aware of this part. This makes the loop to wait for one second before proceed
+                    //without the #WAIT, the update will be too fast, and it will be buggy on client side
+            
+            //sky
+            index = 0
+            address = "127.0.0.1:25501"
+            message = "&f>> Click to move to wild server"
+            #CALL "Bungee:ItemServerInfo"
+            //war
+            index = 2
+            address = "127.0.0.1:25502"
+            message = "&f>> Click to move to pvp server"
+            #CALL "Bungee:ItemServerInfo"
+            //mini
+            index = 4
+            address = "127.0.0.1:25503"
+            message = "&f>> Click to move to minigames server"
+            #CALL "Bungee:ItemServerInfo"
+
+            #WAIT 1
+        ENDWHILE
+    ENDIF
+
+    IF trigger == "click" // This is when a player click the slot. Doesn't matter if there is icon or not.
+                          // Still will be called even if the slot is empty.
+        IF isCoolddown // check if the player pressed icon too quickly.
+                       // notice that if isCooldown is not set, it will be treated as false
+                       // check out Conditions section of Wiki for more information.
+            #MESSAGE "&6Please slow down!"
+            #STOP //stop the trigger immediately, so the codes below will not be executed
+        ENDIF
+        
+        isCoolddown = true // set isCooldown to 'true.' This will stop player from clicking the slot until
+                           // isCooldown is set to 'false' again.
+        
+        IF slot == 0
+            #SERVER "skyblock"
+            #BROADCAST "&8[&6ServerMove&8]&7 &6"+$playername+" &7-> &6Wild"
+        ENDIF
+        IF slot == 2
+            //#SERVER "war"
+            //#BROADCAST "&8[&6ServerMove&8]&7 &6"+$playername+" &7-> &6War"
+        ENDIF
+        IF slot == 4
+            #SERVER "minigames"
+            #BROADCAST "&8[&6ServerMove&8]&7 &6"+$playername+" &7-> &6MiniGames"
+        ENDIF
+        
+        #WAIT 1 // wait for one second
+        isCoolddown = false // now set isCooldown to false so player can click the slots again.
+    ENDIF
+
+.../plugins/TriggerReactor/NamedTriggers/Bungee/ItemServerInfo
+
+    //'inventory' inventory to update
+    //'index' item index
+    //'address' address of server
+    //'message' message color
+
+    IF placeholder //check if PlaceholderAPI exists.
+        item = inventory.getItem(index) // get item in the 'index'th slot of the inventory
+        clearLore(item) // first delete all lores
+        addLore(item, placeholder.parse(player, "&7상태&8: &6%pinger_isonline_"+address+"%"))
+        addLore(item, placeholder.parse(player, "&7접속자 수&8: &6%pinger_players_"+address+"%"))
+        addLore(item, placeholder.parse(player, "&7버전&8: &6%pinger_gameversion_"+address+"%"))
+        addLore(item, "")
+        addLore(item, color(message))
+        inventory.setItem(index, item) // you put item back the inventory
+    ENDIF
