@@ -72,6 +72,8 @@ You can also omit the part of the expression if you like. These two examples wil
 
     IF value != null
 
+is identical to
+
     IF value   
 
 ## Examples
