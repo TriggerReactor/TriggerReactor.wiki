@@ -48,14 +48,14 @@ Teleports the player to coordinates x, y, and z.
     * `/trg vars Location some.place.to.tp`
     * `#TP {"some.place.to.tp"}`
 
-### #SOUND `#SOUND player.getLocation() "LEVEL_UP" 1.0 1.0`
+### #SOUND `#SOUND player.getLocation(),"LEVEL_UP",1.0,1.0`
 Plays a sound to the player at the given location. The numbers after the sound name are volume, then pitch. 
 
 * [List of Sounds](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
 * **Volume:** Should be 0.0 to 1.0.
 * **Pitch:** Can be 0.5 to 2.0.
 
-### #SOUNDALL `#SOUNDALL player.getLocation() "LEVEL_UP" 1.0 1.0`
+### #SOUNDALL `#SOUNDALL player.getLocation(),"LEVEL_UP",1.0,1.0`
 Same as #SOUND, except all players can hear it. Volume is a bit different here. It can be higher than 1.0, but it will not increase in volume. Instead, it will start to increase the distance that players can hear the sound.
 
 ### #CALL `#CALL "NamedTrigger"`
