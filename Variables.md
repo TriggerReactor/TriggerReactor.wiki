@@ -80,6 +80,8 @@ Some variables are used by bukkit. These are called internal variables. If we tr
 
 You are going to lose access to all the player information within the trigger. So be careful not use any internal variables when creating local variables.
 
+To find out what variable names are currently used by TR, check out [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods).
+
 ### Working with Variables
 
 You will come across cases where simply putting in a single variable will not be enough. You may need to work with multiple variables and data types in a single executor.
