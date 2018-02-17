@@ -7,7 +7,7 @@
 ### 2. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
 - TR Placeholders
-### 3. Triggers
+### 3. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 - [Click](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger)
 - [Walk](https://github.com/wysohn/TriggerReactor/wiki/WalkTrigger)
 - [Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger)
