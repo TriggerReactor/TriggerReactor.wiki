@@ -45,7 +45,8 @@ Sends a message to the player.
 Teleports the player to coordinates x, y, and z. 
 
 * You can also use a global variable in place of coordinates.
-    * #TP {"some.place.to.tp"}
+    * `/trg vars Location some.place.to.tp`
+    * `#TP {"some.place.to.tp"}`
 
 ### #SOUND `#SOUND player.getLocation() "LEVEL_UP" 1.0 1.0`
 Plays a sound to the player at the given location. The numbers after the sound name are volume, then pitch. 
