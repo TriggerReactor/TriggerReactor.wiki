@@ -170,7 +170,7 @@ Modify the current item's information
     * using LORE SET with index out of the range will fill the lore with empty string until the specified index.
     * LORE DELETE silently fails if index is out of range.
 
-### #SCOREBOARD `#SCOREBOARD "OBJ" "someobjective:dummy" "SLOT" "SIDEBAR"
+### #SCOREBOARD `#SCOREBOARD "OBJ" "someobjective:dummy" "SLOT" "SIDEBAR"`
 Modify the current player's scoreboard. This is individual to each players.
 
 |Type|Value|Usage|
