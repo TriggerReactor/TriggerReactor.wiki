@@ -22,7 +22,7 @@ TIP) Even though you can one line code like this:
 
     /trg i Test create 54 #MESSAGE "HI"
 
-but it's not recommended as it will run every time on inventory open, inventory click, and inventory close. There is a specific variable to distinguishing what has 'triggered' this trigger, so I highly recommend to write your code in in-game code editor or notepad etc.
+It's not recommended as it will run every time on inventory open, inventory click, and inventory close. There is a specific variable to distinguishing what has 'triggered' this trigger, so I highly recommend to write your code in in-game code editor or notepad etc.
 
 ### Trigger behavior (since 0.1.8)
 
