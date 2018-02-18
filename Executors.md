@@ -169,3 +169,20 @@ Modify the current item's information
     * using LORE ADD with index out of the range will add the line to the end of item lore anyway.
     * using LORE SET with index out of the range will fill the lore with empty string until the specified index.
     * LORE DELETE silently fails if index is out of range.
+
+### #SCOREBOARD `#SCOREBOARD "OBJ" "someobjective:dummy" "SLOT" "SIDEBAR"
+Modify the current player's scoreboard. This is individual to each players.
+
+|Type|Value|Usage|
+|:------|:------|:------|
+|OBJ|String, String, String, String, Number|#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" 100|
+|OBJ||#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" null|
+|OBJ|String, String, String, String|#SCOREBOARD "OBJ" "myObjective:someCriteria" "NAME" "displayname"|
+|OBJ||#SCOREBOARD "OBJ" "myObjective:someCriteria" "SLOT" "SIDEBAR"|
+|TEAM|String, String, String, String|#SCOREBOARD "TEAM" "myteam" "ADD" "someplayername"|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "REMOVE" "someplayername"|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "PREFIX" "prefix"|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "SUFFIX" "suffix"|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "NAME" "teamname"|
+|TEAM|String, String, String, Boolean|#SCOREBOARD "TEAM" "myteam" "INVISHARE" true|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "TEAMDAMAGE" false|
