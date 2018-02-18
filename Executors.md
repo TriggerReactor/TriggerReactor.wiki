@@ -175,14 +175,14 @@ Modify the current player's scoreboard. This is individual to each players.
 
 |Type|Value|Usage|
 |:------|:------|:------|
-|OBJ|String, String, String, String, Number|#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" 100|
+|OBJ|String, String, String, Number|#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" 100|
 |OBJ||#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" null|
-|OBJ|String, String, String, String|#SCOREBOARD "OBJ" "myObjective:someCriteria" "NAME" "displayname"|
+|OBJ|String, String, String|#SCOREBOARD "OBJ" "myObjective:someCriteria" "NAME" "displayname"|
 |OBJ||#SCOREBOARD "OBJ" "myObjective:someCriteria" "SLOT" "SIDEBAR"|
-|TEAM|String, String, String, String|#SCOREBOARD "TEAM" "myteam" "ADD" "someplayername"|
+|TEAM|String, String, String|#SCOREBOARD "TEAM" "myteam" "ADD" "someplayername"|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "REMOVE" "someplayername"|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "PREFIX" "prefix"|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "SUFFIX" "suffix"|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "NAME" "teamname"|
-|TEAM|String, String, String, Boolean|#SCOREBOARD "TEAM" "myteam" "INVISHARE" true|
+|TEAM|String, String, Boolean|#SCOREBOARD "TEAM" "myteam" "INVISHARE" true|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "TEAMDAMAGE" false|
