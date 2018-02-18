@@ -3,7 +3,7 @@ _**Activates when GUI is opened, clicked, or closed**_
 In new design, you will have one .yml file which saves the Size of inventory, and pre-defined items for the inventory. Then, you have one flat file that has same name with .yml file; that is the actual code file. Unlike the previous design, you have to specify the slot number yourself and define the behaviors depends on the number of slot.
 
     plugins/TriggerReactor/InventoryTrigger/Test.yml
-    plugins/TriggerReactor/InventoryTrigger/Test
+    plugins/TriggerReactor/InventoryTrigger/Test.trg
 
 ## Creating new Inventory Trigger
 
