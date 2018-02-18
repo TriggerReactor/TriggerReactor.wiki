@@ -186,3 +186,8 @@ Modify the current player's scoreboard. This is individual to each players.
 |TEAM||#SCOREBOARD "TEAM" "myteam" "NAME" "teamname"|
 |TEAM|String, String, Boolean|#SCOREBOARD "TEAM" "myteam" "INVISHARE" true|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "TEAMDAMAGE" false|
+
+* Remarks
+    * Scoreboard will use the current one already set for the player. If scoreboard is not set already, then new one will be created.
+    * For the value for the "SLOT" option of Objective, see [DisplaySlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/DisplaySlot.html) for the names
+    * For the Team, new team will be created each time if the team with provided doesn't exist.
