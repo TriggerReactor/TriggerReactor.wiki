@@ -16,7 +16,7 @@ This will create an Inventory Trigger with capable of 54 slots. **The size shoul
 You can check plugins/TriggerReactor/InventoryTrigger/ folder to see the following two files are created:
 
     plugins/TriggerReactor/InventoryTrigger/Test.yml
-    plugins/TriggerReactor/InventoryTrigger/Test
+    plugins/TriggerReactor/InventoryTrigger/Test.trg
 
 TIP) Even though you can one line code like this:
 
