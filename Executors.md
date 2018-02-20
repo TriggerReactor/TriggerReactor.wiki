@@ -192,15 +192,38 @@ Modify the current player's scoreboard. This is individual to each players.
     * For the value for the "SLOT" option of Objective, see [DisplaySlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/DisplaySlot.html) for the names
     * For the Team, new team will be created each time if the team with provided doesn't exist.
 
-### #BURN
+### #BURN `#BURN 5`
+Burn current player for specified seconds.
 
-### #DOORCLOSE
+* If you want to specify other player or entity, you may use two parameters instead
+    * #BURN <player name> <seconds>
+        * `#BURN "wysohn" 5`
+    * #BURN <entity instance> <seconds>
+        *`#BURN player("wysohn") 5`
+        *Though, if you are not an experienced plugin developer, ignore this one.
 
-### #DOOROPEN
+### #DOORCLOSE `#DOORCLOSE -204, 78, 266`
+Close the door at the specified coordinate.
 
-### #DOORTOGGLE
+### #DOOROPEN `#DOOROPEN -204, 78, 266`
+Open the door at the specified coordinate.
 
-### #DROPITEM
+### #DOORTOGGLE `#DOORTOGGLE -204, 78, 266`
+Open/Close the door at the specified coordinate.
+
+### #DROPITEM `#DROPITEM 1, 1, "NONE", -204, 82, 266`
+Drop item at any location.
+
+* #DROPITEM <ID> <Amount> <Enchantment String> <x> <y> <z>
+    * Enchantment String `EnchantName:Level,EnchantName:Level,...`
+        * [EnchantName](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
+        * `#DROPITEM 1, 1, "LUCK:0,POISON:1", -204, 82, 266`
+        * If you do not want to specify the enchantment, just put "NONE"
+            * `#DROPITEM 1, 1, "NONE", -204, 82, 266` 
+* #DROPITEM <ID> <Data> <Amount> <Enchantment String> <x> <y> <z>
+* #DROPITEM <ID> <Amount> <Enchantment String> <Location instance>
+* #DROPITEM <ID> <Data> <Amount> <Enchantment String> <Location instance>
+* #DROPITEM <ItemStack instance> <Location instance>
 
 ### #FALLINGBLOCK
 
