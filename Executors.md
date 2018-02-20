@@ -247,6 +247,16 @@ Spawn a falling block at the location
 
 ### #LEVERTOGGLE
 
-### #SETBLOCK
+### #SETBLOCK `#SETBLOCK 1, -204, 82, 266`
+Set block at the specified coordinate
 
-### #SIGNEDIT
+* #SETBLOCk {block id} {x} {y} {z}
+* #SETBLOCk {block id} {block data} {x} {y} {z}
+* #SETBLOCk {block id} {Location instance}
+* #SETBLOCk {block id} {block data} {Location instance}
+
+### #SIGNEDIT `#SIGNEDIT 0, "test", -205, 79, 266`
+Change the line of the sign post
+
+* #SIGNEDIT {line index} {new text} {x} {y} {z}
+* #SIGNEDIT {line index} {new text} {Location instance}
