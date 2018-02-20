@@ -214,16 +214,20 @@ Open/Close the door at the specified coordinate.
 ### #DROPITEM `#DROPITEM 1, 1, "NONE", -204, 82, 266`
 Drop item at any location.
 
-* #DROPITEM <ID> <Amount> <Enchantment String> <x> <y> <z>
+* #DROPITEM {ID} {Amount} {Enchantment String} {x} {y} {z}
     * Enchantment String `EnchantName:Level,EnchantName:Level,...`
         * [EnchantName](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
         * `#DROPITEM 1, 1, "LUCK:0,POISON:1", -204, 82, 266`
         * If you do not want to specify the enchantment, just put "NONE"
             * `#DROPITEM 1, 1, "NONE", -204, 82, 266` 
-* #DROPITEM <ID> <Data> <Amount> <Enchantment String> <x> <y> <z>
-* #DROPITEM <ID> <Amount> <Enchantment String> <Location instance>
-* #DROPITEM <ID> <Data> <Amount> <Enchantment String> <Location instance>
-* #DROPITEM <ItemStack instance> <Location instance>
+* #DROPITEM {ID} {Data} {Amount} {Enchantment String} {x} {y} {z}
+* #DROPITEM {ID} {Amount} {Enchantment String} {Location instance}
+* #DROPITEM {ID} {Data} {Amount} {Enchantment String} {Location instance}
+* #DROPITEM {ItemStack instance} {Location instance}
+    * You can therefore can use item saved in global variable
+        * `/trg vars Item {"item.on.hand.saved"}`
+        * `#DROPITEM {"item.on.hand.saved"} location($worldname, -204, 82, 266)`
+            * location function can be found in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-)
 
 ### #FALLINGBLOCK
 
