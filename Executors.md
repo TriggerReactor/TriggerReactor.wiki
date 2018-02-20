@@ -229,7 +229,13 @@ Drop item at any location.
         * `#DROPITEM {"item.on.hand.saved"} location($worldname, -204, 82, 266)`
             * location function can be found in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-)
 
-### #FALLINGBLOCK
+### #FALLINGBLOCK `#FALLINGBLOCK 1, -204, 82, 266`
+Spawn a falling block at the location
+
+* #FALLINGBLOCK {block id} {x} {y} {z}
+* #FALLINGBLOCK {block id} {block data} {x} {y} {z}
+* #FALLINGBLOCK {block id} {Location instance}
+* #FALLINGBLOCK {block id} {block data} {Location instance}
 
 ### #ITEMFRAMEROTATE
 
