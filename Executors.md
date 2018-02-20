@@ -196,9 +196,9 @@ Modify the current player's scoreboard. This is individual to each players.
 Burn current player for specified seconds.
 
 * If you want to specify other player or entity, you may use two parameters instead
-    * #BURN <player name> <seconds>
+    * #BURN {player name} {seconds}
         * `#BURN "wysohn" 5`
-    * #BURN <entity instance> <seconds>
+    * #BURN {Entity instance} {seconds}
         *`#BURN player("wysohn") 5`
         *Though, if you are not an experienced plugin developer, ignore this one.
 
