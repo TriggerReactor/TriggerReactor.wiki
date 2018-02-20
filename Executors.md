@@ -192,28 +192,28 @@ Modify the current player's scoreboard. This is individual to each players.
     * For the value for the "SLOT" option of Objective, see [DisplaySlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/DisplaySlot.html) for the names
     * For the Team, new team will be created each time if the team with provided doesn't exist.
 
-#BURN
+### #BURN
 
-#DOORCLOSE
+### #DOORCLOSE
 
-#DOOROPEN
+### #DOOROPEN
 
-#DOORTOGGLE
+### #DOORTOGGLE
 
-#DROPITEM
+### #DROPITEM
 
-#FALLINGBLOCK
+### #FALLINGBLOCK
 
-#ITEMFRAMEROTATE
+### #ITEMFRAMEROTATE
 
-#ITEMFRAMESET
+### #ITEMFRAMESET
 
-#LEVEROFF
+### #LEVEROFF
 
-#LEVERON
+### #LEVERON
 
-#LEVERTOGGLE
+### #LEVERTOGGLE
 
-#SETBLOCK
+### #SETBLOCK
 
-#SIGNEDIT
+### #SIGNEDIT
