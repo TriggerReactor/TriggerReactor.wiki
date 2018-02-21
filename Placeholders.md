@@ -5,7 +5,7 @@ get the name of the player who triggered your script, you can use the `$playerna
 
 To use these in your script, place them in like so:
 
-    #MESSAGE "Hello " + $playername + "."
+    /trg run #MESSAGE "Hello " + $playername + "."
 
 If my IGN was MidnightSugar, this would output "Hello MidnightSugar.".
 
