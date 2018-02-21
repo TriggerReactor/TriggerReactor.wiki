@@ -110,7 +110,15 @@ IF takeItem() was false, we can make only one conclusion: The player doesn't hav
 Like I said, if you use IF statement, always close it with ENDIF
 
 ### Boolean Placeholders
+Do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of \<boolean> if the type of it is **boolean**. 
 
+    IF $isop
+        #MESSAGE "Hey, you are op!"
+    ELSEIF $haspermission:"some.permission"
+        #MESSAGE "Hey, you are not op but has 'some.permission'!"
+    ELSE
+        #MESSAGE "dang, you have nothing. Sorry!"
+    ENDIF
 
 ### Can IF statement be inside the IF statement?
 
