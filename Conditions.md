@@ -97,8 +97,6 @@ Under **Method Summary**, you will be able to find _takeItem(Player player, int 
 
 Now, just in your intuition, we know that **boolean** is just the value **true** or **false**; what true or false will mean for takeItem() function? Obviously, **it will be true if it successfully take item from the player, but if it fails, it will be false instead.**
 
-**!Plus!**, do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of \<boolean> if the type of it is **boolean**. 
-
 2. `IF takeItem() was true`
 
 I think you already got the idea. IF takeItem() is true, we can assume that takeItem() took item id with 265 and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
@@ -110,6 +108,9 @@ IF takeItem() was false, we can make only one conclusion: The player doesn't hav
 4. `ENDIF`
 
 Like I said, if you use IF statement, always close it with ENDIF
+
+### Boolean Placeholders
+
 
 ### Can IF statement be inside the IF statement?
 
