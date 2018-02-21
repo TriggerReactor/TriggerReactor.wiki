@@ -17,6 +17,7 @@
 - Creating Conditions
   - Boolean Expressions
 - Logical Operators
+- IF statement
 - Null Checking
 ### 7. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
