@@ -31,8 +31,8 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$air|Number||
 |$exp|Number||
 |$explevel|Number||
-|$isop|boolean||
-|$isflying|boolean|If player's fly is enabled. _doesn't necessary flying above ground_|
+|$isop|Boolean||
+|$isflying|Boolean|If player's fly is enabled. _doesn't necessary flying above ground_|
 |$issprinting|Boolean||
 |$isburning|Boolean||
 |$issneaking|Boolean||
@@ -72,7 +72,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |Placeholder|Type|Remark|
 |:------|:------|:------|
 |$group|String|Permission group. **Vault is required**|
-|$haspermission:{String}|boolean|`IF $haspermission:"some.per.mission"`|
+|$haspermission:{String}|Boolean|`IF $haspermission:"some.per.mission"`|
 |$money|Number|`#MESSAGE "you have "+$money+" dollars!"`|
 
 ### Special
