@@ -120,6 +120,30 @@ Do you remember the Boolean type Placeholders (like $isop)? You can plug anythin
         #MESSAGE "dang, you have nothing. Sorry!"
     ENDIF
 
+And obviously, learn what you've learn from this chapter to create boolean value yourself!
+
+    IF $playername == "wysohn"
+        #MESSAGE "your name is wysohn"
+    ELSE
+        #MESSAGE "your name is not wysohn"
+    ENDIF
+
+
+
+    IF $health != $maxhealth
+        #MODIFYPLAYER "HEALTH" $maxhealth
+        #MESSAGE "You are healed!"
+        #MONEY -100
+    ELSE
+        #MESSAGE "you have full health!"
+    ENDIF
+
+
+
+    IF $y >= 128 && $worldname == "world_nether"
+        #MESSAGE "&aI am on top of the nether!!"
+    ENDIF
+
 ### Can IF statement be inside the IF statement?
 
 Of course. Any kind of statements (like loops you will learn in later chapter) can be inside of another statement.
@@ -198,12 +222,6 @@ Here are a few examples to help you understand this concept.
     ELSE
         #MODIFYPLAYER "HEALTH" $maxhealth
         #MESSAGE "&6You have been healed!"
-    ENDIF
-
-
-
-    IF $y >= 128 && $worldname = "world_nether"
-        #MESSAGE "&aI am on top of the nether!!"
     ENDIF
 
 
