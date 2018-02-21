@@ -97,7 +97,7 @@ Under **Method Summary**, you will be able to find _takeItem(Player player, int 
 
 Now, just in your intuition, we know that **boolean** is just the value **true** or **false**; what true or false will mean for takeItem() function? Obviously, **it will be true if it successfully take item from the player, but if it fails, it will be false instead.**
 
-**Plus**, do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of <boolean> if the type of it is **boolean**. 
+**!Plus!**, do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of \<boolean> if the type of it is **boolean**. 
 
 2. `IF takeItem() was **true**`
 
