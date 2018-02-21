@@ -6,8 +6,8 @@ WHILE loop basically will execute the code between itself and ENDWHILE.
 
 Basic structure look like this
 
-    WHILE <some condition>
-        <your codes>
+    WHILE <boolean>
+        <your codes to repeat>
     ENDWHILE
 
 For example, 
