@@ -91,19 +91,21 @@ Well, lets take a look at the example!
 
 First, takeItem() is one of the function you can find in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html).
 
-In CommonFunctions, you might wonder "what the heck are these?" But don't worry! you don't have to know every single part of them. All you need to look at is the **Method Summary**.
+In CommonFunctions, you might wonder "what the heck are these?" But don't worry! **you don't have to know every single part of them**. All you need to look at is the **Method Summary**.
 
-Under Method Summary, you will be able to find takeItem(Player player, int id, int amount) somewhere bottom of the list. You still do not have to worry about all of the components. All you need to understand is that its type is boolean, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because its type is boolean, you can use it in IF statement.
+Under **Method Summary**, you will be able to find _takeItem(Player player, int id, int amount)_ somewhere bottom of the list. You still do not have to worry about all of the components. All you need to understand is that **its type is boolean**, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because takeItem()'s type is **boolean**, **you can use it in IF statement**.
 
-Now, just in your intuition, we know that boolean is just the value true or false; what true or false will mean for takeItem() function? Obviously, it will be true if it successfully take item from the player, but if it fails, it will be false instead.
+Now, just in your intuition, we know that **boolean** is just the value **true** or **false**; what true or false will mean for takeItem() function? Obviously, **it will be true if it successfully take item from the player, but if it fails, it will be false instead.**
 
-2. IF takeItem() was true
+**Plus**, do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of <boolean> if the type of it is **boolean**. 
+
+2. IF takeItem() was **true**
 
 I think you already got the idea. IF takeItem() is true, we can assume that takeItem() took item id with 265 and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
 
-3. IF takeItem() was false
+3. IF takeItem() was **false**
 
-IF takeItem() was false, we can make only one conclusion. The player doesn't have enough amount of item. In this case, player doesn't have item with id 265 at all. Therefore, code 6 will run.
+IF takeItem() was false, we can make only one conclusion: The player doesn't have enough amount of item. In this case, player doesn't have item with id 265 at all. Therefore, code 6 will run as **ELSE statement will run if any of IF or ELSEIF statement doesn't have boolean value true**
 
 4. ENDIF
 
