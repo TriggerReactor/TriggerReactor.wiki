@@ -217,15 +217,6 @@ is identical to
 
 Here are a few examples to help you understand this concept.
 
-    IF $health == $maxhealth
-        #MESSAGE "&cYou already have full health!"
-    ELSE
-        #MODIFYPLAYER "HEALTH" $maxhealth
-        #MESSAGE "&6You have been healed!"
-    ENDIF
-
-
-
     IF $gamemode == "SURVIVAL"
         IF $money >= 1000
             #GIVE item(276 1)
