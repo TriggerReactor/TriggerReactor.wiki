@@ -101,4 +101,6 @@ For example,
         p.getInventory().addItem({"items.testItem"})
     ENDFOR
 
-This will give item saved in global variable "items.testItem" to every player currently online. (getPlayers() will be soon added to CommonFunctions)
+This will give item saved in global variable "items.testItem" to every player currently online. 
+
+For description about getPlayers(), see [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#getPlayers--)
