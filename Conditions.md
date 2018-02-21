@@ -99,11 +99,11 @@ Now, just in your intuition, we know that **boolean** is just the value **true**
 
 **!Plus!**, do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of \<boolean> if the type of it is **boolean**. 
 
-2. `IF takeItem() was **true**`
+2. `IF takeItem() was true`
 
 I think you already got the idea. IF takeItem() is true, we can assume that takeItem() took item id with 265 and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
 
-3. `IF takeItem() was **false**`
+3. `IF takeItem() was false`
 
 IF takeItem() was false, we can make only one conclusion: The player doesn't have enough amount of item. In this case, player doesn't have item with id 265 at all. Therefore, code 6 will run as **ELSE statement will run if any of IF or ELSEIF statement doesn't have boolean value true**
 
