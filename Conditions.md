@@ -120,7 +120,7 @@ Do you remember the Boolean type Placeholders (like $isop)? You can plug anythin
         #MESSAGE "dang, you have nothing. Sorry!"
     ENDIF
 
-And obviously, learn what you've learn from this chapter to create boolean value yourself!
+And obviously, implement what you've learn from this chapter to create boolean value yourself!
 
     IF $playername == "wysohn"
         #MESSAGE "your name is wysohn"
