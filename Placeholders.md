@@ -3,7 +3,7 @@
 Placeholders are used to reference variables within your server. For example, if you want to
 get the name of the player who triggered your script, you can use the `$playername` placeholder.
 
-To use these in your script, place them in like so:
+Try it yourself:
 
     /trg run #MESSAGE "Hello " + $playername + "."
 
