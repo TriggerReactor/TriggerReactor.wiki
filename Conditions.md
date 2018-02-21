@@ -99,17 +99,17 @@ Now, just in your intuition, we know that **boolean** is just the value **true**
 
 **Plus**, do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of <boolean> if the type of it is **boolean**. 
 
-2. IF takeItem() was **true**
+2. `IF takeItem() was **true**`
 
 I think you already got the idea. IF takeItem() is true, we can assume that takeItem() took item id with 265 and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
 
-3. IF takeItem() was **false**
+3. `IF takeItem() was **false**`
 
 IF takeItem() was false, we can make only one conclusion: The player doesn't have enough amount of item. In this case, player doesn't have item with id 265 at all. Therefore, code 6 will run as **ELSE statement will run if any of IF or ELSEIF statement doesn't have boolean value true**
 
-4. ENDIF
+4. `ENDIF`
 
-Like I said, if you use IF statement, always closes it with ENDIF
+Like I said, if you use IF statement, always close it with ENDIF
 
 ### Can IF statement be inside the IF statement?
 
@@ -128,7 +128,7 @@ For the above code, what can you expect?
 
 If any x value is less than 10, it will pass the `IF x < 10`, but it might not pass inner IF `IF x < 6`. Confusing? Lets put some number in the x.
 
-* Case 1) Lets say 11 was in x.
+* Case 1) `11 was in x`
 In this case, x < 10 will become false as 11 is bigger than 10. Therefore, the code inside it will never run, and the `IF x < 6` will have no chance to be executed at all.
 
 Result:
@@ -136,7 +136,7 @@ Result:
     code finished
     
 
-* Case 2) 8 was in x.
+* Case 2) `8 was in x`
 Now in this case, x < 10 will become true; therefore, codes in it will be executed. But how about the inner IF statement? we still have 8 in x, so if we compare x < 6, it will become false as 8 is bigger than 6. Therefore codes in the inner IF statement will be ignored. Like I'm keep reminding you, I ended this IF statement with ENDIF already.
 
 However, `#MESSAGE "x is smaller than 10"` doesn't belong to the inner statement (as we already used ENDIF to denote the end of inner IF statement), it will be still executed. Therefore, player will see the message `x is smaller than 10`
@@ -146,7 +146,7 @@ Result:
     x is smaller than 10
     code finished
 
-* Case 3) 2 was in x.
+* Case 3) `2 was in x`
 In this case, x < 10 will be true obviously, so the codes in it will be executed until it meets the ENDIF.
 
 In outer statement, we once again find inner IF statement, but for this time, x < 6 will become true as 2 is definitely smaller than 6. Now the codes in it will be executed and will show message `x is smaller than 6`
