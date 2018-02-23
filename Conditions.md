@@ -1,8 +1,8 @@
 Conditions in Trigger Reactor are very powerful. You can compare any two values together and run scripts based on whether it passes or not.
 
-## Creating Conditions
+# Creating Conditions
 
-### Boolean Expressions
+## Boolean Expressions
 
 A boolean expression is an expression that can be either **TRUE** or **FALSE** which are called **boolean**s. They evaluate two values with the use of boolean operators ==, !=, >, <, >=, and <=.
 
