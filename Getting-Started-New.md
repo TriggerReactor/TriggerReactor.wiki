@@ -2,7 +2,7 @@
 
 ## Overview
 
-Trigger reactor (TR) has two main components: **Triggers** and **Scripts**. 
+Trigger Reactor (TR) has two main components: **Triggers** and **Scripts**. 
 
 ### Triggers
 
@@ -31,11 +31,32 @@ Scripts can contain:
 * Arrays
 * Loops
 
-## Creating Scripts
+#### Very Useful Tip:
 
+You can run a script without a trigger by using the command `/trg run <script>`. This is useful for debugging purposing if you are experiencing errors, or if you want to see how certain variables/placeholders will be parsed.
 
+For example:
 
+`/trg run #MESSAGE "My name is" + $playername`
 
+Run multiple scripts by using a semi-colon:
 
+`/trg run #MESSAGE "Spawning a creeper."; #SPAWN "CREEPER"`
 
+## How TR Interprets your Scripts
 
+Trigger Reactor will read your script from left to right, then top to bottom.
+
+    #MESSAGE "First"; #MESSAGE "Second"
+    #MESSAGE "Third"
+
+### Separating Scripts
+
+You can separate scripts by using a semi-colon, or by creating a new line. The above example has three different
+scripts that will run in the specified order. (First, Second, then Third)
+
+## Script Syntax
+
+Syntax is the language used by TR in order to run your scripts. If your syntax is incorrect, then you will get errors and your script will not work.
+
+### Comments
