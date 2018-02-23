@@ -18,7 +18,7 @@ A boolean expression is an expression that can be either **TRUE** or **FALSE** w
 Here are some examples of valid boolean expressions.
 
 * `$isop` - This placeholder is **boolean** itself. You do not need any comparison in fact
-    * `IF $isop` is identical to `IF $isop == true`
+    * `$isop` is identical to `$isop == true`
 * `myLocalVariable != 10` - Checks if local variable does not equal 10.
 * `{"myGlobalVariable"} >= 10` - Checks if global variable is greater or equal to 10.
 
