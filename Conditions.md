@@ -15,6 +15,8 @@ A boolean expression is an expression that can be either **TRUE** or **FALSE** w
 |a >= b|a is greater than or equal to b|
 |a <= b|a is less than or equal to b|
 
+**The result will be always boolean value.** `1 == 1 will become true` `1 > 5 will become false`
+
 Here are some examples of valid boolean expressions.
 
 * `$isop` - This placeholder is **boolean** itself. You do not need any comparison in fact
@@ -25,6 +27,8 @@ Here are some examples of valid boolean expressions.
 ## Logical Operators
 
 There are times where you will need to check more than one expression at the same time. Instead of stacking IF ELSE statements, you can use these additional operators in your conditions.
+
+**Logical Operators can be used with boolean values only!**
 
 ### &&(AND) Operator
 In order for this condition to pass, both expressions must be true. If one or both of them are false, then the entire condition will fail.
