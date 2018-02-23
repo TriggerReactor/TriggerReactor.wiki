@@ -33,23 +33,23 @@ There are times where you will need to check more than one expression at the sam
 ### &&(AND) Operator
 In order for this condition to pass, both expressions must be true. If one or both of them are false, then the entire condition will fail.
 
-* `1 == 1 && 2 == 2` - PASS
-* `1 == 2 && 2 == 2` - FAIL
-* `1 == 2 && 1 == 2` - FAIL
+* `1 == 1 && 2 == 2` - PASS    ---    `true && true`
+* `1 == 2 && 2 == 2` - FAIL    ---    `false && true`
+* `1 == 2 && 1 == 2` - FAIL    ---    `false && false`
 
 ### ||(OR) Operator
 In order for this condition to pass, one or both of the expressions must be true. If both are false however, then the condition will fail.
 
-* `1 == 1 || 2 == 2` - PASS
-* `1 == 2 || 2 == 2` - PASS
-* `1 == 2 || 1 == 2` - FAIL
+* `1 == 1 || 2 == 2` - PASS    ---    `true || true`
+* `1 == 2 || 2 == 2` - PASS    ---    `false || true`
+* `1 == 2 || 1 == 2` - FAIL    ---    `false || false`
 
 ### !(NOT) Operator
 This operator will flip the condition. It the condition was original false, using the NOT operator will make it true.
 
-* `!(1 == 1)` - FAIL
-* `!(1 == 2 && 2 == 2)` - PASS
-* `!(1 == 2 || 1 == 2)` - PASS
+* `!(1 == 1)` - FAIL    ---    `!(true)`
+* `!(1 == 2 && 2 == 2)` - PASS    ---    `!(false && true)`
+* `!(1 == 2 || 1 == 2)` - PASS    ---    `!(false || false)`
 
 # IF statement
 Here comes the IF statement! This is where things gets really fun. Now you are fully armed with variables and specially, Boolean operations, you are now capable of controlling the flow of the code. How you do that? Use IF statement.
