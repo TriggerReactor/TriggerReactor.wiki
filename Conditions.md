@@ -184,7 +184,7 @@ Result:
     x is smaller than 10
     code finished
 
-## Null Checking
+# Null Checking
 Null basically means "does not exist". For example, if you trying to compare a value to a undefined variable, it will return as "Null". Here is an example of null checking:
 
     IF {"points"} == null
@@ -205,7 +205,7 @@ is identical to
 
     IF value   
 
-## Examples
+# Examples
 
 Here are a few examples to help you understand this concept.
 
