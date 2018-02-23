@@ -2,14 +2,6 @@ Conditions in Trigger Reactor are very powerful. You can compare any two values 
 
 ## Creating Conditions
 
-Conditions are created by using IF ELSE statements. This is the basic structure:
-
-    IF <Boolean Expression>
-        <SCRIPT to run if condition passes>
-    ELSE
-        <SCRIPT to run if condition fails>
-    ENDIF
-
 ### Boolean Expressions
 
 A boolean expression is an expression that can be either **TRUE** or **FALSE** which are called **boolean**s. They evaluate two values with the use of boolean operators ==, !=, >, <, >=, and <=.
