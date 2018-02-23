@@ -59,4 +59,25 @@ scripts that will run in the specified order. (First, Second, then Third)
 
 Syntax is the language used by TR in order to run your scripts. If your syntax is incorrect, then you will get errors and your script will not work.
 
-### Comments
+### Data Types
+
+There are three main data types in Trigger Reactor:
+* Numbers
+* Strings (Text)
+* Boolean Values (True/False)
+
+#### Numbers
+You can do almost any mathematical operation on numbers, using order of operations.
+
+|Operator|Usage|Example|Output|
+|:------|:------|:------|:------|
+|+|Addition|10 + 2|12|
+|-|Subtraction|10 - 2|8|
+|*|Multiplication|10 * 2|20|
+|/|Division|10 / 2|5|
+|()|Brackets|10 * (3 - 2)|10|
+
+#### Strings (Text)
+Strings must **always** be surrounded by double quotes! If you do not put in double quotes, TR will treat as a [Local Variable](https://github.com/wysohn/TriggerReactor/wiki/Variables).
+
+
