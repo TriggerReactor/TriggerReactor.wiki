@@ -47,10 +47,10 @@ This operator will flip the condition. It the condition was original false, usin
 * `!(1 == 2 && 2 == 2)` - PASS
 * `!(1 == 2 || 1 == 2)` - PASS
 
-## IF statement
+# IF statement
 Here comes the IF statement! This is where things gets really fun. Now you are fully armed with variables and specially, Boolean operations, you are now capable of controlling the flow of the code. How you do that? Use IF statement.
 
-### Basic structure
+## Basic structure
 
     IF <boolean>
         <codes to run if the provided boolean is true>
@@ -67,7 +67,7 @@ Here comes the IF statement! This is where things gets really fun. Now you are f
 * If you started your IF statement, you need to specify ENDIF to denote where is the end of the IF statement.
 * ELSEIF and ELSE statement can be omitted if you do not want it
 
-### Example
+## Example
 
 Well, lets take a look at the example!
 
@@ -136,7 +136,7 @@ And obviously, implement what you've learn from this chapter to create boolean v
         #MESSAGE "&aI am on top of the nether!!"
     ENDIF
 
-### Can IF statement be inside the IF statement?
+## Can IF statement be inside the IF statement?
 
 Of course. Any kind of statements (like loops you will learn in later chapter) can be inside of another statement.
 
