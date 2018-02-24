@@ -43,6 +43,25 @@ Run multiple scripts by using a semi-colon:
 
 `/trg run #MESSAGE "Spawning a creeper."; #SPAWN "CREEPER"`
 
+----------------------------------------
+### Executors
+Executors are what makes things actually happen. You can set the time of day, or teleport them to a different location.
+The #MESSAGE in the examples is also an executor.
+
+* `#MESSAGE`
+* `#SPAWN`
+
+Here is a full list of executors currently available: [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
+
+-----------------------------------------
+### Placeholders
+Placeholders are ,used to reference variables within your server. You can use them to get a players name for example.
+
+* `$playername`
+
+A full list of placeholders is available here: [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
+
+----------------------------------------
 ## How TR Interprets your Scripts
 
 Trigger Reactor will read your script from left to right, then top to bottom.
