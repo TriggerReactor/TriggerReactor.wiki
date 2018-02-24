@@ -106,7 +106,7 @@ For example:
 * `"I am " + 10 + " years old."` will output `I am 10 years old.`
 
 #### Boolean Values (True/False)
-Boolean Values are still strings, so they also must be surrounded by double quotes. They are most often used in
+Boolean is value either be **true** or **false**. They are most often used in
 [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions).
 
 ### Comments
