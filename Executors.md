@@ -264,7 +264,7 @@ Change the line of the sign post
 ### #MYSQL `#MYSQL "myValue" "Hoho"`
 Save value into Mysql database.
 
-* The value part can be String, Number, or Boolean
+* The value part can be **String**, **Number**, or **Boolean**
 * For Advanced User Only:
     * You may use any value that implements Serializable interface.
     * ObjectOutputStream is used to serialize the data into string before saving into Mysql.
