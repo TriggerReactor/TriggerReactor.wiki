@@ -268,3 +268,4 @@ Save value into Mysql database.
 * For Advanced User Only:
     * You may use any value that implements Serializable interface.
     * ObjectOutputStream is used to serialize the data into string before saving into Mysql.
+    * Even though TR uses pooled connection, it's always best practice to use MYSQL operation only in asynchronous Triggers.
