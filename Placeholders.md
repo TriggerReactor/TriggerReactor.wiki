@@ -79,7 +79,9 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |Placeholder|Type|Remark|
 |:------|:------|:------|
 |$mysql:{String}|*Depends|Get value from mysql associated with provided key.|
-* Evaluated value type can differet depends on what value you put using #MYSQL Executor.
+* Evaluated value type can different depends on what value you put using #MYSQL Executor.
+* For Advanced User:
+    * Even though TR uses pooled connection, it's always best practice to use MYSQL operation only in asynchronous Triggers.
 
 ### Special
 |Placeholder|Type|Remark|
