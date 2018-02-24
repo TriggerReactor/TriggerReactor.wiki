@@ -78,6 +78,31 @@ You can do almost any mathematical operation on numbers, using order of operatio
 |()|Brackets|10 * (3 - 2)|10|
 
 #### Strings (Text)
-Strings must **always** be surrounded by double quotes! If you do not put in double quotes, TR will treat as a [Local Variable](https://github.com/wysohn/TriggerReactor/wiki/Variables).
+Strings must **always** be surrounded by double quotes! If you do not put in double quotes, TR will treat as a [Local Variable](https://github.com/wysohn/TriggerReactor/wiki/Variables), or a number.
 
+You can add strings and numbers together by using **concatenation**. Do this by using the + operator.
 
+For example:
+* `"My name is " + "Bob."` will output `My name is Bob.`
+* `"I am " + 10 + " years old."` will output `I am 10 years old.`
+
+#### Boolean Values (True/False)
+Boolean Values are still strings, so they also must be surrounded by double quotes. They are most often used in
+[Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions).
+
+### Comments
+Comments are completely ignored by TR's compiler. So you can add notes to your scripts without throwing any errors. This
+is also useful for disabling scripts without having to delete them.
+
+There are two types of comments:
+
+#### Single-Line Comments
+You can comment out a single line by putting double slashes in front of it.
+
+`//#MESSAGE "This is a comment and will not be run."`
+
+#### Multi-Line Comments
+You can comment multiple scripts by using `/*` and `*/`.
+
+    /*#MESSAGE "This script will not be run"
+    #MESSAGE "Nor will this one."*/
