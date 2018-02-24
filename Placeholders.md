@@ -75,6 +75,12 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$haspermission:{String}|Boolean|`IF $haspermission:"some.per.mission"`|
 |$money|Number|`#MESSAGE "you have "+$money+" dollars!"`|
 
+### Mysql
+|Placeholder|Type|Remark|
+|:------|:------|:------|
+|$mysql:{String}|*Depends|Get value from mysql associated with provided key.|
+* Evaluated value type can differet depends on what value you put using #MYSQL Executor.
+
 ### Special
 |Placeholder|Type|Remark|
 |:------|:------|:------|
