@@ -7,9 +7,9 @@
 ### 2. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
 - TR Placeholders
-### 3. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
-### 4. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
+### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
+### 4. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 ### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
 - Local Variables
 - Global Variables
