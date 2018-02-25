@@ -37,6 +37,8 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$isburning|Boolean||
 |$issneaking|Boolean||
 |$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [TypeNames](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)|
+|$emptyslot|Number|Get first empty slot index of inventory. -1 if inventory is full.|
+|$emptyslots|Number|Get number of empty slots in inventory.|
 
 ### Location
 |Placeholder|Type|Remark|
@@ -88,6 +90,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |:------|:------|:------|
 |$random:{Number}|Number|`#MESSAGE "From 0 to 5: "+$random:6`|
 |$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: "+$ramdon:1:7`|
+|$currenttimeseconds|Number|Get epoch time(seconds passed since Jan 1st, 1970) in seconds.|
 -----------------------------------
 
 ## Planned
