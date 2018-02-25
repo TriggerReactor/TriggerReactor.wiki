@@ -91,7 +91,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |:------|:------|:------|
 |$random:{Number}|Number|`#MESSAGE "From 0 to 5: "+$random:6`|
 |$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: "+$ramdon:1:7`|
-|$currenttimeseconds|Number|Get epoch time(seconds passed since Jan 1st, 1970) in seconds.|
+|$currenttimeseconds|Number|Get epoch time(time passed since Jan 1st, 1970) in seconds.|
 -----------------------------------
 
 ## Planned
