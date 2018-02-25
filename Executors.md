@@ -269,3 +269,8 @@ Save value into Mysql database.
     * You may use any value that implements Serializable interface.
     * ObjectOutputStream is used to serialize the data into string before saving into Mysql.
     * Even though TR uses pooled connection, it's always best practice to use MYSQL operation only in asynchronous Triggers.
+
+### #CLEARPOTION `#CLEARPOTION`
+Clear all potion effects
+
+* If you want to clear a specific potion type only, provide it as argument. `#CLEARPOTION "LUCK"`
