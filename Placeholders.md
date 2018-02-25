@@ -69,6 +69,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$helditemdisplayname|String|held item display name if exists|
 |$helditemid|Number|held item id|
 |$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
+|$helditemhasenchant:{String}|Boolean|`IF $helditemhasenchant:"LUCK"`|
 
 ### Vault
 |Placeholder|Type|Remark|
