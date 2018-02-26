@@ -54,7 +54,7 @@ Here is a full list of executors currently available: [Executors](https://github
 
 -----------------------------------------
 ### Placeholders
-Placeholders are ,used to reference variables within your server. You can use them to get a players name for example.
+Placeholders are used to reference variables within your server. You can use them to get a players name for example.
 
 * `$playername`
 
