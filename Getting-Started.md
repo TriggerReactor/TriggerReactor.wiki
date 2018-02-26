@@ -45,7 +45,7 @@ Run multiple scripts by using a semi-colon:
 
 ----------------------------------------
 ### Executors
-Executors are what makes things actually happen. You can set the time of day, or teleport them to a different location.
+Executors are what makes things actually happen. You can set the time of day, or teleport them to a different location for example.
 
 * `#MESSAGE`
 * `#SPAWN`
