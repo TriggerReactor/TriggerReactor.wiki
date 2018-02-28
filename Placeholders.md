@@ -70,6 +70,9 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$helditemid|Number|held item id|
 |$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
 |$helditemhasenchant:{String}|Boolean|`IF $helditemhasenchant:"LUCK"`|
+|$helditemhasenchant:{String}:{Number}|Boolean|`IF $helditemhasenchant:"LUCK":1`|
+
+* $helditemhasenchant with level less than 1 will be ignored.
 
 ### Vault
 |Placeholder|Type|Remark|
