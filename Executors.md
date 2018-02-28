@@ -42,7 +42,7 @@ Sends a message to console.
 ### #MESSAGE `#MESSAGE "Hello There!"`
 Sends a message to the player.
 
-* To send multiple lines of messages, separate them with spaces
+* To send multiple lines of messages, separate them with spaces or comma
     * `#MESSAGE "Hello There!" "How are you?" "Welcome!"`
 
 ### #TP `#TP 100, 60, 100`
