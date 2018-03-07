@@ -38,6 +38,13 @@
 |args|Array(of String) -- the arguments that the player have entered. args[0] for first argument, args[1] for second, ...|
 |argslength|Number -- number of argumenets. Equivalent to args.length|
 
+* Sign Trigger
+
+|Variables|Link|
+|:------|:------:|
+|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
+|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
+
 * Inventory Trigger
 
 |Variables|Link|
