@@ -80,6 +80,8 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$group|String|Permission group. **Vault is required**|
 |$haspermission:{String}|Boolean|`IF $haspermission:"some.per.mission"`|
 |$money|Number|`#MESSAGE "you have "+$money+" dollars!"`|
+|$prefix|String||
+|$suffix|String||
 
 ### Mysql
 |Placeholder|Type|Remark|
