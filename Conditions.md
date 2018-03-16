@@ -192,9 +192,9 @@ Result:
 Null basically means "does not exist". For example, if you trying to compare a value to a undefined variable, it will return as "Null". Here is an example of null checking:
 
     IF {"points"} == null
-        {"points"} == 10
+        {"points"} = 10
     ELSE
-        {"points"} == {"points"} + 1
+        {"points"} = {"points"} + 1
     ENDIF
 
 In this example, the first time you run the trigger, it will create the variable and give it a value of 10. The next time your run the trigger, it will add 1 to your existing variable.
