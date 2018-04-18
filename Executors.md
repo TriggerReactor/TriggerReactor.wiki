@@ -2,7 +2,7 @@ Executors are the command you can use in the trigger. #MESSAGE is one of the exe
 
 Try it yourself:
 
-`/trg run #POTION, "LUCK", 100`
+`/trg run #POTION "LUCK", 100`
 
 # Common Executors
 
