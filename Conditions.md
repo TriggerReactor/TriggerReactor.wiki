@@ -225,7 +225,7 @@ In this case, the value can be either true, false, or null. By using the above s
 
 _**2) IF value is number**_
 
-In this case, the **value will be false if and only if 0**(or 0.0 if decimal). All **other values will be treated as true**. If you are familiar with C language, it's same concept.
+In this case, the **value will be false if and only if 0**(or 0.0 if decimal). All **other values will be treated as true.** If you are familiar with C language, it's same concept.
 
 _**3) IF value is other than null**_
 
