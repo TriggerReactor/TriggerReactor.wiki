@@ -209,6 +209,28 @@ is identical to
 
     IF value   
 
+### Rules
+
+Assuming you are using the IF statement like below
+
+    IF value
+        ...
+    ENDIF
+
+There are some rules apply for this case.
+
+**1. IF value is boolean**
+
+In this case, the value can be either true, false, or null. By using the above statement, **IF statement will treat the value as true if and only if the value is actual boolean value true**. if it's **null or false, it will be treated as false.**
+
+**2. IF value is number**
+
+In this case, the **value will be false if and only if 0**(or 0.0 if decimal). All **other values will be treated as true**. If you are familiar with C language, it's same concept.
+
+**3. IF value is other than null**
+
+For this last case, anything other than the special condition listed above, **if the value is not null, it's always true. **
+
 # Examples
 
 Here are a few examples to help you understand this concept.
