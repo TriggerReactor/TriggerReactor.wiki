@@ -13,5 +13,6 @@ Now you know where are the list of Placeholders and Executors; **you need to wri
 - [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger) : Activates when GUI is opened, clicked, or closed
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger) : Repeat itself within specified interval
 
-# Available internal variables
+## Available internal variables
 
+[Accessing-Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods)
