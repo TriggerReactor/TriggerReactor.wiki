@@ -12,3 +12,6 @@ Now you know where are the list of Placeholders and Executors; **you need to wri
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger) : Activates when any events(This includes Custom Events created by third party plugins) occurs. 
 - [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger) : Activates when GUI is opened, clicked, or closed
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger) : Repeat itself within specified interval
+
+# Available internal variables
+
