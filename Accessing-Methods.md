@@ -1,4 +1,4 @@
-# List of Java Docs and Internal Variables
+# List Internal Variables and Its Java-Docs
 
 ## Work on Most Triggers
 
