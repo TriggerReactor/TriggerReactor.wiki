@@ -1,7 +1,6 @@
-# Access Methods
-### List of Java Docs and Internal Variables
+# List of Java Docs and Internal Variables
 
-* Work on Most Triggers
+## Work on Most Triggers
 
 |Variables|Link|
 |:------|:------:|
@@ -16,21 +15,21 @@
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|
 
 
-* Click Trigger
+## Click Trigger
 
 |Variables|Link|
 |:------|:------:|
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
 
-* Walk Trigger
+## Walk Trigger
 
 |Variables|Link|
 |:------|:------:|
 |from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
 |to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
 
-* Command Trigger
+## Command Trigger
 
 |Variables|Link|
 |:------|:------:|
@@ -38,14 +37,14 @@
 |args|Array(of String) -- the arguments that the player have entered. args[0] for first argument, args[1] for second, ...|
 |argslength|Number -- number of argumenets. Equivalent to args.length|
 
-* Sign Trigger
+## Sign Trigger
 
 |Variables|Link|
 |:------|:------:|
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
 
-* Inventory Trigger
+## Inventory Trigger
 
 |Variables|Link|
 |:------|:------:|
@@ -54,7 +53,7 @@
 |slot|Number -- Clicked slot number|
 |trigger|String -- indicates what event activated this trigger. (open, click, and close)|
 
-* Repeat Trigger
+## Repeat Trigger
 
 |Variables|Link|
 |:------|:------:|
