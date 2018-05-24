@@ -43,7 +43,7 @@ then it's successfully deleted.
 
 ## Useful Data-Types (Advanced)
 
-|Data Type|
-|:------|
-|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
-|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
+|Data Type|Description|
+|:------|:------|
+|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block|
+|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items|
