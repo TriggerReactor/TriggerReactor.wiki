@@ -40,8 +40,8 @@ To delete command trigger, use the following command:
 
 ## Internal Variables
 
-|Variables|Data Type|Description|
+|Variable|Data Type|Description|
 |:------|:------|:------:|
 |command|String|The actual command string|
 |args|Array\<String>|The arguments that the player have entered. args[0] for first argument, args[1] for second, ...|
-|argslength|Number|The number of arguments. Equivalent to args.length|
+|argslength|Number|The number of arguments. Equivalent to `args.length`|
