@@ -31,9 +31,9 @@ walk right above the block you've clicked and see if it really works!
 
 you may edit the trigger by shift-right click on the WalkTrigger with a bone in your hand.
 
-## Deleting Click Trigger
+## Deleting Walk Trigger
 
-To delete a Click Trigger, hold BONE on your main hand, and left click where the Click Trigger is set.
+To delete a Walk Trigger, hold BONE on your main hand, and left click where the Walk Trigger is set.
 
 if you see a message
 
@@ -43,7 +43,7 @@ then it's successfully deleted.
 
 ## Internal Variables
 
-|Variables|Link|
-|:------|:------:|
+|Variable|Type|Description|
+|:------|:------|:------:|
 |from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
 |to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
