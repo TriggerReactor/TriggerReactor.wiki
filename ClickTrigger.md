@@ -41,9 +41,9 @@ if you see a message
 
 then it's successfully deleted.
 
-## Usable Data-Types
+## Useful Data-Types (Advanced)
 
-|Data Type|Java Doc|
+|Data Type|
 |:------|:------:|
-|Block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
-|ItemStack|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
+|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
+|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
