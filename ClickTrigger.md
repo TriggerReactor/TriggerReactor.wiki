@@ -41,7 +41,7 @@ if you see a message
 
 then it's successfully deleted.
 
-## Useful Data-Types (Advanced)
+## Useful Data-Types
 
 |Data Type|Description|
 |:------|:------|
