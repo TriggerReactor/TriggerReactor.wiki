@@ -41,9 +41,9 @@ if you see a message
 
 then it's successfully deleted.
 
-## Useful Data-Types
+## Variables
 
-|Data Type|Description|
-|:------|:------|
-|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block|
-|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items|
+|Variable|Type|Description|
+|:------|:------|:------|
+|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block|
+|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items|
