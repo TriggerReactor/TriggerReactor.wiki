@@ -40,3 +40,10 @@ if you see a message
     A trigger has deleted.
 
 then it's successfully deleted.
+
+## Internal Variables
+
+|Variables|Link|
+|:------|:------:|
+|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
+|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
