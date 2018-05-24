@@ -42,6 +42,8 @@ To delete a Click Trigger, hold BONE on your main hand, and **left click** where
 
 ## Internal Variables
 
+You can use these variables in your click triggers.
+
 |Variable|Type|Description|
 |:------|:------|:------|
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block|
