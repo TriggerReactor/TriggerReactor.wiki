@@ -2,7 +2,7 @@
 Now you know where are the list of Placeholders and Executors; **you need to write your script**. Pick appropriate Trigger that will execute your script.
 
 #### **Beginner**
-- [Click/Walk](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger) : Activates when a player click a block.
+- [Click/Walk](https://github.com/wysohn/TriggerReactor/wiki/ClickTrigger) : Activates when a player clicks or walks on a block.
 - [Command](https://github.com/wysohn/TriggerReactor/wiki/CommandTrigger) : Activates when a player use command
 #### **Intermediate**
 - [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger) : Activates when a player enter/exit the specified region
