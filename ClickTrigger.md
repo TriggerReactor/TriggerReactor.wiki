@@ -33,7 +33,7 @@ There are two methods you can edit the click trigger.
 
 The first method is by **shift-right clicking** the trigger with the bone tool. 
 
-The second method is by opening the ClickTrigger folder and finding the file using it coordinates. Open with a word processor of your choice, for example Notepad++. This is recommended for more advanced scripts.
+The second method is by opening the ClickTrigger folder and finding the file using it coordinates. This is recommended for more advanced scripts.
 
 ## Deleting Click Trigger
 
