@@ -106,3 +106,9 @@ Unlike Start/Stop, it doesn't terminate the repetition, but it just pauses it un
 Simply use following command:
 
     /trg r MyRepeat delete
+
+## Internal Variables
+
+|Variables|Link|
+|:------|:------:|
+|trigger|String -- indicates what event activated this trigger. (init, repeat, and stop)|
