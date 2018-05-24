@@ -109,6 +109,6 @@ Simply use following command:
 
 ## Internal Variables
 
-|Variables|Link|
-|:------|:------:|
-|trigger|String -- indicates what event activated this trigger. (init, repeat, and stop)|
+|Variable|Data Type|Description|
+|:------|:------|:------:|
+|trigger|String|Indicates what event activated this trigger. (init, repeat, and stop)|
