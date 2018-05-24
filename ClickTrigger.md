@@ -41,9 +41,9 @@ if you see a message
 
 then it's successfully deleted.
 
-## Internal Variables
+## Usable Data-Types
 
-|Variables|Link|
+|Data Type|Java Doc|
 |:------|:------:|
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
