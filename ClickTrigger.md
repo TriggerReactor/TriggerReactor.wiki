@@ -41,7 +41,7 @@ if you see a message
 
 then it's successfully deleted.
 
-## Variables
+## Internal Variables
 
 |Variable|Type|Description|
 |:------|:------|:------|
