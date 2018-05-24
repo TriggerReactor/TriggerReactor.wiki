@@ -237,9 +237,9 @@ some UTF-8 symbols doesn't work with text editors, and minecraft color code is o
 
 ## Internal Variables
 
-|Variables|Link|
+|Variable|Data Type|Description|
 |:------|:------:|
-|inventory|[Inventory](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html)|
-|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
-|slot|Number -- Clicked slot number|
-|trigger|String -- indicates what event activated this trigger. (open, click, and close)|
+|inventory|[Inventory](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html)||
+|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)||
+|slot|Number|Clicked slot number|
+|trigger|String|Indicates what event activated this trigger. (open, click, and close)|
