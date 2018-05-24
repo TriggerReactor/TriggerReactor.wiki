@@ -1,9 +1,4 @@
-_**Click triggers activate when a player clicks a block.**_
-_**Walk triggers activate when a player walks over a block.**_
-
-**Difficulty:** Beginner
-
-## Creating a Click and Walk Triggers
+## Creating the Trigger
 
 First type one of these commands, depending on whether you want a click or a walk trigger:
 
@@ -27,7 +22,7 @@ If you see the following message in chat, then you have set the trigger successf
         #MESSAGE "HI"
     - - - - - - - - - -
 
-## Editing Click and Walk Triggers
+## Editing the Trigger
 
 There are two methods you can edit the trigger. 
 
@@ -35,7 +30,7 @@ The first method is by **shift-right clicking** the trigger with the bone tool.
 
 The second method is by opening the ClickTrigger or WalkTrigger folder and finding the file using it coordinates. This is recommended for more advanced scripts.
 
-## Deleting Click and Walk Trigger
+## Deleting the Trigger
 
 To delete the Trigger, hold a BONE on your main hand, and **left click** where the trigger is set. You can also delete the trigger from the trigger folder.
 
