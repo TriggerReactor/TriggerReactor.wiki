@@ -40,3 +40,10 @@ if you see a message
     A trigger has deleted.
 
 then it's successfully deleted.
+
+## Internal Variables
+
+|Variables|Link|
+|:------|:------:|
+|from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
+|to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
