@@ -52,11 +52,6 @@ You can use these variables in your click triggers.
 You can use these variables in your walk triggers.
 
 |Variable|Type|Description|
-|:------|:------|:------|
-|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block|
-|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items|
-
-|Variable|Type|Description|
 |:------|:------|:------:|
 |from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
 |to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
