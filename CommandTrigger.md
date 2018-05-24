@@ -43,5 +43,5 @@ To delete command trigger, use the following command:
 |Variables|Data Type|Description|
 |:------|:------|:------:|
 |command|String|The actual command string|
-|args|Array/<String>|The arguments that the player have entered. args[0] for first argument, args[1] for second, ...|
+|args|Array\<String>|The arguments that the player have entered. args[0] for first argument, args[1] for second, ...|
 |argslength|Number| -- number of argumenets. Equivalent to args.length|
