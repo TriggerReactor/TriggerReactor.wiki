@@ -234,3 +234,12 @@ some UTF-8 symbols doesn't work with text editors, and minecraft color code is o
         addLore(item, color(message))
         inventory.setItem(index, item) // you put item back the inventory
     ENDIF
+
+## Internal Variables
+
+|Variables|Link|
+|:------|:------:|
+|inventory|[Inventory](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html)|
+|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|
+|slot|Number -- Clicked slot number|
+|trigger|String -- indicates what event activated this trigger. (open, click, and close)|
