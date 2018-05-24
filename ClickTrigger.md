@@ -1,20 +1,22 @@
 _**Click triggers activate when a player clicks a block.**_
+_**Walk triggers activate when a player walks over a block.**_
 
 **Difficulty:** Beginner
 
-## Creating a Click Trigger
+## Creating a Click and Walk Triggers
 
-To create a click trigger, you must type the following command:
+First type one of these commands, depending on whether you want a click or a walk trigger:
 
     /trg click <script>
+    /trg walk <script>
 
-For example, if we want to do a simple message, we will put in the following command. Don't forget the double quotes!
+For example:
 
     /trg click #MESSAGE "Hi"
 
-After that, TR will ask you to set the location you want the click trigger. Click a block to set the location.
+After that, TR will ask you to set the location you want the trigger. Click a block to set the location.
 
-If you see the following message in chat, then everything went successfully.
+If you see the following message in chat, then you have set the trigger successfully.
 
     - - - - - - - - - -
     Trigger: Click
@@ -25,19 +27,17 @@ If you see the following message in chat, then everything went successfully.
         #MESSAGE "HI"
     - - - - - - - - - -
 
-Click on the block to check if your script is working.
+## Editing Click and Walk Triggers
 
-## Editing Click Trigger
-
-There are two methods you can edit the click trigger. 
+There are two methods you can edit the trigger. 
 
 The first method is by **shift-right clicking** the trigger with the bone tool. 
 
-The second method is by opening the ClickTrigger folder and finding the file using it coordinates. This is recommended for more advanced scripts.
+The second method is by opening the ClickTrigger or WalkTrigger folder and finding the file using it coordinates. This is recommended for more advanced scripts.
 
-## Deleting Click Trigger
+## Deleting Click and Walk Trigger
 
-To delete a Click Trigger, hold BONE on your main hand, and **left click** where the Click Trigger is set. You can also delete the trigger from the ClickTrigger folder.
+To delete the Trigger, hold a BONE on your main hand, and **left click** where the trigger is set. You can also delete the trigger from the trigger folder.
 
 
 ## Internal Variables
@@ -48,3 +48,15 @@ You can use these variables in your click triggers.
 |:------|:------|:------|
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items|
+
+You can use these variables in your walk triggers.
+
+|Variable|Type|Description|
+|:------|:------|:------|
+|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block|
+|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items|
+
+|Variable|Type|Description|
+|:------|:------|:------:|
+|from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
+|to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|
