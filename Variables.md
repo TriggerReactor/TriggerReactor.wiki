@@ -156,3 +156,51 @@ Using this method, we can give each user their own variable based on their uuid.
 # NULL
 
 **null** is special kind of value that indicates `not exists`. If the specified variable does not exist, it becomes **null**
+
+# Internal Variables
+
+Internal Variables are variables that are built into TR. Some of these variables use basic string, or number data types. Some of these variable use special data types. 
+
+For example, the click trigger internal variable **item** uses the **ItemStack** data type. This data type includes everything having to do with a stack of items.
+
+It includes:
+* Enchantments
+* Amount of items in stack
+* Durability
+* Item Meta
+    * Display Name
+    * Lore
+* Type
+
+## Reading Java Docs
+
+The best way to see what data is in a data type is by looking at its java doc. If you open the java doc for the ItemStack datatype [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html) it will list all the available methods you can use in the **Method Summary**.
+
+In the method summary there are two main things you will want to look at:
+1. Method (Input)
+2. Modifier and Type (Output)
+
+### Method (Input)
+
+The **Method** is what you will need to put into your script.
+
+For example we can use the method `item.getAmount()` to get the amount of items in the ItemStack.
+
+The brackets are the required input arguments that you must provide for the method to function. If the brackets are empty then you do not need to provide an input. So `item.getAmount()` will work as is.
+
+For some methods, the brackets are not empty. For example `vault.give(Player player, double amount)`.
+
+* **Player and double**: These are the required data types of the inputs.
+* **player and amount**: These briefly define the inputs.
+
+So, we can put `vault.give(player, 200)`. (Note: **player** is a TR internal variable for whoever triggered the event, and it has a data type of **Player**.)
+
+### Modifier and Type (Output)
+
+The **Modifer and Type** is the return data type. This is what what the method will output.
+
+* Int, short, long, and double are all child classes of Number. You can do any mathematical operations on them, like a number, but keep in mind that you cannot input a double, when the method is asking for int.
+
+* Void means that the method does not return a value. These methods are usually for doing an actual function (eg. giving money to a player) rather than that getting data to work with (eg. getting a players balance).
+
+   
