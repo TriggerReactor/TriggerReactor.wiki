@@ -239,7 +239,7 @@ some UTF-8 symbols doesn't work with text editors, and minecraft color code is o
 
 |Variable|Data Type|Description|
 |:------|:------|:------:|
-|inventory|[Inventory](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html)||
-|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)||
+|inventory|[Inventory](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html)|The current inventory the playing is looking at. You may add or delete items to/from GUI dynamically with it.|
+|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|The item player clicked.|
 |slot|Number|Clicked slot number|
 |trigger|String|Indicates what event activated this trigger. (open, click, and close)|
