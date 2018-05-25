@@ -237,6 +237,8 @@ some UTF-8 symbols doesn't work with text editors, and minecraft color code is o
 
 ## Internal Variables
 
+You can use these variables in your click triggers. These are in addition to the [Shared Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Shared-Internal-Variables) that can be used in all triggers.
+
 |Variable|Data Type|Description|
 |:------|:------|:------:|
 |inventory|[Inventory](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html)|The current inventory the playing is looking at. You may add or delete items to/from GUI dynamically with it.|
