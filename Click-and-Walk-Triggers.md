@@ -37,7 +37,7 @@ To delete the Trigger, hold a BONE on your main hand, and **left click** where t
 
 ## Internal Variables
 
-You can use these variables in your click triggers.
+You can use these variables in your click triggers. These are in addition to the [Shared Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Shared-Internal-Variables) that can be used in all triggers.
 
 |Variable|Type|Description|
 |:------|:------|:------|
