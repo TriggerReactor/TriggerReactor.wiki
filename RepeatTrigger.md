@@ -109,6 +109,8 @@ Simply use following command:
 
 ## Internal Variables
 
+You can use these variables in your repeating triggers. These are in addition to the [Shared Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Shared-Internal-Variables) that can be used in all triggers.
+
 |Variable|Data Type|Description|
 |:------|:------|:------:|
 |trigger|String|Indicates what event activated this trigger. (init, repeat, and stop)|
