@@ -41,7 +41,7 @@ You can use these variables in your click triggers.
 
 |Variable|Type|Description|
 |:------|:------|:------|
-|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block|
+|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block related to the trigger|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items currently on your main hand|
 
 You can use these variables in your walk triggers.
