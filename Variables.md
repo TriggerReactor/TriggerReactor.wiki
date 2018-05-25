@@ -159,7 +159,7 @@ Using this method, we can give each user their own variable based on their uuid.
 
 # Internal Variables
 
-Internal Variables are variables that are built into TR. Some of these variables use basic string, or number data types. Some of these variable use special data types. 
+Internal Variables are variables and methods that are built into TR. Some of these variables use basic string, or number data types. Some of these variable use special data types. 
 
 For example, the click trigger internal variable **item** uses the **ItemStack** data type. This data type includes everything having to do with a stack of items.
 
