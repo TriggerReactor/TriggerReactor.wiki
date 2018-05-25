@@ -197,7 +197,7 @@ For some methods, the brackets are not empty. For example `vault.give(Player pla
 
 So, we can put `vault.give(player, 200)`. 
 
-**player** is a TR internal variable for whoever triggered the event, and it has a data type of **Player**. So this method would give the player who triggered the event 200 in-game currency.
+**player** is a TR internal variable for whoever triggered the event, and it has a data type of **Player**. 200 is an integer with data type **int**. So this method would give the player who triggered the event 200 in-game currency.
 
 ### Modifier and Type (Output)
 
