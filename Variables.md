@@ -172,7 +172,7 @@ It includes:
     * Lore
 * Type
 
-In order to fully understand internal variables, you will need to understand a few fundamental java concepts.
+In order to fully grasp internal variables, you will need to understand a few fundamental java concepts.
 
 ## Reading Java Docs
 
