@@ -40,6 +40,8 @@ To delete command trigger, use the following command:
 
 ## Internal Variables
 
+You can use these variables in your command triggers. These are in addition to the [Shared Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Shared-Internal-Variables) that can be used in all triggers.
+
 |Variable|Data Type|Description|
 |:------|:------|:------:|
 |command|String|The actual command string|
