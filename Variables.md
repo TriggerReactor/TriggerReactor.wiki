@@ -172,6 +172,8 @@ It includes:
     * Lore
 * Type
 
+In order to fully understand internal variables, you will need to understand a few fundamental java concepts.
+
 ## Reading Java Docs
 
 The best way to see what data is in a data type is by looking at its java doc. If you open the java doc for the ItemStack datatype [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html) it will list all the available methods you can use in the **Method Summary**.
@@ -193,7 +195,9 @@ For some methods, the brackets are not empty. For example `vault.give(Player pla
 * **Player and double**: These are the required data types of the inputs.
 * **player and amount**: These briefly define the inputs.
 
-So, we can put `vault.give(player, 200)`. (Note: **player** is a TR internal variable for whoever triggered the event, and it has a data type of **Player**.)
+So, we can put `vault.give(player, 200)`. 
+
+**player** is a TR internal variable for whoever triggered the event, and it has a data type of **Player**. So this method would give the player who triggered the event 200 in-game currency.
 
 ### Modifier and Type (Output)
 
@@ -202,5 +206,11 @@ The **Modifer and Type** is the return data type. This is what what the method w
 * Int, short, long, and double are all child classes of Number. You can do any mathematical operations on them, like a number, but keep in mind that you cannot input a double, when the method is asking for int.
 
 * Void means that the method does not return a value. These methods are usually for doing an actual function (eg. giving money to a player) rather than that getting data to work with (eg. getting a players balance).
+
+### Dot Operators
+
+Dots are used to access and invoke a classes methods. For `item.getAmount()`, **item** would be class you are referencing, and **getAmount()** is the method you are invoking.
+
+You can invoke multiple methods in a single line by putting in additional dot operators. To get the display name of item, you would do `item.getMeta().getDisplayName()`. In this case, TR would invoke the `getMeta()` method first, which will return a type of ItemMeta. If you look inside the ItemMeta java doc, you will see the method `getDisplayName()`. TR will invoke this method second and return a String to you.
 
    
