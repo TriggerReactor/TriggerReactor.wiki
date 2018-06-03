@@ -37,16 +37,24 @@ To delete the Trigger, hold a BONE on your main hand, and **left click** where t
 
 ## Internal Variables
 
-You can use these variables in your click triggers. These are in addition to the [Shared Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Shared-Internal-Variables) that can be used in all triggers.
+### Click Trigger
+
+You can use these variables in your click triggers.
 
 |Variable|Type|Description|
 |:------|:------|:------|
+|event||Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block related to the trigger|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items currently on your main hand|
+
+### Walk Trigger
 
 You can use these variables in your walk triggers.
 
 |Variable|Type|Description|
 |:------|:------|:------:|
+|event||Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
 |from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
 |to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
