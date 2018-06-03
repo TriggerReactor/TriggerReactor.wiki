@@ -40,10 +40,12 @@ To delete command trigger, use the following command:
 
 ## Internal Variables
 
-You can use these variables in your command triggers. These are in addition to the [Shared Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Shared-Internal-Variables) that can be used in all triggers.
+This is a list of the internal variables you can use in your command triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
 
 |Variable|Data Type|Description|
 |:------|:------|:------:|
+|event|[PlayerCommandPreprocessEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerCommandPreprocessEvent.html)|This event is called whenever a player runs a command.
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
 |command|String|The actual command string|
 |args|Array\<String>|The arguments that the player have entered. `args[0]` for first argument, `args[1]` for second, ...|
 |argslength|Number|The number of arguments. Equivalent to `args.length`|
