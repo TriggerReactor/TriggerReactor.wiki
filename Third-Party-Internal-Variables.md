@@ -1,11 +1,4 @@
-## Shared Internal Variables
-
-These variables can be used in most triggers.
-
-|Variable|Data Type|Description|
-|:------|:------|:------:|
-|event|Event|Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)
-|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
+## Third Party Internal Variables
 
 These variables require third-party plugins in order to work.
 
