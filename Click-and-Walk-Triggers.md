@@ -43,7 +43,7 @@ You can use these variables in your click triggers.
 
 |Variable|Type|Description|
 |:------|:------|:------|
-|event||Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)
+|event|[PlayerInteractEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html)|The event called when a player interacts with an object or air. The hand can be determined using `getHand()`.
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block related to the trigger|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items currently on your main hand|
@@ -54,7 +54,7 @@ You can use these variables in your walk triggers.
 
 |Variable|Type|Description|
 |:------|:------|:------:|
-|event||Any event that has activated the trigger. #CANCELEVENT is in fact same as event.setCancelled(true)
+|event|[PlayerMoveEvent](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/player/PlayerMoveEvent.html)|Holds information for player movement events
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
 |from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
 |to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
