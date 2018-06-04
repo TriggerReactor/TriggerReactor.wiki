@@ -109,7 +109,7 @@ Simply use following command:
 
 ## Internal Variables
 
-This is a list of the internal variables you can use in your click and walk triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
+This is a list of the internal variables you can use in your repeat triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
 
 |Variable|Data Type|Description|
 |:------|:------|:------:|
