@@ -30,6 +30,16 @@ The first method is by **shift-right clicking** the trigger with the bone tool.
 
 The second method is by opening the ClickTrigger or WalkTrigger folder and finding the file using it coordinates. This is recommended for more advanced scripts.
 
+### Tools
+
+You can use these tools to help manage click and walk triggers.
+
+|Item|Left Click|Right click|
+|:------|:------|:------|
+|Bone|Delete trigger|Show brief information|
+|Shear|Paste cut trigger|Cut trigger|
+|Paper|Paste copied trigger|Copy trigger|
+
 ## Deleting the Trigger
 
 To delete the Trigger, hold a BONE on your main hand, and **left click** where the trigger is set. You can also delete the trigger from the trigger folder.
