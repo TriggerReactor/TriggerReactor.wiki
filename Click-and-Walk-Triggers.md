@@ -50,6 +50,17 @@ You can use these variables in your click triggers.
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block related to the trigger|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items currently on your main hand|
 
+#### Examples
+* `item.getDurability()` - Returns durability of held item. 0 being fully repaired.
+* `item.getItemMeta().getDisplayName()` - Returns the display name of held item.
+* `block.getRelative(EAST, 2).getType().name()` - Returns the name of the block 2 block east relative to the clicked block.
+* `event.getAction().name()` - Returns the click type of the event. (LEFT_CLICK_BLOCK, RIGHT_CLICK_BLOCK)
+
+
+
+
+
+
 ### Walk Trigger
 
 You can use these variables in your walk triggers.
