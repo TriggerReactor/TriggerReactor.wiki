@@ -2,7 +2,6 @@
 
 ### [Home](https://github.com/wysohn/TriggerReactor/wiki)
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions)
-### [Tools](https://github.com/wysohn/TriggerReactor/wiki/Tools)
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
 ### 2. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
@@ -35,7 +34,6 @@
   - Custom Trigger
   - Area Trigger
 ### [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
-### [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods)
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
 ### [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
