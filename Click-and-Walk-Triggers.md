@@ -43,7 +43,7 @@ You can use these tools to help manage click and walk triggers.
 
 ## Internal Variables
 
-This is a list of the internal variables you can use in your scripts. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
+This is a list of the internal variables you can use in your click and walk triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
 
 ### Click Trigger
 
