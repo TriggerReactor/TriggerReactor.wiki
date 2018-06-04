@@ -237,11 +237,15 @@ some UTF-8 symbols doesn't work with text editors, and minecraft color code is o
 
 ## Internal Variables
 
-You can use these variables in your inventory triggers. These are in addition to the [Shared Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Shared-Internal-Variables) that can be used in all triggers.
+This is a list of the internal variables you can use in your inventory triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
 
 |Variable|Data Type|Description|
 |:------|:------|:------:|
+|event|[InventoryOpenEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryOpenEvent.html)|The event called when a player opens an inventory. Used in open trigger.
+|event|[InventoryClickEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryClickEvent.html)|The event called when a player clicks a slot in an inventory. Used in click trigger.
+|event|[InventoryCloseEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryCloseEvent.html)|The event called when a player closes an inventory. Used in close trigger.
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
 |inventory|[Inventory](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html)|The current inventory the playing is looking at. You may add or delete items to/from GUI dynamically with it.|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|The item player clicked.|
 |slot|Number|Clicked slot number|
-|trigger|String|Indicates what event activated this trigger. (open, click, and close)|
+|trigger|String|Indicates what trigger is being used. (open, click, or close)|
