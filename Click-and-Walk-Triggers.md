@@ -40,10 +40,6 @@ You can use these tools to help manage click and walk triggers.
 |Shear|Paste cut trigger|Cut trigger|
 |Paper|Paste copied trigger|Copy trigger|
 
-## Deleting the Trigger
-
-To delete the Trigger, hold a BONE on your main hand, and **left click** where the trigger is set. You can also delete the trigger from the trigger folder.
-
 
 ## Internal Variables
 
