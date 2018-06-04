@@ -7,8 +7,6 @@ Try it yourself:
 
     /trg run #MESSAGE "Hello " + $playername + "."
 
-If my IGN was MidnightSugar, this would output "Hello MidnightSugar.".
-
 ## List of Placeholders
 
 This is the complete list of placeholders currently available in Trigger Reactor. If your placeholder isn't listed here,
