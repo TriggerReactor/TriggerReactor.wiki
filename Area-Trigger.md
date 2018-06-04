@@ -53,3 +53,12 @@ Use following command will delete the Area Trigger:
     /trg a MyAreaTrigger delete
 
 This cannot be undone; be careful!
+
+## Internal Variables
+
+This is a list of the internal variables you can use in your area triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
+
+|Variable|Type|Description|
+|:------|:------|:------:|
+|event|[PlayerBlockLocationEvent](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/PlayerBlockLocationEvent.html)|Holds information for player movement events
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
