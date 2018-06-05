@@ -249,3 +249,5 @@ This is a list of the internal variables you can use in your inventory triggers.
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|The item player clicked.|
 |slot|Number|Clicked slot number|
 |trigger|String|Indicates what trigger is being used. (open, click, or close)|
+
+To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
