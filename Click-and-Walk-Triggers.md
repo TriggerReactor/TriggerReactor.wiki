@@ -47,7 +47,7 @@ This is a list of the internal variables you can use in your click and walk trig
 
 ### Click Trigger
 
-You can use these variables in your click triggers.
+You can use these variables in your click triggers. To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
 
 |Variable|Type|Description|
 |:------|:------|:------|
