@@ -62,3 +62,5 @@ This is a list of the internal variables you can use in your area triggers. You 
 |:------|:------|:------:|
 |event|[PlayerBlockLocationEvent](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/PlayerBlockLocationEvent.html)|Holds information for player movement events
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
+
+To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
