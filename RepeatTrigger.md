@@ -114,3 +114,5 @@ This is a list of the internal variables you can use in your repeat triggers. Yo
 |Variable|Data Type|Description|
 |:------|:------|:------:|
 |trigger|String|Indicates what event activated this trigger. (init, repeat, and stop)|
+
+To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
