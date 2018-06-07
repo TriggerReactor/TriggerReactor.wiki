@@ -38,7 +38,6 @@
 - Setting Sync/Async Mode
   - Custom Trigger
   - Area Trigger
-### [Functions](https://github.com/wysohn/TriggerReactor/wiki/Functions)
 ### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
 ### [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
