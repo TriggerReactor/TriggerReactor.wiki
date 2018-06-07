@@ -28,6 +28,11 @@
   - Iterating array
 
 ## Advanced
+### 9. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods)
+- Using Methods
+- Special Data Types
+- Reading Javadocs
+- Handling Enum
 ### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
