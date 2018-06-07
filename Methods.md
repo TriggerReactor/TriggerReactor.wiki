@@ -69,7 +69,7 @@ So, if we put `vault.give(player, 200)`.
 * **player** is an internal variable for whoever triggered the event, and it has a data type of `Player`. 
 * **200** is an integer or `int`. 
 
-So this method would give the player who triggered the event 200 in-game currency.
+This method would give the player who triggered the event 200 in-game currency.
 
 ### Modifier and Type (Output)
 
