@@ -26,8 +26,9 @@ Scripts tell TR what you what it to do. In the above example, you are using the 
 Scripts can contain:
 * Executors
 * Placeholders
-* Variables
 * Conditions
+* Variables
+* Methods
 * Arrays
 * Loops
 
