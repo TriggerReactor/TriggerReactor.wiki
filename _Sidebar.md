@@ -18,6 +18,7 @@
 - Logical Operators
 - IF statement
 - Null Checking
+## Advanced
 ### 7. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
 - Storing data into array
@@ -26,8 +27,6 @@
 - WHILE loop
 - FOR loop
   - Iterating array
-
-## Advanced
 ### 9. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods)
 - Using Methods
 - Special Data Types
