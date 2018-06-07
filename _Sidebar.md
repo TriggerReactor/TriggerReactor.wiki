@@ -5,7 +5,6 @@
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
-- Executors Provided by TriggerReactor
 ### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
 - TR Placeholders
