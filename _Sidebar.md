@@ -3,21 +3,21 @@
 ### [Home](https://github.com/wysohn/TriggerReactor/wiki)
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions)
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
-### 2. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
-- Using Placeholder API
-- TR Placeholders
+### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - Executors Provided by TriggerReactor
-### 4. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
-### 5. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
-- Local Variables
-- Global Variables
-### 6. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)
+### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
+- Using Placeholder API
+- TR Placeholders
+### 5. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)
 - Creating Conditions
   - Boolean Expressions
 - Logical Operators
 - IF statement
 - Null Checking
+### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+- Local Variables
+- Global Variables
 ## Advanced
 ### 7. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
