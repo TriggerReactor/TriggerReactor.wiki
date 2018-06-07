@@ -7,24 +7,24 @@ Working with methods does require some knowledge of java however. This article c
 What are the methods? A **method** is the term used by java to describe a function. Basically, a method is a small bit of code that does some kind of operation.
 
 There are three kinds of methods used in TR:
-#### Common Methods
+### Common Methods
 
 Common methods are methods that can be used in any trigger. 
 * [Common Methods Javadoc](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) 
 
-#### Internal Variable Methods
+### Internal Variable Methods
 
 Trigger Reactor uses a special kind of variable called **Internal Variables**. Many of these internal variables can only  be used on specific triggers. A list of internal variables you can use can be found in the [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) section of the wiki.
 
-#### Third Party Plugin Methods
+### Third Party Plugin Methods
+
+These methods require a third party plugin to be installed. 
+* A list of supported plugins can be found here: [Third Party Methods](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables)
 
 ## Using Methods in your Scripts
+Methods can be placed in your scripts as is with no special characters. Simply use the syntax exactly as seen in the javadocs.
 
-If we look in the [Common Methods Javadoc](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) , there is a method called `random(int start, int end)`. As described in the javadoc, this method will `get a random integer value between start to end`. 
-
-How do we implement this into our script?
-
-Lets say that we want to get a random number between 5 to 10. We would put it in our script like so:
+Lets say that we want to get a random number between 5 to 10. We can use the common method `random(int start, int end)` and put it in our script like so:
 
     #MESSAGE "Random value is " + random(5, 10)
 
