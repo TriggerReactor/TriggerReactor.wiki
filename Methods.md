@@ -86,12 +86,20 @@ You can invoke multiple methods in a single line by putting in additional dot op
 
 ## Handling Enum
 
-For some methods like [playSound()](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html#playSound-org.bukkit.Location-org.bukkit.Sound-float-float-), you may wonder how to deal with the Enum (The Sound) parameters. Since version 1.3.2, you will be able to access those Enum values by just providing String that has exactly same name as the one in Enum class.
+Sometimes a data type will be an enumeration or **enum**. An enum is a list of values that a method will allow as an input.
 
-For playSound() for example, the [Sound Enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) has an enum value ENTITY_CREEPER_PRIMED, so if you were to play that sound for specified player, you can do that like this:
+For example:
+* The [Biome](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html) data type is a list of available biomes. 
+* The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) data type is a list of available materials.
 
-    player.playSound(someloc, "ENTITY_CREEPER_PRIMED", (1.0).floatValue(), (1.0).floatValue())
+To put them in a method, simply put in as a string.
 
-### What if there is a same method with String in the place of Enum parameter?
+    player.getStatistic("CRAFT_ITEM", "DIAMOND_SWORD")
 
-In this case, just like playSound(), TriggerReactor will first try to conver String into corresponding enum value, and if it fails, it will try the second method with String value itself instead of Enum. Of course, error will occur if there is no such method.
+### Using enum in conditions
+
+Sometimes a method will return an enum and you want to test for it in a condition. The easiest way to do this is to turn the enum into a string. You can do this by using the `name()` method found in [Enum](https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html).
+
+    IF item.getType().name() == "DIAMOND_SWORD"
+        #MESSAGE "This item is a diamond sword."
+    ENDIF
