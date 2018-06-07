@@ -14,7 +14,7 @@ Common methods are methods that can be used in any trigger.
 
 ### Internal Variable Methods
 
-Trigger Reactor uses a special kind of variable called **Internal Variables**. Many of these internal variables can only  be used on specific triggers. A list of internal variables you can use can be found in the [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) section of the wiki.
+These methods are accessed by using a special kind of variable called **Internal Variables**. Many of these internal variables can only  be used on specific triggers. A list of internal variables you can use can be found in the [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) section of the wiki.
 
 ### Third Party Plugin Methods
 
