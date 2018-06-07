@@ -48,7 +48,7 @@ In order to fully grasp these data types, you will need to understand a few fund
 
 ## Reading Java Docs
 
-The best way to see what data is in a data type is by looking at its java doc. If you open the java doc for the ItemStack datatype [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html) it will list all the available methods you can use in the **Method Summary**.
+In order to use methods to their full potential, you need to understand how to read a javadoc. If you open the java doc for the ItemStack datatype [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html) it will list all the available methods you can use in the **Method Summary**.
 
 In the method summary there are two main things you will want to look at:
 1. Method (Input)
@@ -60,16 +60,16 @@ The **Method** is what you will need to put into your script.
 
 For example we can use the method `item.getAmount()` to get the amount of items in the ItemStack.
 
-The brackets are the required input arguments that you must provide for the method to function. If the brackets are empty then you do not need to provide an input. So `item.getAmount()` will work as is.
+The brackets are the required *input* arguments that you must provide for the method to function. If the brackets are empty then you do not need to provide an input. So `item.getAmount()` will work as is.
 
-For some methods, the brackets are not empty. For example `vault.give(Player player, double amount)`.
+For some methods, the brackets are not empty. For example `vault.give(Player player, double amount)`. For each argument it show the required data type, followed by a brief description of what needs to go there.
 
-* **Player and double**: These are the required data types of the inputs.
-* **player and amount**: These briefly define the inputs.
+So, if we put `vault.give(player, 200)`. 
 
-So, we can put `vault.give(player, 200)`. 
+* **player** is an internal variable for whoever triggered the event, and it has a data type of `Player`. 
+* **200** is an integer or `int`. 
 
-**player** is a TR internal variable for whoever triggered the event, and it has a data type of **Player**. 200 is an integer with data type **int**. So this method would give the player who triggered the event 200 in-game currency.
+So this method would give the player who triggered the event 200 in-game currency.
 
 ### Modifier and Type (Output)
 
