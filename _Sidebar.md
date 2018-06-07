@@ -20,26 +20,26 @@
 - Local Variables
 - Global Variables
 ## Advanced
-### 7. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
-- Creating an empty array
-- Storing data into array
-- Read data from array
-### 8. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
-- WHILE loop
-- FOR loop
-  - Iterating array
-### 9. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods)
+### 7. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods)
 - Using Methods
 - Special Data Types
 - Reading Javadocs
 - Handling Enum
+### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
+- Creating an empty array
+- Storing data into array
+- Read data from array
+### 9. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
+- WHILE loop
+- FOR loop
+  - Iterating array
 ### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
   - Area Trigger
-### [Custom Executor](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
-### [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
+### 11. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
+### 12. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
   - Get Third Party Plugin
   - Check Eligibility
