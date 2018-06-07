@@ -9,12 +9,13 @@ What are the methods? A **method** is the term used by java to describe a functi
 There are three kinds of methods used in TR:
 ### Common Methods
 
-Common methods are methods that can be used in any trigger. 
-* [Common Methods Javadoc](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) 
+These methods can be used in any trigger. 
+* A list of common methods can be found here: [Common Methods](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) 
 
 ### Internal Variable Methods
 
-These methods are accessed by using a special kind of variable called **Internal Variables**. Many of these internal variables can only  be used on specific triggers. A list of internal variables you can use can be found in the [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) section of the wiki.
+These methods are accessed by using a special kind of variable called **Internal Variables**. Many of these internal variables can only  be used on specific triggers. 
+* A list of internal variables you can use can be found in the [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) section of the wiki.
 
 ### Third Party Plugin Methods
 
