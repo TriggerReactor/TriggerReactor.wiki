@@ -90,7 +90,7 @@ You can invoke multiple methods in a single line by putting in additional dot op
 Sometimes a data type will be an enumeration or **enum**. An enum is a list of values that a method will allow as an input.
 
 For example:
-* The [Biome](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html) enum is a list of available biomes. 
+* The [Statistic](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html) enum is a list of available stats. 
 * The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) enum is a list of available materials.
 
 To put them in a method, simply put in as a string.
