@@ -1,42 +1,28 @@
-## Creating new Command Trigger
+Command triggers allow you to create custom commands on your server.
 
-_**Activates when a player use command**_
+## Creating the Trigger
 
-As an example, type
+First type in the following command:
 
-    /trg cmd hi #MESSAGE "Hello "+player.getName()
+    /trg cmd <command> <script>
 
-that's all you need to do.
+For example:
 
-now type
+    /trg cmd hi #MESSAGE "Hi"
 
-    /hi
-
-to see if it really works!
+After that, do `/hi` and your command should trigger.
 
 ## Editing Command Trigger
 
-Simply retype the command you used to create the CommandTrigger.
+Simply retype the command you used to create the Command Trigger.
 
-For example, if you typed 
+For example, to edit our hi trigger:
 
-    /trg cmd test
+    /trg cmd hi
 
-or 
+You can also edit the trigger by locating it in the server files, edit the file, then do `/trigger reload`.
+Delete the trigger by doing `/trigger delete cmd <command>`, or by deleting in the server files.
 
-    /trg cmd test #MESSAGE "HI"
-
-Then you can edit it by
-
-    /trg cmd test
-
-## Deleting Command Trigger
-
-To delete command trigger, use the following command:
-
-    /trg del cmd hi
-
-'hi' is where you put the name of command
 
 ## Internal Variables
 
