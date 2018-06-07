@@ -1,3 +1,8 @@
+Click and walk triggers are the most basic triggers in TR. 
+
+* Click triggers work like invisible buttons. The script triggers when a player clicks a specific block. 
+* Walk triggers work like invisible pressure plates. The script triggers when a player walks over a specific block.
+
 ## Creating the Trigger
 
 First type one of these commands, depending on whether you want a click or a walk trigger:
