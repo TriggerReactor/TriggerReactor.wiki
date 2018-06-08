@@ -1,71 +1,71 @@
-Conditions in Trigger Reactor are very powerful. You can compare any two values together and run scripts based on whether it passes or not.
+TR에서 제공하는 조건문은 매우 강력합니다. TR에서는 어떠한 값 두개를 마음대로 비교하는것이 가능합니다. 밑에서 배울 IF문에서 이 조건문을 사용하는데, 이 조건문의 결과값에 따라 코드에 흐름을 마음대로 바꿀 수 있습니다.
 
-# Creating Conditions
+# 조건문을 만드는 법
 
-## Boolean Expressions
+## 비교 연산자
 
-A boolean expression is an expression that can be either **TRUE** or **FALSE** which are called **boolean**s. They evaluate two values with the use of boolean operators ==, !=, >, <, >=, and <=.
+비교 연산자는 **true** 혹은 **false** 가 결과값인 연산자 입니다. 사칙연산에서 + 가 두 수를 더해서 결과값이 숫자가 나오는거라면 비교 연산자(==, !=, >, <, >=, <=)는 두 값을 비교해서 결과에 따라 **true** 혹은 **false** 의 결과값이 나오게 됩니다.
 
-|Operator|Comparison|
+|연산자|비교|
 |:------|:------|
-|a == b|a equals b|
-|a != b|a does not equal b|
-|a > b|a is greater than b|
-|a < b|a is less than b|
-|a >= b|a is greater than or equal to b|
-|a <= b|a is less than or equal to b|
+|a == b|a 와 b 가 같은지 비교|
+|a != b|a 와 b 가 다른지 비교|
+|a > b|a 가 b 보다 큰지 비교|
+|a < b|a 가 b 보다 작은지 비교|
+|a >= b|a 가 b 보다 크거나 같은지 비교|
+|a <= b|a 가 b 보다 작거나 같은지 비교|
 
-**The result will be always boolean value.** `1 == 1 will become true` `1 > 5 will become false`
+**결과값은 항상 boolean값 으로 나오게 됩니다.** `1 == 1 의 경우 true` `1 > 5 의 경우 false`
 
-Here are some examples of valid boolean expressions.
+밑의 예제는 몇가지 올바른 비교 연산자 사용 방법 입니다.
 
-* `$isop` - This placeholder is **boolean** itself. You do not need any comparison in fact
-    * `$isop` is identical to `$isop == true`
-* `myLocalVariable != 10` - Checks if local variable does not equal 10.
-* `{"myGlobalVariable"} >= 10` - Checks if global variable is greater or equal to 10.
+* `$isop` - 이 Placeholder 는 데이타 형식 자체가 **boolean** 입니다. 그렇기 때문에 궂이 불리언 연산자를 사용하지 않아도 됩니다
+    * 예를들어 `$isop` 와 `$isop == true` 는 사실상 같은 말 입니다
+* `myLocalVariable != 10` - 지역변수 myLocalVariable이 10이 아닌지 검사 합니다.
+* `{"myGlobalVariable"} >= 10` - 광역변수 myGlobalVariable이 10보다 크거나 같은지 검사 합니다.
 
-## Logical Operators
+## 논리 연산자
 
-There are times where you will need to check more than one expression at the same time. Instead of stacking IF ELSE statements, you can use these additional operators in your conditions.
+다만 비교 연산을 하게 되는 경우 여러개의 비교를 동시에 해야 하는 경우가 있는데, 이런 경우 IF, ELSEIF 등을 겹쳐서 쓰기 보다는 논리 연산자를 이용해서 한번에 검사 할 수 있습니다.
 
-**Logical Operators can be used with boolean values only!**
+**논리 연산자는 boolean 값에만 사용 할 수 있습니다!**
 
-### &&(AND) Operator
-In order for this condition to pass, both expressions must be true. If one or both of them are false, then the entire condition will fail.
+### &&(AND) 연산자
+양 옆의 boolean 값이 true 인 경우 true가 됩니다. 하나라도 false라면 결과값 역시 false가 됩니다.
 
-* `1 == 1 && 2 == 2` - PASS    ---    `true && true`
-* `1 == 2 && 2 == 2` - FAIL    ---    `false && true`
-* `1 == 2 && 1 == 2` - FAIL    ---    `false && false`
+* `1 == 1 && 2 == 2` - 통과    ---    `true && true`
+* `1 == 2 && 2 == 2` - 안됨    ---    `false && true`
+* `1 == 2 && 1 == 2` - 안됨    ---    `false && false`
 
-### ||(OR) Operator
-In order for this condition to pass, one or both of the expressions must be true. If both are false however, then the condition will fail.
+### ||(OR) 연산자
+양 옆의 boolean 값 중 하나라도 true 인 경우 true 가 됩니다. 둘 다 false 라면 결과값도 false 가 됩니다.
 
-* `1 == 1 || 2 == 2` - PASS    ---    `true || true`
-* `1 == 2 || 2 == 2` - PASS    ---    `false || true`
-* `1 == 2 || 1 == 2` - FAIL    ---    `false || false`
+* `1 == 1 || 2 == 2` - 통과    ---    `true || true`
+* `1 == 2 || 2 == 2` - 통과    ---    `false || true`
+* `1 == 2 || 1 == 2` - 안됨    ---    `false || false`
 
-### !(NOT) Operator
-This operator will flip the condition. It the condition was original false, using the NOT operator will make it true.
+### !(NOT) 연산자
+단순히 boolean 값을 반대로 바꿔줍니다. true 라면 false로 false라면 true로 바뀝니다.
 
-* `!(1 == 1)` - FAIL    ---    `!(true)`
-* `!(1 == 2 && 2 == 2)` - PASS    ---    `!(false && true)`
-* `!(1 == 2 || 1 == 2)` - PASS    ---    `!(false || false)`
+* `!(1 == 1)` - 안됨    ---    `!(true)`
+* `!(1 == 2 && 2 == 2)` - 통과    ---    `!(false && true)`
+* `!(1 == 2 || 1 == 2)` - 통과    ---    `!(false || false)`
 
-# IF statement
-Here comes the IF statement! This is where things gets really fun. Now you are fully armed with variables and specially, Boolean operations, you are now capable of controlling the flow of the code. How you do that? Use IF statement.
+# IF 문
+이제 TR에서 가장 재미있는 부분인 IF문 입니다! 이제 Placeholder나 위의 비교/논리 연산자도 알게 되었으니 이제 코드의 흐름을 바꿔 볼 시간입니다.
 
-## Basic structure
+## 기본적인 구조
 
     IF <boolean>
-        <codes to run if the provided boolean is true>
+        <위의 값이 true 인 경우 실행 될 코드들>
     ELSEIF <boolean>
-        <codes to run if IF statement above failed but this boolean is true>
+        <처음의 IF 문이 false 였고 위의 값이 true 인 경우 실행 될 코드들>
     ELSEIF <boolean>
-        <codes to run if ELSEIF statement above failed but this boolean is true>
+        <위의 IF와 ELSEIF가 둘다 false 고 위의 값이 true 인 경우 실행 될 코드들>
     ...
 
     ELSE
-        <codes to run if none of the booleans in above are true.>
+        <위의 모든 IF 와 ELSEIF가 false인 경우 실행 할 코드>
     ENDIF
 
 * If you started your IF statement, you need to specify ENDIF to denote where is the end of the IF statement.
