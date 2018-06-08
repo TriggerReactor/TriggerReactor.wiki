@@ -2,15 +2,15 @@
 
 ### [Home](https://github.com/wysohn/TriggerReactor/wiki)
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions)
-### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)
-### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
+### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)([Ko](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
+### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)[Ko](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr)
 - List of Triggers
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 - List of Executors
 ### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
 - List of Placeholders
-### 5. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)
+### 5. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)[Ko](https://github.com/wysohn/TriggerReactor/wiki/Conditions_kr)
 - Creating Conditions
   - Boolean Expressions
 - Logical Operators
