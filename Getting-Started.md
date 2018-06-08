@@ -62,6 +62,31 @@ Placeholders are used to reference variables within your server. You can use the
 A full list of placeholders is available here: [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 
 ----------------------------------------
+### Conditions
+Conditions allow you to trigger scripts only when certain criteria is met. For example, you can make it so a trigger can only happen during a specific time of day:
+
+    IF $time == 18000
+        #MESSAGE "It is midnight."
+    ENDIF
+
+For more information on conditions: [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)
+----------------------------------------
+### Variables
+Variables allow you to store data to be used in other triggers or scripts. For example, you can create a variable called `points` and use it in your scripts.
+
+    points = 10
+    #MESSAGE "I have " + points + " points."
+
+This would output `I have 10 points.`
+
+For more information on variables: [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+----------------------------------------
+### Methods
+You can directly access all methods on spigot. With methods, there is almost no limitation with what you can do in your scripts. If there is an executor or placeholder you want but isn't listed, you can usually use methods to do what you want.
+
+For more information on methods: [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods)
+----------------------------------------
+
 ## How TR Interprets your Scripts
 
 Trigger Reactor will read your script from left to right, then top to bottom.
