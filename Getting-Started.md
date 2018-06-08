@@ -70,6 +70,7 @@ Conditions allow you to trigger scripts only when certain criteria is met. For e
     ENDIF
 
 For more information on conditions: [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)
+
 ----------------------------------------
 ### Variables
 Variables allow you to store data to be used in other triggers or scripts. For example, you can create a variable called `points` and use it in your scripts.
@@ -80,11 +81,13 @@ Variables allow you to store data to be used in other triggers or scripts. For e
 This would output `I have 10 points.`
 
 For more information on variables: [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+
 ----------------------------------------
 ### Methods
 You can directly access all methods on spigot. With methods, there is almost no limitation with what you can do in your scripts. If there is an executor or placeholder you want but isn't listed, you can usually use methods to do what you want.
 
 For more information on methods: [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods)
+
 ----------------------------------------
 
 ## How TR Interprets your Scripts
