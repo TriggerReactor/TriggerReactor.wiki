@@ -105,91 +105,91 @@ IF takeItem() 이 false 라면 player 가 아이템 id 265번 이 한개도 없�
 
 위에서도 말했지만 IF문은 항상 ENDIF로 끝을 지정 해 주어야 합니다.
 
-### Boolean Placeholders
-Do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of \<boolean> if the type of it is **boolean**. 
+### Boolean Placeholder
+boolean 타입인 Placeholders ($isop) 가 기억 나시나요? \<boolean> 의 위치에 이 boolean 타입 Placeholder를 넣을 수 도 있습니다. 타입이 boolean이니 당연하겠죠? 
 
     IF $isop
-        #MESSAGE "Hey, you are op!"
+        #MESSAGE "당신은 op 입니다!"
     ELSEIF $haspermission:"some.permission"
-        #MESSAGE "Hey, you are not op but has 'some.permission'!"
+        #MESSAGE "op는 아니지만 'some.permission' 이 있네요!"
     ELSE
-        #MESSAGE "dang, you have nothing. Sorry!"
+        #MESSAGE "아무 권한도 없습니다!"
     ENDIF
 
-And obviously, implement what you've learn from this chapter to create boolean value yourself!
+그리고 위에서 배운 비교/논리 연산자도 써봅시다! 결과값이 true/false(boolean) 이니 당연하겠죠?
 
     IF $playername == "wysohn"
-        #MESSAGE "your name is wysohn"
+        #MESSAGE "당신의 이름은 wysohn 입니다"
     ELSE
-        #MESSAGE "your name is not wysohn"
+        #MESSAGE "당신의 이름은 wysohn 이 아닙니다"
     ENDIF
 
 
 
     IF $health != $maxhealth
         #MODIFYPLAYER "HEALTH" $maxhealth
-        #MESSAGE "You are healed!"
+        #MESSAGE "체력이 만땅!"
         #MONEY -100
     ELSE
-        #MESSAGE "you have full health!"
+        #MESSAGE "이미 체력이 최대치 입니다!"
     ENDIF
 
 
 
     IF $y >= 128 && $worldname == "world_nether"
-        #MESSAGE "&aI am on top of the nether!!"
+        #MESSAGE "&a내가 지옥 꼭대기에 있다!!"
     ENDIF
 
-## Can IF statement be inside the IF statement?
+## IF 문 안에 IF문을 넣어서 중첩 할수 있나요?
 
-Of course. Any kind of statements (like loops you will learn in later chapter) can be inside of another statement.
+당연히 가능합니다. IF문을 중첩 하면 더 복잡하고 세밀한 코드 흐름을 조정 할 수 있습니다. 이후에 배울 반복문을 IF문 안에 넣거나 혹은 반복문의 안에 IF문을 넣는것도 가능합니다.
 
     IF x < 10
         IF x < 6
-            #MESSAGE "x is smaller than 6"
+            #MESSAGE "x 가 6 보다 작습니다"
         ENDIF 
 
-        #MESSAGE "x is smaller than 10"
+        #MESSAGE "x 가 10 보다 작습니다"
     ENDIF
-    #MESSAGE "code finished"
+    #MESSAGE "스크립트 종료"
 
-For the above code, what can you expect?
+위의 스크립트가 실행되면 결과가 어떻게 될까요?
 
-If any x value is less than 10, it will pass the `IF x < 10`, but it might not pass inner IF `IF x < 6`. Confusing? Lets put some number in the x.
+만약에 x값이 10 보다 작은 경우, `IF x < 10` 가 true 가 될것입니다. 하지만 x가 6보다는 클 경우 안에있는 `IF x < 6`는 false가 되겠지요. 헷갈린다면 x에 여러값을 넣어봅시다.
 
-* Case 1) `11 was in x`
-In this case, x < 10 will become false as 11 is bigger than 10. Therefore, the code inside it will never run, and the `IF x < 6` will have no chance to be executed at all.
+* 1) `11 가 x 에 들어있는경우`
+이 경우 x < 10 가 false가 될것입니다. 11 < 10 이니 당연한 결과겠죠? 결과적으로 바깥쪽 IF문 자체가 실행 되지 않기 때문에 안쪽의 IF x < 6 는 비교를 해볼 짬도 없이 그냥 IF문이 끝나게 됩니다. 
 
-Result:
+결과:
 
-    code finished
+    스크립트 종료
     
 
-* Case 2) `8 was in x`
-Now in this case, x < 10 will become true; therefore, codes in it will be executed. But how about the inner IF statement? we still have 8 in x, so if we compare x < 6, it will become false as 8 is bigger than 6. Therefore codes in the inner IF statement will be ignored. Like I'm keep reminding you, I ended this IF statement with ENDIF already.
+* 2) `8 가 x 에 들어있는경우`
+이 경우는 x < 10 가 true 가 될것입니다. 8 < 10 이니 맞는말이겠죠? 결과적으로 안에있는 코드들 역시 작동 하게 됩니다. 다만 안으로 들어가니 안쪽에 또 x < 6 라는 IF 문이 있습니다. 그럼 또 x < 6 를 해보게 되는데 아시다시피 x안에는 8이들어있으니 false가 될것입니다. 8 < 6 은 아니니까말이죠. 결과적으로 이 안쪽에 있는 IF문은 실행이 되지 않습니다. 
 
-However, `#MESSAGE "x is smaller than 10"` doesn't belong to the inner statement (as we already used ENDIF to denote the end of inner IF statement), it will be still executed. Therefore, player will see the message `x is smaller than 10`
+하지만 여기서 끝난게 아닙니다. 아시다시피 바깥의 x < 10 문은 IF에서 시작했지만 아직 ENDIF에 도달하지 않았습니다. 그리고 ENDIF전에 `#MESSAGE "x 가 10 보다 작습니다"` 라는 코드가 있지요. 그렇기 때문에 바깥의 IF문이 끝나기 전에 이 코드가 실행이 됩니다.
+
+결과:
+
+    x 가 10 보다 작습니다
+    스크립트 종료
+
+* 3) `2 가 x 에 들어있는경우`
+이 경우 당연히 x < 10 는 true가 될것이고 ENDIF를 만나기 전까지의 코드가 실행될것입니다.
+
+그리고 또 안쪽의 IF 문이 검사를 하는데 아시다시피 이 경우에는 2가 x에 들어있으니 x < 6 도 true가 될 것 입니다. 이 경우 해당 IF문 안에 있던 `x 가 6 보다 작습니다` 가 출력 될것입니다.
+
+아시다시피 안쪽의 IF문 x < 6은 ENDIF를 만나서 끝났지만 아직 바깥의 IF x < 10 은 ENDIF를 만나지 않았습니다. 위에서 설명했던대로 ENDIF전에 코드가 있기 때문에 그 코드가 먼저 실행이 됩니다.
 
 Result:
 
-    x is smaller than 10
-    code finished
+    x 가 6 보다 작습니다
+    x 가 10 보다 작습니다
+    스크립트 종료
 
-* Case 3) `2 was in x`
-In this case, x < 10 will be true obviously, so the codes in it will be executed until it meets the ENDIF.
-
-In outer statement, we once again find inner IF statement, but for this time, x < 6 will become true as 2 is definitely smaller than 6. Now the codes in it will be executed and will show message `x is smaller than 6`
-
-After the Inner IF statement ends, the outer IF statement still continues as it didn't reach the its own ENDIF yet. (The previous ENDIF was for the inner IF statement right?). And before reaching ENDIF, there is code `#MESSAGE "x is smaller than 10"`, so the player will also see the message `x is smaller than 10`
-
-Result:
-
-    x is smaller than 6
-    x is smaller than 10
-    code finished
-
-# Null Checking
-Null basically means "does not exist". For example, if you trying to compare a value to a undefined variable, it will return as "Null". Here is an example of null checking:
+# Null 검사
+Null 은 TR에서 "존재하지 않는다" 를 나타내기 위해 있습니다. 주로 변수에 사용되는데요, 예를들어 어떤 변수를 사용 하려고 하는데 그 변수가 존재하지 않는다면 값이 null로 나오게 됩니다:
 
     IF {"points"} == null
         {"points"} = 10
@@ -197,52 +197,54 @@ Null basically means "does not exist". For example, if you trying to compare a v
         {"points"} = {"points"} + 1
     ENDIF
 
-In this example, the first time you run the trigger, it will create the variable and give it a value of 10. The next time your run the trigger, it will add 1 to your existing variable.
+즉 위의 예시의 경우 {"points"} 라는 광역변수를 사용 하기 전에 미리 이것이 존재 하는 값인지 체크 해 보고 있습니다. 즉 광역변수 points가 존재하지 않는다면 새로 만들어서 10을 넣고, 만약에 존재 한다면 이미 있는 광역변수 points에 1을 추가 하라는 뜻 입니다.
 
-### Direct Comparison
+### 직접 비교
 
-You can also omit the part of the expression if you like. These two examples will both work the same:
+비교 연산 없이도 null값의 경우는 특수한 방법으로 IF문을 사용 할 수 있습니다:
 
     IF value != null
 
-is identical to
+의 경우
 
     IF value   
 
-### Rules
+와 같은 뜻 입니다.
 
-Assuming you are using the IF statement like below
+### 직접 비교 규칙
+
+IF문 을 아래 처럼 쓴다면
 
     IF value
         ...
     ENDIF
 
-There are some rules apply for this case.
+몇가지 룰이 있습니다.
 
-_**1) IF value is boolean**_
+_**1) value가 boolean 인 경우**_
 
-In this case, the value can be either true, false, or null. By using the above statement, **IF statement will treat the value as true if and only if the value is actual boolean value true**. if it's **null or false, it will be treated as false.**
+이 경우 값이 true, false, 혹은 null 이 될 수 있습니다. 이런 경우 **IF 문은 value가 오직 true인 경우에만 true로 취급합니다**. 만약에 **null 이나 false 인 경우는 false로써 취급됩니다.**
 
-_**2) IF value is number**_
+_**2) value가 숫자 인 경우**_
 
-In this case, the **value will be false if and only if 0**(or 0.0 if decimal). All **other values will be treated as true.** If you are familiar with C language, it's same concept.
+이 경우에는 **value 의 값이 0 인 경우에만 false로 취급 됩니다**(혹은 소숫점이라면 0.0). **그 외의 다른 값은 true로 최급 됩니다.** C언어와 비슷한 컨셉트 입니다.
 
-_**3) IF value is other than null**_
+_**3) value가 null이 아닌 무언가인경우**_
 
-For this last case, anything other than the special condition listed above, **if the value is not null, it's always true. **
+위의 두가지 케이스가 아니라면 **value가 null 이 아니라면 무조건 true가 됩니다.**
 
-# Examples
+# 예시들
 
-Here are a few examples to help you understand this concept.
+이해를 돕기 위한 몇가지 예제들 입니다.
 
     IF $gamemode == "SURVIVAL"
         IF $money >= 1000
-            #GIVE item(276 1)
+            #GIVE item(276,1)
             #MONEY -1000
-            #MESSAGE "&a$1000 has been deducted from your account!"
+            #MESSAGE "&a$1000원 이 감소 되었습니다!"
         ELSE
-            #MESSAGE "&cYou do not have sufficient funds!"
+            #MESSAGE "&c돈이 부족합니다!"
         ENDIF
     ELSE
-        #MESSAGE "&cYou must be in survival mode!"
+        #MESSAGE "&c서바이벌 모드에서만 가능합니다!"
     ENDIF
