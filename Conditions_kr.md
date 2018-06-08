@@ -68,12 +68,12 @@ TR에서 제공하는 조건문은 매우 강력합니다. TR에서는 어떠한
         <위의 모든 IF 와 ELSEIF가 false인 경우 실행 할 코드>
     ENDIF
 
-* If you started your IF statement, you need to specify ENDIF to denote where is the end of the IF statement.
-* ELSEIF and ELSE statement can be omitted if you do not want it
+* IF 문을 사용 하는 경우 반드시 IF 문이 끝나는 지점에 ENDIF 로 끝나는 지점을 표시 해야 합니다.
+* ELSEIF 나 ELSE 는 필요하지 않은 경우 사용하지 않아도 상관 없습니다.
 
-## Example
+## 예제
 
-Well, lets take a look at the example!
+예제로 배우는것이 가장 쉬우니 예제를 보도록 하겠습니다.
 
     IF takeItem(player, 265, 1) -- 1
         #SOUND player.getLocation(), LEVEL_UP, 1.0, 1.0 -- 2
@@ -85,25 +85,25 @@ Well, lets take a look at the example!
 
 1. `IF takeItem(player, 265, 1)`
 
-First, takeItem() is one of the function you can find in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html).
+takeItem() 의 경우 TR 에서 제공되는 메소드 중의 하나 입니다. [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html). 메소드가 뭔지 모른다면 함수를 생각 하시면 됩니다.
 
-In CommonFunctions, you might wonder "what the heck are these?" But don't worry! **you don't have to know every single part of them**. All you need to look at is the **Method Summary**.
+CommonFunctions 링크에 들어가시면 아마 "이게 다 대체 뭐야?" 이런 생각이 들것인데 전혀 걱정하지 않으셔도 됩니다. **거기 있는 정보를 모두 이해 할 필요가 없습니다!**. 유심히 봐야 할 부분은 **Method Summary** 라는 곳 입니다.
 
-Under **Method Summary**, you will be able to find _takeItem(Player player, int id, int amount)_ somewhere bottom of the list. You still do not have to worry about all of the components. All you need to understand is that **its type is boolean**, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because takeItem()'s type is **boolean**, **you can use it in IF statement**.
+**Method Summary** 아래에 보시면 _takeItem(Player player, int id, int amount)_ 이라는 것을 아래쪽에서 찾을 수 있을 것 입니다. 자세한 내용은 볼 필요가 없구요 확인 하셔야 할것은 가장 왼쪽에 써있는 타입 입니다. 보시다시피 takeItem의 맨 왼쪽에 보시면 타입이 boolean 으로 되어 있을 것 인데 그것이 우리에게 필요한 정보 입니다. boolean? 우리가 지금 배우고 있는 그것이죠? 그리고 또한 () 안에 몇가지 종류가 있는데 그냥 퍼즐 맞추기를 한다고 생각 하시면 됩니다. player 에는 당연히 player가 들어가고 id는 아이템 id를 말하는 것 일거고 amount는 몇개일지 겠죠? 앞으로 뭔가 필요한 메소드가 있다면 이 CommonFunctions를 보시면 되는데 왼쪽의 타입과 () 사이에 뭘 넣어야 하는지만 알면 됩니다.
 
-Now, just in your intuition, we know that **boolean** is just the value **true** or **false**; what true or false will mean for takeItem() function? Obviously, **it will be true if it successfully take item from the player, but if it fails, it will be false instead.**
+그럼 이제 이 메소드가 뭘 하는지를 알아야겠는데 영어가 가능하시면 내용을 읽어보셔도 되지만 아시다시피 타입이 **boolean** 입니다. **true** 나 **false** 가 나오겠죠? 그리고 takeItem은 번역하자면 아이템을 가져온다 이런 뜻 입니다. 그럼 true나 false가 뭘 의미할까요? **true면 해당 플레이어 에게서 해당 아이템을 지정한 갯수 만큼 가져 온것이고 false면 해당 플레이어가 아이템이 부족하다는 뜻 이겠죠?**
 
-2. `IF takeItem() was true`
+2. `IF takeItem() 가 true 라면`
 
-I think you already got the idea. IF takeItem() is true, we can assume that takeItem() took item id with 265 and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
+아마 이미 이해 하셨을껍니다. IF takeItem() 가 true 라면, takeItem() 이 아이템 id 265번 1개 를 player 로 부터 가져온게 될것입니다. 그리고 값이 true 였기 때문에 IF문이 작동 해서 2, 3, 4 의 코드가 실행 됩니다.
 
-3. `IF takeItem() was false`
+3. `IF takeItem() 가 false 라면`
 
-IF takeItem() was false, we can make only one conclusion: The player doesn't have enough amount of item. In this case, player doesn't have item with id 265 at all. Therefore, code 6 will run as **ELSE statement will run if any of IF or ELSEIF statement doesn't have boolean value true**
+IF takeItem() 이 false 라면 player 가 아이템 id 265번 이 한개도 없다는 것 이겠죠? 즉 아이템이 부족해서 false가 나오기 때문에 IF문은 실행되지 않고 그 밑의 **ELSE 문이 실행 되게 됩니다.**
 
 4. `ENDIF`
 
-Like I said, if you use IF statement, always close it with ENDIF
+위에서도 말했지만 IF문은 항상 ENDIF로 끝을 지정 해 주어야 합니다.
 
 ### Boolean Placeholders
 Do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of \<boolean> if the type of it is **boolean**. 
