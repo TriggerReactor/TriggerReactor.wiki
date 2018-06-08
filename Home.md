@@ -4,12 +4,15 @@ TriggerReactor is an advanced scripting plugin by wysohn. It is inspired by Vari
 
 ## Features
 * Multi-threading capability (No lag)
+* 6 Trigger Types: Click, Walk, Command, Named, Inventory, Repeating
+    * Or create custom triggers from any event
 * Includes 49+ Executors and 43+ Placeholders for ease of use
     * Or create your own Executors and interact with other plugins
+* Use methods directly from javadocs
 * Create dynamic variables
-* Create and use loops and arrays in your scripts
+* Robust conditions system
+* Create and use loops and arrays
 * Access third party plugin API
-* Use methods directly from javadocs.
 
 
 ## Support
