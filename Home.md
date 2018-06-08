@@ -1,15 +1,15 @@
 # Home
 
-TriggerReactor is created to replace Variable Triggers. Variable Triggers had been so great that a lot of servers used it, but the author somewhat abandoned it for long time. I believe TriggerReactor can be a good replacement for Variable Triggers.
+TriggerReactor is an advanced scripting plugin by wysohn. It is inspired by Variable Triggers, which was an amazing plugin that is now abandoned by its author.
 
 ## Features
-* Multi-threading capability (No lagging guaranteed)
-* Similar syntax to VariableTriggers' grammar
-* Can create your own Executor(built-in commands) to expand more functionality (such as interacting with another plugins)
-* Dynamic variables
-* Can access third party plugin's API without a problem.
-* You can either choose to use placeholder or directly access the BukkitAPI. Instead of $playername, player.getName() will do the exact same thing for you. Or any other methods you can find in https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html
-* Commonly used plugins support. For example, you can use PlaceholderAPI by #MESSAGE placeholder.parse("Hi %player%), or use Vault by #MESSAGE "You have "+vault.balance(player), or any other plugins that is supported by plugin. If it's not predefined, you can use plugin("PluginName") to directly access the plugin you want to support.
+* Multi-threading capability (No lag)
+* Includes 49+ Executors and 43+ Placeholders for ease of use
+    * Or create your own Executors and interact with other plugins
+* Create dynamic variables
+* Create and use loops and arrays in your scripts
+* Access third party plugin API
+* Use methods directly from javadocs.
 
 
 ## Support
