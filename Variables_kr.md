@@ -78,11 +78,11 @@
 
 위에서 말했드시 이미 변수가 존재하는 경우 새 값이 이전값을 덮어씌우므로 5.0을 player라는 공간에 넣는다면 더이상 해당 플레이어의 정보에 접근이 불가능 해 집니다. 이 내부 변수들은 덮어씌우지 않도록 주의 하세요!
 
-사용 가능한 내부 변수 목록은 [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods) 에서 볼 수 있습니다.
+사용 가능한 내부 변수 목록은 각 트리거 wiki 설명 맨 아래쪽에서 볼 수 있습니다.
 
-### Working with Variables
+### 변수 사용하기
 
-You will come across cases where simply putting in a single variable will not be enough. You may need to work with multiple variables and data types in a single executor.
+이제 변수에 값을 넣는걸 알게 되었지만 그것만으로는 쓸모가 없습니다. 이제 어떻게 변수를 활용할지 
 
     age = 16
     #MESSAGE "My age is " + age + "."
