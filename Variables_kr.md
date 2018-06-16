@@ -85,72 +85,74 @@
 이제 변수에 값을 넣는걸 알게 되었지만 그것만으로는 쓸모가 없습니다. 이제 어떻게 변수를 활용할지 
 
     age = 16
-    #MESSAGE "My age is " + age + "."
+    #MESSAGE "나는 " + age + " 살 이다."
 
-This would output "My age is 16." The double quotes tell TR that it is a string and to output the text as is. If there are no double quotes, TR will know that it is a variable. The plus sign is the **concatenation operator**. This adds the strings and variables together so it will output the full sentence.
+위의 코드가 실행되면 `나는 16 살 이다.` 라는 문구가 출력 되게 될것입니다. 아시다시피 코드는 왼쪽에서 오른쪽으로 순차적으로 실행 되기 때문에 먼저 "나는 " 과 age 가 + 로 인해 문자열 연장이 되고(**아시다시피 문자열에 + 를 하는것은 더하기가 아닌 문자열 연장**) 또 "나는 16" 과 " 살 이다." 가 + 로 인해 문자열 연장이 됨으로 마지막으로 "나는 16 살 이다." 라는 문자열이 완성 되게 됩니다.
 
     age = 16
     year = 2018
-    #MESSAGE "My birthday was in the year of " + (year - age) + "."
+    #MESSAGE "내가 태어난 연도는 " + (year - age) + " 이다."
 
-This would output "My birthday was in the year of 2002." If you are familiar with the order of operations, you should know that the subtraction within the brackets will be done first. After that, TR will parse the variables, then it will add the strings together.
+위의것을 실행한다면 `내가 태어난 연도는 2002 이다.` 이렇게 출력 될 것 입니다. 이 경우 왼쪽에서 오른쪽으로 실행 하기는 하나 저기에 괄호를 썼기 때문에 (year - age) 가 먼저 실행이 됩니다. 다시다시피 숫자의 경우 사칙 연산이 가능하므로 2018 - 16 즉 2002 가 되고 그런 다음에 "내가 태어난 연도는 " 과 2002 가 합쳐지게 되는식의 순으로 진행이 됩니다.
 
-However, if you are not familiar with the order of operations, the **order is just same as the normal mathematics order**. **Multiplication or Division will be calculated first, and then the Addition(concatenation) and Subtraction.** For the **same orders, operation will go from left to right**. To manually change the order, use the bracket like the above.
+![이해를 도울 이미지?](https://wysohn.github.io/images/11221122.jpg)
 
-![Hopefully this image helps a little](https://wysohn.github.io/images/11221122.jpg)
+# 광역 변수(global)
 
-# Global Variables
+광역 변수는 로컬 변수와 매우 흡사합니다. 다만 가장 큰 차이는 광역 변수는 어느 트리거에서나 공유해서 사용이 되고 또 스크립트 실행이 종료 되더라도 영구적으로 유지됩니다. 지역변수가 스크립트 실행시에 내부에서만 사용되는것과는 정반대됩니다.
 
-Global variables are very similar to local variables. The main differences is you can use them from anywhere in TR, and they will not disappear when your script is complete.
+## 광역 변수 생성
 
-## Creating Global Variables
+### 트리거 내에서 생성
 
-### Global Variables Using Triggers
-
-The main way of creating global variables in by putting them inside your triggers. They are surrounded by curly brackets and are assigned the same as if it was a local variable.
+광역 변수를 생성하는 방법중 하나는 트리거 내의 스크립트에서 만드는 것 입니다. 방법은 지역 변수와 사실상 같습니다. 다만 광역변수는 지역 변수와 형식이 조금 틀립니다.
 
     {“Plugin.Enabled”} = true
     #MESSAGE {"Plugin.Enabled"}
 
-This would output "true". Notice that we use double quotes inside the curly brackets. This is because global variables are **strings**.
+위의 것을 실행하면 `true` 가 출력 될 것 입니다. 여기서 눈치 채야 할것은 광역변수는 { 와 } 로 이루어져있으며 변수의 이름은 **문자열** 로 되어 있습니다.
 
-After running the script above, if you open up **var.yml** you will find the following:
+스크립트가 실행된 후에 **var.yml** 을 확인 해 본다면 아래와 같이 된것을 볼 수 있습니다.
 
     Plugin:
         Enabled: true
 
-This is how TR stores your global variables. It can be accessed from anywhere in TR. Notice how "Enabled" is a child node of "Parent". We use the "." operator to organize global variables in a yaml structure.
+보시다시피 `.` 즉 점을 기점으로 그룹이 나누어져 있습니다. 이것이 유용한점은 나중에 해당 그룹의 내용을 모두 지우고 싶다면 부모 노드를 null로 바꿔주면 됩니다. 예를들어 `{"Plugin"} = null` 이렇게 한다면 Plugin 노드 아래에 있는 모든 값이 전부 삭제 됩니다.
 
-### Global Variables Using Commands
+### 명령어로 생성
 
-You can also create variable in game by using **/trg variables {name} {value}**. If you omit **{value}**, and just do **/trg variables {name}**, it will return the current value of the variable.
+광역 변수를 게임 내에서도 생성이 가능 합니다. **/trg variables {이름} {값}** 을 쓰면 해당 이름의 광역 변수에 값 이 저장이 됩니다. 만약 값이 이미 있다면 새 값으로 덮어씌워집니다. {값} 부분을 쓰지 않고 {이름} 부분만 쓴다면 해당 이름의 광역 변수에 어떤 값이 들어있는지 볼 수 있습니다.
 
-* **/trg variables Plugin.Enabled true** - This will create the same variable as above.
-* **/trg variables Plugin.Enabled** - This will return "true".
+* **/trg variables Plugin.Enabled true** - 위에서 트리거로 만든것과 같습니다.
+* **/trg variables Plugin.Enabled** - true 가 출력 될 것 입니다.
 
-### Location and Item Variables
+### 위치와 아이템
 
-You can save item and location data into a variable by using the **/trg variables** command.
+위치와 아이템의 경우 광역 변수에 바로 인게임에서 저장이 가능합니다.  **/trg variables** 명령어로 가능합니다.
 
-* **/trg vars Location locations.test** - This will save your current location into global variable locations.test
-* **/trg vars Item items.test** - This will save the item you are holding into global variable items.test
+* **/trg vars Location locations.test** - 현재 플레이어 위치를 locations.test 라는 이름의 광역 변수에 저장합니다
+* **/trg vars Item items.test** - 현재 플레이어가 들고있는 아이템을 items.test 라는 이름의 광역 변수에 저장합니다.
 
-Note that when setting Location and Item data, the syntax is actually in reverse! "Location" and "Item" come before the variable name. This is intentional.
+보시다시피 Location 이나 Item은 일반적인 광역 변수 설정과 순서가 반대로 되어있습니다.
 
-## Concatenation within Variables
+## 광역 변수 이름 활용
 
-This is where things get a bit complex, but it is also where global variables really shine.
+광역변수의 경우 이름이 **문자열** 로 되어있는데 이는 매우 유용하게 이용됩니다.
 
     playeruuid = player.getUniqueID()
     {playeruuid + ".isActive"} = true
 
-Notice how we use the concatenation operator "+" to add variables and strings together within the global variable. If we opened **var.yml**:
+아시다시피 광역 변수 이름이 **문자열** 이기 때문에 광역 변수에 접근하기전에 이름을 바꿔줄수가 있습니다. 위의 예시의 경우 만약 스크립트를 실행한 사람의 UUID가 85532811-ddf2-44b4-83d0-e8b5f2e2ac48 였다면 **var.yml** 에는 아래 처럼 기록 될 것 입니다.
 
     85532811-ddf2-44b4-83d0-e8b5f2e2ac48:
       isActive: true
 
-Using this method, we can give each user their own variable based on their uuid.
+이렇게 하면 개별 플레이어마다 독립된 데이터를 저장 해 둘 수 있게 됩니다. RPG같은걸 만든다면 플레이어 스텟등을 저장 해 둘때 유용하겠죠?
 
 # NULL
 
-**null** is special kind of value that indicates `not exists`. If the specified variable does not exist, it becomes **null**
+**null** 은 `존재하지 않는다` 를 값으로써 표현 한 것 입니다. 만약에 어떠한 변수 값을 사용 하려고 했는데 그 값이 존재하지 않는다면 **null** 이라고 나오게 됩니다.
+
+    #MESSAGE test //null
+    test = "yo"
+    #MESSAGE test //yo
