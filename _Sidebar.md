@@ -16,7 +16,7 @@
 - Logical Operators
 - IF statement
 - Null Checking
-### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)([한](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr))
 - Local Variables
 - Global Variables
 ## Advanced
