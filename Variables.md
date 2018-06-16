@@ -157,4 +157,6 @@ Using this method, we can give each user their own variable based on their uuid.
 
 **null** is special kind of value that indicates `not exists`. If the specified variable does not exist, it becomes **null**
 
-   
+    #MESSAGE test //null
+    test = "yo"
+    #MESSAGE test //yo
