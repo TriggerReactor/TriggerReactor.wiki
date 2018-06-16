@@ -22,7 +22,7 @@
     //1번 챕터인 '시작하기' 에서 코드가 왼쪽에서 오른쪽, 위에서 아래로 처리가
     //  된다고 하였는데, 즉 괄호가 없다면 맨왼쪽의 값이 문자열 이기 때문에 
     //  사칙 연산보다 먼저 문자열 합치기(+) 가 실행되어서
-    //  결과값이 '값은 30' 대신 '값은 1020' 가 나오게 됩니다
+    //  괄호가 없었다면 결과값이 '값은 30' 대신 '값은 1020' 가 나오게 됩니다
     #MESSAGE "값은 "+(10+20) //값은 30
     #MESSAGE "값은 "+(10-20) //값은 -10
     #MESSAGE "값은 "+(10*20) //값은 200
@@ -35,51 +35,50 @@
 - 불리언(boolean)
     - 불리언은 오직 두가지 값만을 가질 수 있는 특별한 타입 입니다: **true** 와 **false** 이렇게 두개 말이죠. 이것에 대한 자세한 설명은 [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions_kr) 에서 찾을 수 있습니다.
 
-# Local Variables
+# 지역 변수(local)
 
-When you think about a **local variable**, you can imagine that **a small storage** that is placed **inside a box**. That means, you can access to this storage while you are in this box. The box here is the Trigger we make, and **any local variables in this trigger can be only used by this trigger**. Local variables **will be lost when the trigger execution ends** (This doesn't mean that the changes you made on the variables like 'player' will be gone! Just anything in this box called trigger will disappear).
+**지역변수**의 경우 어느 한 박스 안에 있는 어떠한 값을 저장할수있는 공간을 생각 하시면 됩니다. 그렇기때문에 이 어떠한 값을 저장할수있는 공간은 무조건 그 박스 안에서만 사용이 가능합니다. 여기서 어떠한 값을 저장할수있는 공간이 바로 변수 이고 이 지역변수가 들어가있는 박스가 바로 트리거 입니다. 즉 **지역변수는 무조건 트리거가 실행중일때 트리거 내부에서만 사용이 가능합니다.*
 
-### Creating local variable
+### 지역 변수 생성방법
 
-To make a variable, Use **assignment operator '='**. Anything on the right side of '=' will be assigned into left side variable.
+변수를 생성하려면 **대입연산자 '='** 를 사용합니다. 연산자 '=' 의 오른쪽에 있는 값을 왼쪽의 변수 안에 넣으라는 뜻 입니다. 왼쪽의 변수가 이미 존재하지 않는다면 새로 생성되고 존재한다면 이전값이 새 값으로 덮어씌워집니다.
 
     temp = 5
     #MESSAGE temp
 
-Here we are creating a new local variable, and are assigning the value of 5 to it. If we ran the following script, it would output **5**. Notice that there is no quotation marks around **temp**. More on that later.
+위의 예제에서는 temp라는 지역 변수를 만든 뒤 5라는 숫자를 넣고있습니다. 위의 스크립트가 실행된다면 **5** 라는 메시지가 나올 것 입니다.
 
 -----------------
 
-We don't have to assign number, we can also assign other variables. We can also parse math expressions.
+그리고 변수에는 다른 변수의 값을 넣을수도 있습니다. 다른 변수에 사칙연산을 해서 대입 할수도 있습니다.
 
     temp2 = temp - 3
     #MESSAGE temp2
 
-This would output **2**, because 5 - 3 equals 2.
+위의 경우 메시지 **2** 가 출력됩니다. 지금 temp에는 5가 들어있고 거기에 3을 뺐으니 temp2에는 2가 들어가겠죠?
 
 ----------------
 
-Variables can also hold other data types, such as strings. Strings are just a fancy term for **text**.
+그리고 변수의 경우 문자열 처럼 다른값도 넣을 수 있습니다. 
 
     temp3 = "text"
     #MESSAGE temp3
 
-This would output "text".
+실행하면 **text** 라는 메시지가 출력됩니다.
 
 -----------------------
 
-Note that these kind of variables are temporary. When your script is complete, they will be deleted.
+위에서도 말했지만 지역변수는 오직 그 트리거 내에서만 사용 할 수 있습니다. 즉 트리거 내의 스크립트가 한번 실행 된 후 종료되면 스크립트 내에서 쓰던 지역변수는 다시 쓸 수 없습니다. 만약 어떤값을 영구적으로 저장하고 싶다면 밑에서 배울 광역 변수(global)을 사용 해야 합니다.
 
-### WARNING!
+### 주의사항
 
-
-Some variables are used by bukkit. These are called internal variables. If we try to change the following:
+일부 변수의 경우 TR에서 자체 제공하는데 이는 Bukkit API와 직접적으로 연결되어 있습니다. 이것들을 내부 변수(internal) 이라고 합니다. 가장 흔히 쓰이는 내부 변수의 경우 player가 있는데 아래의 예제를 보시기 바랍니다:
 
     player = 5.0
 
-You are going to lose access to all the player information within the trigger. So be careful not use any internal variables when creating local variables.
+위에서 말했드시 이미 변수가 존재하는 경우 새 값이 이전값을 덮어씌우므로 5.0을 player라는 공간에 넣는다면 더이상 해당 플레이어의 정보에 접근이 불가능 해 집니다. 이 내부 변수들은 덮어씌우지 않도록 주의 하세요!
 
-To find out what variable names are currently used by TR, check out [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods).
+사용 가능한 내부 변수 목록은 [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods) 에서 볼 수 있습니다.
 
 ### Working with Variables
 
