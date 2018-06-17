@@ -5,7 +5,7 @@
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
 - List of Triggers
-### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
+### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
 - List of Executors
 ### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
 - Using Placeholder API
