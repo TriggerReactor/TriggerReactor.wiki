@@ -1,0 +1,277 @@
+Executors는 Triggerreactor의 명령어 역할을 합니다. #MESSAGE는 기본 Executors 중 하나이며, 직접 Executors를 만들 수도 있습니다.
+(Executors는 실행자라는 뜻을 가지고 있습니다.)
+
+혼자 시도해 보세요:
+
+`/trg run #POTION "LUCK", 100`
+
+# 기타 Executors
+
+이것들은 가장 자주 사용 될 Executors 목록입니다. 인자(Arguments, Executors 뒤에 붙는 것)에 주의하여 사용하세요.
+
+주의사항(참고하세요):
+* **문자열에는 큰 따옴표가 붙지만, 숫자, 변수, 참 또는 거짓(Boolean)에는 붙지 않습니다..**
+
+### #STOP `#STOP`
+코드를 모두 정지시킵니다. 그 트리거가 즉시 종료됩니다. 다른 코드는 해석되지 않습니다.
+
+### #WAIT `#WAIT 5`
+스크립트를 지정된 시간(인자)만큼 잠시 멈춥니다.
+
+### #COOLDOWN `#COOLDOWN 10`
+트리거 재사용 대기 시간을 정합니다.
+
+### #BROADCAST `#BROADCAST "서버에 오신것을 환영합니다!"`
+모든 플레이어에게 메시지를 보냅니다.(공지)
+
+### #CMD `#CMD "spawn"`
+트리거를 실행한 플레이어에게 그 플레이어의 권한으로 명령어를 실행합니다.
+
+### #CMDOP `#CMDOP "spawn"`
+트리거를 실행한 플레이어에게 OP(관리자)의 권한으로 명령어를 실행합니다.
+
+### #CMDCON `#CMDCON "version"`
+콘솔에서 그 명령어를 실행합니다.
+
+### #LOG `#LOG "안녕, 콘솔!"`
+콘솔에 메시지를 보냅니다.
+
+### #MESSAGE `#MESSAGE "저기, 안녕하세요?"`
+그 트리거를 실행한 플레이어에게 메시지를 보냅니다.
+
+* 줄을 띄울 때는, "1번째 줄" "2번째 줄" "3번째 줄" 처럼 씁니다.
+    * `#MESSAGE "저기, 안녕하세요?" "당신은 누구십니까?" "환영합니다!"`
+
+### #TP `#TP 100, 60, 100`
+플레이어를 좌표로 텔레포트 시킵니다. 각각 X좌표, Y좌표, Z좌표 순서대로 씁니다.
+
+* 좌표 대신 글로벌 변수로 사용 할 수도 있습니다.
+    * `/trg vars Location some.place.to.tp`
+    * `#TP {"some.place.to.tp"}`
+
+### #SOUND `#SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0`
+지정된 위치에서 소리를 재생합니다. 소리의 이름 뒤에 있는 숫자는 소리 크기이고, 그 뒤에 있는것은 피치입니다.
+
+* [List of Sounds](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
+* **Volume:** Should be 0.0 to 1.0.
+* **Pitch:** Can be 0.5 to 2.0.
+
+### #SOUNDALL `#SOUNDALL player.getLocation(), "LEVEL_UP", 1.0, 1.0`
+Same as #SOUND, except all players can hear it. Volume is a bit different here. It can be higher than 1.0, but it will not increase in volume. Instead, it will start to increase the distance that players can hear the sound.
+
+### #CALL `#CALL "NamedTrigger"`
+Execute a named trigger. 
+* **Advanced Users:** By default, named triggers will run synchronously. To run concurrently: `#CALL "NamedTrigger" false`
+
+### #GUI `#GUI "MainMenu"`
+Opens an inventory trigger.
+
+### #CANCELEVENT `#CANCELEVENT`
+Cancel the event that has activated the trigger.
+* **Advanced Users:** This has no effect if your Trigger is running asynchronously. The event is already processed and out of your hand at the point if the Trigger is running asynchronously.
+
+### #SERVER `#SERVER "lobby"`
+For bungeecord setups. Sends the player to specified server.
+
+### #GIVE `#GIVE {"items.0"}`
+Gives an item to the player.
+* You can give vanilla items using the item() function. The data value is optional.
+    * `#GIVE item(ID, Amount, Data Value)`
+
+### #SPAWN `#SPAWN "CREEPER"`
+Spawn an entity at the players location.
+* [List of Entities](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
+* You can use a global variable to set the location: `#SPAWN {"locations.creeperspawner"} "CREEPER"`
+
+### #CLEARCHAT `#CLEARCHAT`
+Clear current player's chat. 
+
+### #CLOSEGUI `#CLOSEGUI`
+Close the inventory which the player is currently watching.
+
+### #MODIFYPLAYER `#MODIFYPLAYER "HEALTH" 10`
+Modify the current player.
+
+|Type|Value|Desc|
+|:------|:------|:------|
+|HEALTH|Number|20 is MAX heart for vanilla|
+|FOOD|Number|20 is MAX food for vanilla|
+|SATURATION|Number|20 is MAX saturation for vanilla|
+|EXP|Number|0.0 to 1.0. 1.0 is full bar|
+|WALKSPEED|Number|0.2 is the default|
+|FLYSPEED|Number|0.1 is the default|
+|FLY|Boolean|true for enable; false for disable|
+|GAMEMODE|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(may not work for old versions)|
+|MAXHEALTH|Number|Max health of player. Similar to HEALTH|
+
+### #LIGHTNING `#LIGHTNING $worldname, 100, 70, 100`
+Strikes lightning at location
+
+### #EXPLOSION `#EXPLOSION $worldname, 100, 70, 100`
+Creates explosion at location
+* You can use the following parameters
+    * power - the explosion power. 4.0 is the TNT explosion.
+        * `#LIGHTNING $worldname 100, 70, 100, 4.0`
+    * fire - set it if you want to set up fire for explosion.
+        * `#LIGHTNING $worldname 100, 70, 100, 4.0, true`
+
+### #TIME `#TIME $worldname 12000`
+Change the time of the world
+
+### #WEATHER `#WEATHER $worldname true`
+Set weather of the world. Set it true means the world will snow/rain.
+
+### #CLEARENTITY `#CLEARENTITY 5`
+Clear all entities around current player's radius.
+
+### #POTION `#POTION "LUCK" 100`
+Gives player a potion effect.
+
+* Potion duration should be set with ticks(20ticks = 1second)
+* You may specify the potion level
+    * #POTION "LUCK" 100 1
+
+### #KILL`#KILL`
+Kill current player immediately.
+
+* Only applies to the player who has health (Survival or Adventure)
+
+### #CLEARCHAT `#CLEARCHAT`
+Clear current player's chat.
+
+### #PERMISSION `#PERMISSION "my.permission"`
+Give permission to current player
+
+* Error will occur if Vault is not installed.
+* You may delete permission by giving negative sign in front of the permission.
+    * #PERMISSION "-my.permission"
+
+### #MONEY `#MONEY 100`
+Give money to the current player.
+
+* Error will occur if Vault is not installed.
+* You can give negative money to take money instead to give money.
+    * #MONEY -100
+
+### #VELOCITY `#VELOCITY 0, 2, 0`
+Set velocity of the current player.
+
+### #MODIFYHELDITEM`#MODIFYHELDITEM "TITLE" "ThisIsMyItem"`
+Modify the current item's information
+
+|Type|Value|Usage|
+|:------|:------|:------|
+|TITLE|String|#MODIFYHELDITEM "TITLE" "ThisIsMyItem"|
+|LORE|String, String, String, Number(optional)|#MODIFYHELDITEM "LORE" "ADD" "ThisIsMyItem" 4|
+|LORE|String, String, String, Number|#MODIFYHELDITEM "LORE" "SET" "ThisIsMyItem" 4|
+|LORE|String, String, Number|#MODIFYHELDITEM "LORE" "REMOVE" 4|
+
+* Remarks
+    * using LORE ADD with index out of the range will add the line to the end of item lore anyway.
+    * using LORE SET with index out of the range will fill the lore with empty string until the specified index.
+    * LORE DELETE silently fails if index is out of range.
+
+### #SCOREBOARD `#SCOREBOARD "OBJ" "someobjective:dummy" "SLOT" "SIDEBAR"`
+Modify the current player's scoreboard. This is individual to each players.
+
+|Type|Value|Usage|
+|:------|:------|:------|
+|OBJ|String, String, String, Number|#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" 100|
+|OBJ||#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" null|
+|OBJ|String, String, String|#SCOREBOARD "OBJ" "myObjective:someCriteria" "NAME" "displayname"|
+|OBJ||#SCOREBOARD "OBJ" "myObjective:someCriteria" "SLOT" "SIDEBAR"|
+|TEAM|String, String, String|#SCOREBOARD "TEAM" "myteam" "ADD" "someplayername"|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "REMOVE" "someplayername"|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "PREFIX" "prefix"|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "SUFFIX" "suffix"|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "NAME" "teamname"|
+|TEAM|String, String, Boolean|#SCOREBOARD "TEAM" "myteam" "INVISHARE" true|
+|TEAM||#SCOREBOARD "TEAM" "myteam" "TEAMDAMAGE" false|
+
+* Remarks
+    * Scoreboard will use the current one already set for the player. If scoreboard is not set already, then new one will be created.
+    * For the value for the "SLOT" option of Objective, see [DisplaySlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/DisplaySlot.html) for the names
+    * For the Team, new team will be created each time if the team with provided doesn't exist.
+
+### #BURN `#BURN 5`
+Burn current player for specified seconds.
+
+* If you want to specify other player or entity, you may use two parameters instead
+    * #BURN {player name} {seconds}
+        * `#BURN "wysohn" 5`
+    * #BURN {Entity instance} {seconds}
+        *`#BURN player("wysohn") 5`
+        *Though, if you are not an experienced plugin developer, ignore this one.
+
+### #DOORCLOSE `#DOORCLOSE -204, 78, 266`
+Close the door at the specified coordinate.
+
+### #DOOROPEN `#DOOROPEN -204, 78, 266`
+Open the door at the specified coordinate.
+
+### #DOORTOGGLE `#DOORTOGGLE -204, 78, 266`
+Open/Close the door at the specified coordinate.
+
+### #DROPITEM `#DROPITEM 1, 1, "NONE", -204, 82, 266`
+Drop item at any location.
+
+* #DROPITEM {ID} {Amount} {Enchantment String} {x} {y} {z}
+    * Enchantment String `EnchantName:Level,EnchantName:Level,...`
+        * [EnchantName](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
+        * `#DROPITEM 1, 1, "LUCK:0,POISON:1", -204, 82, 266`
+        * If you do not want to specify the enchantment, just put "NONE"
+            * `#DROPITEM 1, 1, "NONE", -204, 82, 266` 
+* #DROPITEM {ID} {Data} {Amount} {Enchantment String} {x} {y} {z}
+* #DROPITEM {ID} {Amount} {Enchantment String} {Location instance}
+* #DROPITEM {ID} {Data} {Amount} {Enchantment String} {Location instance}
+* #DROPITEM {ItemStack instance} {Location instance}
+    * You can therefore can use item saved in global variable
+        * `/trg vars Item {"item.on.hand.saved"}`
+        * `#DROPITEM {"item.on.hand.saved"} location($worldname, -204, 82, 266)`
+            * location function can be found in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-)
+
+### #FALLINGBLOCK `#FALLINGBLOCK 1, -204, 82, 266`
+Spawn a falling block at the location
+
+* #FALLINGBLOCK {block id} {x} {y} {z}
+* #FALLINGBLOCK {block id} {block data} {x} {y} {z}
+* #FALLINGBLOCK {block id} {Location instance}
+* #FALLINGBLOCK {block id} {block data} {Location instance}
+
+### #ITEMFRAMEROTATE
+
+### #ITEMFRAMESET
+
+### #LEVEROFF
+
+### #LEVERON
+
+### #LEVERTOGGLE
+
+### #SETBLOCK `#SETBLOCK 1, -204, 82, 266`
+Set block at the specified coordinate
+
+* #SETBLOCk {block id} {x} {y} {z}
+* #SETBLOCk {block id} {block data} {x} {y} {z}
+* #SETBLOCk {block id} {Location instance}
+* #SETBLOCk {block id} {block data} {Location instance}
+
+### #SIGNEDIT `#SIGNEDIT 0, "test", -205, 79, 266`
+Change the line of the sign post
+
+* #SIGNEDIT {line index} {new text} {x} {y} {z}
+* #SIGNEDIT {line index} {new text} {Location instance}
+
+### #MYSQL `#MYSQL "myValue" "Hoho"`
+Save value into Mysql database.
+
+* The value part can be **String**, **Number**, or **Boolean**
+* For Advanced User Only:
+    * You may use any value that implements Serializable interface.
+    * ObjectOutputStream is used to serialize the data into string before saving into Mysql.
+    * Even though TR uses pooled connection, it's always best practice to use MYSQL operation only in asynchronous Triggers.
+
+### #CLEARPOTION `#CLEARPOTION`
+Clear all potion effects
+
+* If you want to clear a specific potion type only, provide it as argument. `#CLEARPOTION "LUCK"`
