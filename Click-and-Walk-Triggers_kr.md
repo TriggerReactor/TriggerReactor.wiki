@@ -72,13 +72,13 @@ click 이나 walk 중에 원하는 :
 
 
 
-### Walk Trigger
+### Walk 트리거
 
-You can use these variables in your walk triggers.
+walk 트리거에서만 사용 가능한 내부 변수 목록입니다.
 
-|Variable|Type|Description|
+|변수|타입|설명|
 |:------|:------|:------:|
-|event|[PlayerBlockLocationEvent](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/PlayerBlockLocationEvent.html)|Holds information for player movement events
-|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
-|from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
-|to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
+|event|[PlayerBlockLocationEvent](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/PlayerBlockLocationEvent.html)|walk 트리거를 작동시킨 동작 이벤트 입니다.
+|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|트리거를 작동시킨 플레이어
+|from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|출발 위치. Location 이 아니고 SimpleLocation 입니다|
+|to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|도착 위치. Location 이 아니고 SimpleLocation 입니다|
