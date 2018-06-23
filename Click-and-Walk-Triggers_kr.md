@@ -52,7 +52,7 @@ click 이나 walk 중에 원하는 :
 
 ### Click 트리거
 
-아래의 목록은 click 트리거에서만 사용 가능한 내부 변수 목록 입니다. 변수 가 뭔지 모른다면 [변수](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+아래의 목록은 click 트리거에서만 사용 가능한 내부 변수 목록 입니다. 변수 가 뭔지 모른다면 [변수](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr)
 
 |변수|타입|설명|
 |:------|:------|:------|
