@@ -36,4 +36,4 @@ command 트리거 내에서 사용 가능한 내부 변수 목록입니다. 또�
 |args|Array\<String>|명령어 뒤의 인자값 입니다. `args[0]` 가 첫번째, `args[1]` 가 두번째, ...|
 |argslength|Number|인자값의 수 입니다. `args.length` 와 같습니다.|
 
-변수를 잘 모른다면 [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr)
+변수가 뭔지 잘 모른다면 [변수](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr)
