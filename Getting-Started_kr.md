@@ -48,7 +48,7 @@ Executor는 간단하게 복잡한 코드 없이 어떠한 작업을 하기 위�
 * `#MESSAGE`
 * `#SPAWN`
 
-사용 가능한 Executor들은 이곳에서 찾아 볼 수 있습니다: [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
+사용 가능한 Executor들은 이곳에서 찾아 볼 수 있습니다: [Executors_kr](https://github.com/wysohn/TriggerReactor/wiki/Executors)
 
 ----------------------------------------
 ### Placeholder
