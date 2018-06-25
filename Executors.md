@@ -278,3 +278,9 @@ Save value into Mysql database.
 Clear all potion effects
 
 * If you want to clear a specific potion type only, provide it as argument. `#CLEARPOTION "LUCK"`
+
+### #ACTIONBAR `#ACTIONBAR color("&cMy Action Bar")`
+Show actionbar to the current player.
+
+* You may specify the player
+    * `#ACTIONBAR player("wysohn"), color("&cMy Action Bar")`
