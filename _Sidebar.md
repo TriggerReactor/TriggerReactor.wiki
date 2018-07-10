@@ -7,7 +7,7 @@
 - List of Triggers
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
 - List of Executors
-### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
+### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr))
 - Using Placeholder API
 - List of Placeholders
 ### 5. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)([한](https://github.com/wysohn/TriggerReactor/wiki/Conditions_kr))
