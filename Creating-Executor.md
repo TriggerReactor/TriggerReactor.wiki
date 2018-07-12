@@ -63,7 +63,7 @@ These are four pre-defined 'Class,' and player and other possible variables are 
 - put(String, Object) -- put new global variable(or replace) with given key(String) and value
 - has(String) -- check if value exists with given key(String). Returns boolean.
 
-### Using class that is not pre-defined
+## Using class that is not pre-defined
 
 For those of who never used Nashorn Javascript engine, using Java class in Javascript is quite easy. For example, if you want to instantiate ItemStack, you can do that like this
 
