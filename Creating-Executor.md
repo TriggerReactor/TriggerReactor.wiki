@@ -51,7 +51,9 @@ you see how we can access Bukkit class directly? It's quite simple.
 
 you might wonder how some of the instances like Player are passed to Executor; the answer is that they are already extracted on run-time. For example, PlayerCommandPreProcessEvent contains several important variables (Player for sure), and you might feel like how do you even access it. There is no very 'easy' way to check what variables are available to you, but they are exactly same as they are defined in the class. In PlayerCommandPreProcessEvent, there is a Player field with name 'player', so that's why in Executor, you can directly access this Player instance using 'player' variable. If you do some more research, you might find some more variables, but I think Bukkit class or player variable pretty much all we need.
 
-Executor.class, Bukkit.class, Location.class, ChatColor.class
+`Executor.class, Bukkit.class, Location.class, ChatColor.class`
+
+`plugin` -- plugin instance
 
 These are four pre-defined 'Class,' and player and other possible variables are the instance variable of the Bukkit Event.
 
@@ -60,9 +62,6 @@ These are four pre-defined 'Class,' and player and other possible variables are 
 - get(String) -- get global variable value with given key(String)
 - put(String, Object) -- put new global variable(or replace) with given key(String) and value
 - has(String) -- check if value exists with given key(String). Returns boolean.
-
-### From 0.1.3
-    new variable 'plugin' is added. This variable is the instance of TriggerReactor itself. 
 
 ### Using class that is not pre-defined
 
