@@ -55,6 +55,12 @@ Executor.class, Bukkit.class, Location.class, ChatColor.class
 
 These are four pre-defined 'Class,' and player and other possible variables are the instance variable of the Bukkit Event.
 
+## Some predefined methods
+
+- get(String) -- get global variable value with given key(String)
+- put(String, Object) -- put new global variable(or replace) with given key(String) and value
+- has(String) -- check if value exists with given key(String). Returns boolean.
+
 ### From 0.1.3
     new variable 'plugin' is added. This variable is the instance of TriggerReactor itself. 
 
