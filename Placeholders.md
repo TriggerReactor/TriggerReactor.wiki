@@ -97,7 +97,7 @@ _*Evaluated value type can different depends on what value you put using [#MYSQL
 |Placeholder|Type|Remark|
 |:------|:------|:------|
 |$random:{Number}|Number|`#MESSAGE "From 0 to 5: "+$random:6`|
-|$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: "+$ramdon:1:7`|
+|$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: "+$random:1:7`|
 |$currenttimeseconds|Number|Get epoch time(time passed since Jan 1st, 1970) in seconds.|
 -----------------------------------
 
