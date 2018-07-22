@@ -21,7 +21,7 @@ There are many triggers already built into TR, but if you need to, you can use a
 
 ### Scripts
 
-Scripts tell TR what you what it to do. In the above example, you are using the #MESSAGE executor. This tells TR that you want to send the player a message in chat.
+Scripts tell TR what you want it to do. In the above example, you are using the #MESSAGE executor. This tells TR that you want to send the player a message in chat.
 
 Scripts can contain:
 * Executors
