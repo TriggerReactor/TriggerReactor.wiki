@@ -33,13 +33,14 @@
 - WHILE loop
 - FOR loop
   - Iterating array
-### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
+### 10. [**(new)**IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
+### 11. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
   - Area Trigger
-### 11. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
-### 12. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
+### 12. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
+### 13. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
   - Get Third Party Plugin
   - Check Eligibility
