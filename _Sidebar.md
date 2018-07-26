@@ -33,7 +33,7 @@
 - WHILE loop
 - FOR loop
   - Iterating array
-### 10. [**(new)**IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
+### 10. [(new) IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
 ### 11. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
