@@ -34,8 +34,8 @@
 - FOR loop
   - Iterating array
 ### 10. [(new) IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
-- import class directly
-- using class
+- Import class directly
+- Using class
 ### 11. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
