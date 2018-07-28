@@ -83,7 +83,7 @@ Gives an item to the player.
 
 ### #SPAWN `#SPAWN "CREEPER"`
 Spawn an entity at the players location.
-* [List of Entities](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
+* List of Entities: [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/EntityTypes.html)
 * You can use a global variable to set the location: `#SPAWN {"locations.creeperspawner"} "CREEPER"`
 
 ### #CLEARCHAT `#CLEARCHAT`
