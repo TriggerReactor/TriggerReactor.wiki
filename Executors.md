@@ -75,6 +75,7 @@ Cancel the event that has activated the trigger.
 
 ### #SERVER `#SERVER "lobby"`
 For bungeecord setups. Sends the player to specified server.
+* Not implemented in Sponge.
 
 ### #GIVE `#GIVE {"items.0"}`
 Gives an item to the player.
@@ -144,6 +145,7 @@ Clear current player's chat.
 
 ### #PERMISSION `#PERMISSION "my.permission"`
 Give permission to current player
+* Not implemented in Sponge.
 
 * Error will occur if Vault is not installed.
 * You may delete permission by giving negative sign in front of the permission.
