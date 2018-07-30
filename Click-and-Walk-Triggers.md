@@ -56,10 +56,10 @@ You can use these variables in your click triggers. To learn more about variable
 
 |Variable|Type|Description|
 |:------|:------|:------|
-|event|[PlayerInteractEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html)|The event called when a player interacts with an object or air. The hand can be determined using `getHand()`.
-|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
-|block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|Represents a block related to the trigger|
-|item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|Represents a stack of items currently on your main hand|
+|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/block/InteractBlockEvent.html)|The event called when a player interacts with an object or air. The hand can be determined using `getHand()`.
+|player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|Player who triggered the event
+|block|[Sponge](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/block/BlockSnapshot.html)|Represents a block related to the trigger|
+|item|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/item/inventory/ItemStack.html)|Represents a stack of items currently on your main hand|
 
 #### Examples
 * `item.getDurability()` - Returns durability of held item. 0 being fully repaired.
@@ -79,6 +79,6 @@ You can use these variables in your walk triggers.
 |Variable|Type|Description|
 |:------|:------|:------:|
 |event|[PlayerBlockLocationEvent](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/PlayerBlockLocationEvent.html)|Holds information for player movement events
-|player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|Player who triggered the event
+|player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|Player who triggered the event
 |from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
 |to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
