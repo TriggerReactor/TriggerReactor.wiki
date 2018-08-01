@@ -25,4 +25,5 @@ You can access plugins that aren't listed here by doing `plugin("PluginName")`. 
 ### Sponge
 
 |Variable|Data Type|Plugin Required|
-|nucleus|[NucleusSupport]()|
+|:------|:------|:------:|
+|nucleus|[NucleusSupport]()|Nucleus|
