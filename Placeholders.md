@@ -113,7 +113,7 @@ These placeholders are currently not usable!
 |$server_max_player:{String}|boolean|
 
 -------------------------------
-## PlaceholderAPI (Bukkit only)
+## PlaceholderAPI
 
 Trigger Reactor supports PlaceholderAPI. Get it here: [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
