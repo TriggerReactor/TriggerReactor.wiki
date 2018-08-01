@@ -1,5 +1,9 @@
 ## Third Party Internal Variables
 
+---
+
+### Bukkit
+
 These variables require third-party plugins in order to work.
 
 |Variable|Data Type|Plugin Required|
@@ -12,6 +16,12 @@ These variables require third-party plugins in order to work.
 |protocollib|[ProtocolLibSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/protocollib/ProtocolLibSupport.html)|ProtocolLib
 |worldguard|[WorldGuardSupport](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/worldguard/WorldguardSupport.html)|WorldGuard
 
-### Accessing other plugins
+##### Accessing other plugins
 
 You can access plugins that aren't listed here by doing `plugin("PluginName")`. The plugin name can be found by doing `/plugins`.
+
+---
+
+### Sponge
+
+|nucleus|[]|
