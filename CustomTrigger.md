@@ -91,4 +91,4 @@ The [Login](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/netwo
 
     /trg custom org.spongepowered.api.event.network.ClientConnectionEvent$Login onLoin #MESSAGE player.getName()+" is here!"
 
-As you can see, the **inner class part is $ not a .(dot). **
+As you can see, the **inner class part is $ not a .(dot).**
