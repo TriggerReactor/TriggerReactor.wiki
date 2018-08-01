@@ -53,14 +53,6 @@ Trigger Reactor provides some of the pre-defined abbreviations for event name.
 |onBlockPlace| BlockPlaceEvent|
 |onBlockBreak| BlockBreakEvent|
 
-### Simple Event Name
-
-PlayerJoinEvent is one of the example of 'simple event name.' You can find more in Spigot's [Javadoc](https://hub.spigotmc.org/javadocs/spigot/). For example, PlayerJoinEvent is under package named org.bukkit.event.player
-
-For example
-
-    /trg custom PlayerJoinEvent Greeting #BROADCAST "&aGreetings, &6"+player.getName()
-
 ### Full Event Name
 
 If you want to specifically denote the name of the event, then you can provide full class name as well.
