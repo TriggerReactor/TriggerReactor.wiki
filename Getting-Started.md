@@ -19,7 +19,7 @@ _**Note:** You can delete this trigger by using the bone tool, or by deleting it
 
 There are many triggers already built into TR, but if you need to, you can use any event. Even those from third party plugins!
 
-Here is a full list of executors currently available: [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
+Here is a full list of triggers currently available: [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)
 
 ### Scripts
 
