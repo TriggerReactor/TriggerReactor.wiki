@@ -1,5 +1,3 @@
-It's quite simple(?) to support third party plugin in Executors, but it wasn't so easy in Trigger. Since 1.1.0, you can directly access third party plugins using plugin() function. I will teach you how it works.
-
 ## Check and Use.
 
 ### Get Third Party Plugin
@@ -30,16 +28,18 @@ Then, to access the public methods, simply use .(dot) like always
 
 ### If other plugins use static method for API
 
-You have [staticMethod()](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) which will allow you to execute static method.
+You can use IMPORT statement which is newly added since 2.1.0
 
 Though, you still have to check if the plugin is available
 
     IF tt
-        staticMethod("some.full.class.name", "someMethodName")
+        IMPORT some.full.class.name.SomeClass
+        SomeClass.somemethod()
     ENDIF
 
 or if you have to pass arguments
 
     IF tt
-        staticMethod("some.full.class.name", "someMethodName", <optional arguments>)
+        IMPORT some.full.class.name.SomeClass
+        SomeClass.somemethod(1, 3, 4, "hoho")
     ENDIF
