@@ -89,6 +89,6 @@ So code below will do the same work
 
 The [Login](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/network/ClientConnectionEvent.Login.html) Event is an Event fired when a player join a Sponge installed server. However, notice that its name is somehow ClientConnectionEvent.Login, not just Login. This implies that the Join Event is an **inner class of ClientConnectionEvent**. In this case, the full class name is a little bit different
 
-    /trg custom org.spongepowered.api.event.network.ClientConnectionEvent$Login onLoin #MESSAGE player.getName()+" is here!"
+    /trg custom org.spongepowered.api.event.network.ClientConnectionEvent$Login onLogin #MESSAGE player.getName()+" is here!"
 
 As you can see, the **inner class part is $ not a .(dot).**
