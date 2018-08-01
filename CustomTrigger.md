@@ -1,6 +1,6 @@
 _**Activates when any events(This includes Custom Events created by third party plugins) occurs. PlayerJoinEvent for example.**_
 
-Custom Trigger is where you can specify the Bukkit Event you want to handle yourself. For example, PlayerJoinEvent is the Bukkit Event fires whenever a player join the server. **It's not limited to Bukkit Events but the custom events created by third party plugins.**
+Custom Trigger is where you can specify the (Bukkit/Sponge) Event you want to handle yourself. For example, PlayerJoinEvent is the Bukkit Event fires whenever a player join the server. **It's not limited to Bukkit Events but the custom events created by third party plugins.**
 
 ## Creating new Custom Trigger
 
