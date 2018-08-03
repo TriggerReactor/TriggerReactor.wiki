@@ -107,7 +107,7 @@ Trigger Reactor will read your script from left to right, then top to bottom.
 
 #### Statement
 
-We call a form of instruction **Statement** Each statement will be executed in order, but it may be changed, altered, etc. depends on control statements like IF/ELSE statement. But basically, each statement run one by one, from left to right and top to bottom.
+We call a form of instruction **Statement**. For example, in the code above, `#MESSAGE "First"` is giving instruction which is saying that show First to the player. `#MESSAGE "Second" is another statement as well. **Each statement will be executed in order**, but it may be changed, altered, etc. depends on control statements like IF/ELSE statement. But basically, **each statement run one by one, from left to right and top to bottom.**
 
 **You can separate each statements by using a semi-colon, or by creating a new line**. The above example has three different
 scripts that will run in the specified order. (First, Second, then Third)
