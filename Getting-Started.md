@@ -94,19 +94,23 @@ For more information on methods: [Methods](https://github.com/wysohn/TriggerReac
 
 ## How TR Interprets your Scripts
 
+### Script Syntax
+
+Syntax is the language used by TR in order to run your scripts. If your syntax is incorrect, then you will get errors and your script will not work.
+
+#### Read Order
+
 Trigger Reactor will read your script from left to right, then top to bottom.
 
     #MESSAGE "First"; #MESSAGE "Second"
     #MESSAGE "Third"
 
-### Separating Scripts
+#### Statement
 
-You can separate scripts by using a semi-colon, or by creating a new line. The above example has three different
+We call a form of instruction **Statement** Each statement will be executed in order, but it may be changed, altered, etc. depends on control statements like IF/ELSE statement. But basically, each statement run one by one, from left to right and top to bottom.
+
+**You can separate each statements by using a semi-colon, or by creating a new line**. The above example has three different
 scripts that will run in the specified order. (First, Second, then Third)
-
-## Script Syntax
-
-Syntax is the language used by TR in order to run your scripts. If your syntax is incorrect, then you will get errors and your script will not work.
 
 ### Data Types
 
