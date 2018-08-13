@@ -55,7 +55,7 @@ Teleports the player to coordinates x, y, and z.
 ### #SOUND `#SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0`
 Plays a sound to the player at the given location. The numbers after the sound name are volume, then pitch. 
 
-* [List of Sounds](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
+* [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/sound/SoundTypes.html)
 * **Volume:** Should be 0.0 to 1.0.
 * **Pitch:** Can be 0.5 to 2.0.
 
