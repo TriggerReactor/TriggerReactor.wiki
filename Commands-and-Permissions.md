@@ -40,6 +40,7 @@ _/trg misc -> /trg item_
     * **/trg item lore remove {line}** - remove lore at specified line
 * **/trg variables {name} {value}** - sets value of a global variable. Omit value to retrieve the value.
 * **/trg run {script}** - run a basic script
+* **/trg sudo {name} {script}** - run a basic script for a specified player
 * **/trg delete {trigger/variable} {name}** - deletes a variable/trigger
 * **/trg search** - shows triggers in current chunk as glowstone
 * **/trg saveall** - saves all scripts, variables, and settings
