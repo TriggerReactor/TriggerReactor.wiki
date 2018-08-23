@@ -71,16 +71,19 @@ This would output "text".
 
 Note that these kind of variables are temporary. When your script is complete, they will be deleted.
 
+# Internal Variable
+
+Some variables are called **Internal Variable**, and they represents actual components of your server. For example, `player` variable pretty much exists in any Trigger, and this variable allow you to do bunch of operations related to the player. You may want to check [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods) for more detail, but it's not mandatory for now.
+
 ### WARNING!
 
-
-Some variables are used by bukkit. These are called internal variables. If we try to change the following:
+The most important thing to point out is that you still can replace this `player` variable with any value you want. If we try to do the following:
 
     player = 5.0
 
 You are going to lose access to all the player information within the trigger. So be careful not use any internal variables when creating local variables.
 
-To find out what variable names are currently used by TR, check out [Accessing Methods](https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods).
+To find out what **internal variable** are available, there is/are section/sections under every Trigger wiki pages.
 
 ### Working with Variables
 
