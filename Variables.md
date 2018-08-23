@@ -117,7 +117,7 @@ The main way of creating global variables in by putting them inside your trigger
     {“Plugin.Enabled”} = true
     #MESSAGE {"Plugin.Enabled"}
 
-This would output "true". Notice that we use double quotes inside the curly brackets. This is because global variables are **strings**.
+This would output "true". Notice that we use double quotes inside the curly brackets. This is because global variables use **string** to reference the value.
 
 After running the script above, if you open up **var.yml** you will find the following:
 
