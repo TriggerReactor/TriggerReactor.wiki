@@ -36,7 +36,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$issprinting|Boolean||
 |$isburning|Boolean||
 |$issneaking|Boolean||
-|$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [TypeNames](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)|
+|$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/potion/PotionEffectTypes.html)|
 |$emptyslot|Number|Get first empty slot index of inventory. -1 if inventory is full.|
 |$emptyslots|Number|Get number of empty slots in inventory.|
 
