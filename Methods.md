@@ -29,7 +29,7 @@ Lets say that we want to get a random number between 5 to 10. We can use the com
 
     #MESSAGE "Random value is " + random(5, 10)
 
-Or if you were to using local variable's method, it seems like this:
+Or if you were to use local variable's method, it seems like this:
 
     #MESSAGE "Your name is " + player.getName()
 
