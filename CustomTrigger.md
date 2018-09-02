@@ -40,18 +40,20 @@ use the following command will delete the custom trigger
 
 Trigger Reactor provides some of the pre-defined abbreviations for event name.
 
-|Abbreviation|Actual Event name|
+|Abbreviation|Description|
 |:----:|:----:|
-|onJoin |PlayerJoinEvent|
-|onQuit| PlayerQuitEvent|
-|onPlayerDeath| PlayerDeathEvent|
-|onInteract| PlayerInteractEvent|
-|onInteractEntity| PlayerInteractEntityEvent|
-|onChat| AsyncPlayerChatEvent|
-|onEntitySpawn| EntitySpawnEvent|
-|onEntityDeath| EntityDeathEvent|
-|onBlockPlace| BlockPlaceEvent|
-|onBlockBreak| BlockBreakEvent|
+|onJoin|Triggers when a player joins server.|
+|onQuit|Triggers when a player quits server.|
+|onPlayerDeath|Triggers when a player dies.|
+|onInteract|Triggers when a player interact with blocks.|
+|onInteractEntity|Triggers when a player interact with entity.|
+|onChat|Triggers when a player chats.|
+|onEntitySpawn|Triggers when an entity spawns.|
+|onEntityDeath|Triggers when an entity dies.|
+|onBlockPlace|Triggers when a player placed a block.|
+|onBlockBreak|Triggers when a player breaks a block.|
+|onStart|Triggers when this plugin first starts.|
+|onStop|Triggers when this plugin stops.|
 
 ### Full Event Name
 
