@@ -42,18 +42,20 @@ Trigger Reactor provides some of the pre-defined abbreviations for event name.
 
 |Abbreviation|Description|
 |:----:|:----:|
-|onJoin|Triggers when a player joins server.|
-|onQuit|Triggers when a player quits server.|
-|onPlayerDeath|Triggers when a player dies.|
-|onInteract|Triggers when a player interact with blocks.|
-|onInteractEntity|Triggers when a player interact with entity.|
-|onChat|Triggers when a player chats.|
-|onEntitySpawn|Triggers when an entity spawns.|
-|onEntityDeath|Triggers when an entity dies.|
-|onBlockPlace|Triggers when a player placed a block.|
-|onBlockBreak|Triggers when a player breaks a block.|
+|onJoin|Triggers when a **player** joins server.|
+|onQuit|Triggers when a **player** quits server.|
+|onPlayerDeath|Triggers when a **player** dies.|
+|onInteract|Triggers when a **player** interact with blocks.|
+|onInteractEntity|Triggers when a **player** interact with entity.|
+|onChat|Triggers when a **player** chats.|
+|onEntitySpawn|Triggers when an **entity** spawns.|
+|onEntityDeath|Triggers when an **entity** dies.|
+|onBlockPlace|Triggers when a **player** placed a **block**.|
+|onBlockBreak|Triggers when a **player** breaks a **block**.|
 |onStart|Triggers when this plugin first starts.|
 |onStop|Triggers when this plugin stops.|
+
+* I bold-ed the mostly used internal variables for your ease.
 
 ### Full Event Name
 
