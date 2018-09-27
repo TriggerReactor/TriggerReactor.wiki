@@ -1,10 +1,11 @@
 # Types of variables
 
-All variables(internal, local, global) can have different type, and you have to be aware the types. For basic, you only have to know about these three variables: **Number, String,** and **Boolean**. 
+All variables(internal, local, global) can have different type, and you have to be aware the types. For basic, you only have to know about these three variables: **String, Number,** and **Boolean**. 
 
-- String
-    - String is some special datatype which represents collection of characters. Most importantly, String are wrapped with the double quotes. `"HI"`
-    - For example, we might can have a Number 111 and a String "111". What are their difference? It becomes very obvious just looking at the example
+## String
+String is some special datatype which represents collection of characters. Most importantly, String are wrapped with the double quotes. `"HI"`
+
+For example, we might can have a Number 111 and a String "111". What are their difference? It becomes very obvious just looking at the example
 
 Example Code:
 
@@ -13,8 +14,8 @@ Example Code:
 
 Do you see the difference? For the String, the + sign appended the 1 to the end of it, but For Number, the + sign did arithmetic operation, so the result is 112. For String, + is not addition but **String Concatenation**, which will append whatever value next to + sign to the left String operand.
 
-- Number
-    - Pretty much self explanatory. This type regard any number, and because Number type is number just like its name, you can do arithmetic operations on it.
+## Number
+Pretty much self explanatory. This type regard any number, and because Number type is number just like its name, you can do arithmetic operations on it.
     
 Example Code
 
@@ -33,8 +34,8 @@ Example Code
     //    must be decimal.
     //For example, 2.0/5 or 2/5.0 will be 0.4
 
-- Boolean
-    - Boolean is a special kind of type that has only two values: **true** and **false**. You will learn more about this in next chapter, [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions).
+## Boolean
+Boolean is a special kind of type that has only two values: **true** and **false**. You will learn more about this in next chapter, [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions).
 
 # Local Variables
 
