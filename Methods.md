@@ -10,7 +10,9 @@ There are three kinds of methods used in TR:
 ### Common Methods
 
 These methods can be used in any trigger. 
-* A list of common methods can be found here: [Common Methods](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) 
+* A list of common methods can be found here: [Shared](https://wysohn.github.io/io/github/wysohn/triggerreactor/core/manager/trigger/share/CommonFunctions.html) [Bukkit](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) [Sponge](https://wysohn.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/CommonFunctions.html)
+* Notice that Bukkit or Sponge specific methods are almost the same to each other. 
+
 
 ### Internal Variable Methods
 
