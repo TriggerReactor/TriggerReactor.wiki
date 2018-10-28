@@ -58,7 +58,7 @@ You can use these variables in your click triggers. To learn more about variable
 |:------|:------|:------|
 |event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/block/InteractBlockEvent.html)|The event called when a player interacts with an object or air. The hand can be determined using `getHand()`.
 |player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|Player who triggered the event
-|block|[Sponge](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/block/BlockSnapshot.html)|Represents a block related to the trigger|
+|block|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/block/BlockSnapshot.html)|Represents a block related to the trigger|
 |item|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/item/inventory/ItemStack.html)|Represents a stack of items currently on your main hand|
 |click|String|one of "left", "right", or "unknown" (Though, "unknown" is just a fallback so most likely will not be used)|
 
