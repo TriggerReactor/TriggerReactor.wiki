@@ -64,4 +64,4 @@
 
 ## Case Specific
 
-###[Case by Case](https://github.com/wysohn/TriggerReactor/wiki/Case-by-Case)
+### [Case by Case](https://github.com/wysohn/TriggerReactor/wiki/Case-by-Case)
