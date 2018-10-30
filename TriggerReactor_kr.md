@@ -17,7 +17,7 @@ TriggerReactor는 wysohn의 고급 스크립팅 플러그인입니다. VT (Varia
 
 ## Support
 
-저희 디스코드에 참여하셔서 도움이 필요하거나, 기능을 제안하거나, "ㅎㅇ!"를 외치세요!
+TR을 하시면소 도움이 필요할 때, 기능을 제안하고 싶을 때, "ㅎㅇ!"를 외치고 싶을 때, 저희 디스코드에 참여하세요!
 
 * 영어: https://discord.gg/Df8vgut
 * 한국어: https://discord.gg/KubaFcd
