@@ -32,7 +32,7 @@ _/trg misc -> /trg item_
     * **/trg repeat {name} status** - 트리거의 정보를 확인합니다.
     * **/trg repeat {name} delete** - 트리거를 삭제합니다.
 * **/trg custom {event} {name} {script}** - 새로운 custom trigger를 만듭니다.
-* **/trg synccustom {name}** - 커스텀 트리거의 sync/async 모드를 전환합니다
+* **/trg synccustom {name}** - 커스텀 트리거의 sync/async 모드를 전환합니다.
 * **/trg item** - item commands를 보여줍니다.
     * **/trg item title {item title}** - 들고 있는 아이템의 이름을 바꿉니다.
     * **/trg item lore add {lore)** - 들고 있는 아이템에 설명(Lore)을 추가합니다.
