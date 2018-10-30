@@ -1,6 +1,6 @@
 # Plugin Description
 
-### [Home](https://github.com/wysohn/TriggerReactor/wiki)
+### [Home](https://github.com/wysohn/TriggerReactor/wiki) ([한](https://github.com/wysohn/TriggerReactor/triggerreactor_kr))
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions)
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
