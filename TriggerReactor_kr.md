@@ -26,3 +26,8 @@ TR을 하시면서 도움이 필요할 때, 기능을 제안하고 싶을 때, "
 
 * Spigot: https://www.spigotmc.org/resources/triggerreactor-script-for-everything.40987/
 * TR 개발버전: https://github.com/wysohn/TriggerReactor/releases
+
+## 위키를 보시기 전에
+
+* 반드시 '(한)'으로 표기된 링크를 누르셔야 한국어 위키로 이동합니다!
+* 한국어 위키는 업데이트가 다소 늦습니다.
