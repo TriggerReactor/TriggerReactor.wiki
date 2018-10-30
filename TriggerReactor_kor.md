@@ -1,0 +1,28 @@
+# Home
+
+TriggerReactor는 wysohn의 고급 스크립팅 플러그인입니다. VT (Variable Triggers)에 영감을 얻었습니다. VT는 현재 개발자가 포기했지만 여전히 놀라운 플러그인이었습니다.
+
+## 기능
+* Multi-threading(멀티-스레드) 작동 (렉 없는 최적화)
+* 6가지 트리거들: Click, Walk, Command, Named, Inventory, Repeating
+    * 아니면 Bukiit API를 이용한 Custom 트리거
+* 쉽고 편리한 사용을 위한 49가지 이상의 Executor와 43가지 이상의 Placeholders
+    * 원하는게 없으면 직접 만들어, 타 플러그인과의 호환
+* 직접 JavaDoc의 메소드들을 사용가능
+* 변수 제작
+* 강려크한 조건(if) 시스템
+* 반복문과 배열 제작 및 사용
+* 다른 플러그인 API 액세스!
+
+
+## Support
+
+저희 디스코드에 참여하셔서 도움이 필요하거나, 기능을 제안하거나, "ㅎㅇ!"를 외치세요!
+
+* 영어: https://discord.gg/Df8vgut
+* 한국어: https://discord.gg/KubaFcd
+
+## 도움되는 링크들
+
+* Spigot: https://www.spigotmc.org/resources/triggerreactor-script-for-everything.40987/
+* TR 개발버전: https://github.com/wysohn/TriggerReactor/releases
