@@ -1,237 +1,241 @@
-Executors는 Triggerreactor의 명령어 역할을 합니다. #MESSAGE는 기본 Executors 중 하나이며, 직접 Executors를 만들 수도 있습니다.
-(Executors는 실행자라는 뜻을 가지고 있습니다.)
+Executors는 트리거에서 사용할 수 있는 명령입니다. #MESSAGE는 제공되는 Executor 중 한 명이며, 원한다면 자신만의 Executor를 만들 수 있습니다.
 
-혼자 시도해 보세요:
+실습 해보기:
 
 `/trg run #POTION "LUCK", 100`
 
-# 기타 Executors
+# 일반 Executors
 
-이것들은 가장 자주 사용 될 Executors 목록입니다. 인자(Arguments, Executors 뒤에 붙는 것)에 주의하여 사용하세요.
+이것들은 주로 사용되는 Executor들입니다. 인수를 사용할 때 주의하십시오.
 
-주의사항(참고하세요):
-* **문자열에는 큰 따옴표가 붙지만, 숫자, 변수, 참 또는 거짓(Boolean)에는 붙지 않습니다..**
+주의사항:
+* **문자열에는 쌍따옴표("")가 붙고, 숫자와 변수, 불리언 값은 붙지 않습니다.**
 
 ### #STOP `#STOP`
-코드를 모두 정지시킵니다. 그 트리거가 즉시 종료됩니다. 다른 코드는 해석되지 않습니다.
+구문을 즉시 중지합니다. 트리거의 작동을 중단 시키죠. 이후에 있는 코드는 해석되지 않습니다!
 
 ### #WAIT `#WAIT 5`
-스크립트를 지정된 시간(인자)만큼 잠시 멈춥니다.
+구문을 입력한 수의 초만큼 중단합니다. 단위는 초 입니다.
 
 ### #COOLDOWN `#COOLDOWN 10`
-트리거 재사용 대기 시간을 정합니다.
+트리거를 다시 실행시키기 위한 쿨타임을 지정합니다.
 
-### #BROADCAST `#BROADCAST "서버에 오신것을 환영합니다!"`
-모든 플레이어에게 메시지를 보냅니다.(공지)
+### #BROADCAST `#BROADCAST "Hello Server!"`
+모든 플레이어에게 메세지를 전송합니다.
 
 ### #CMD `#CMD "spawn"`
-트리거를 실행한 플레이어에게 그 플레이어의 권한으로 명령어를 실행합니다.
+플레이어가 명령어를 입력하게 합니다.
+* 다음과 같은 인수를 추가할 수 있습니다.: `#CMD "spawn" true`
 
 ### #CMDOP `#CMDOP "spawn"`
-트리거를 실행한 플레이어에게 OP(관리자)의 권한으로 명령어를 실행합니다.
+플레이어가 Op 권한으로 명령어사 실행되게 합니다.
+* 다음과 같은 인수를 추가할 수 있습니다.: `#CMDOP "spawn" true`
 
 ### #CMDCON `#CMDCON "version"`
-콘솔에서 그 명령어를 실행합니다.
+콘솔로 명령어를 실행시킵니다.
+* 다음과 같은 인수를 추가할 수 있습니다.: `#CMDCON "version" true`
 
-### #LOG `#LOG "안녕, 콘솔!"`
-콘솔에 메시지를 보냅니다.
+### #LOG `#LOG "Hello Console!"`
+콘솔에 메세지를 보냅니다
 
-### #MESSAGE `#MESSAGE "저기, 안녕하세요?"`
-그 트리거를 실행한 플레이어에게 메시지를 보냅니다.
+### #MESSAGE `#MESSAGE "Hello There!"`
+플레이어에게 메세지를 띄웁니다.
 
-* 줄을 띄울 때는, "1번째 줄" "2번째 줄" "3번째 줄" 처럼 씁니다.
-    * `#MESSAGE "저기, 안녕하세요?" "당신은 누구십니까?" "환영합니다!"`
+* 여러줄의 메세지는 콤마(,)나 공백으로 표기하면 됩니다
+    * `#MESSAGE "Hello There!" "How are you?" "Welcome!"`
 
 ### #TP `#TP 100, 60, 100`
-플레이어를 좌표로 텔레포트 시킵니다. 각각 X좌표, Y좌표, Z좌표 순서대로 씁니다.
+플레이어를 입력한 x,y,z 좌표로 텔레포트 시킵니다.
 
-* 좌표 대신 글로벌 변수로 사용 할 수도 있습니다.
+* 좌표 대신에 전역 변수를 사용할 수도 있습니다.
     * `/trg vars Location some.place.to.tp`
     * `#TP {"some.place.to.tp"}`
 
 ### #SOUND `#SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0`
-지정된 위치에서 소리를 재생합니다. 소리의 이름 뒤에 있는 숫자는 소리 크기이고, 그 뒤에 있는것은 피치입니다.
+지정된 위치의 플레이어에게 사운드를 재생합니다. 사운드 이름 뒤의 숫자는 볼륨, 피치입니다.
 
-* [List of Sounds](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
-* **Volume:** Should be 0.0 to 1.0.
-* **Pitch:** Can be 0.5 to 2.0.
+* [Sound - Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/sound/SoundTypes.html)
+* **볼륨:** Should be 0.0 to 1.0.
+* **피치:** Can be 0.5 to 2.0.
 
 ### #SOUNDALL `#SOUNDALL player.getLocation(), "LEVEL_UP", 1.0, 1.0`
-Same as #SOUND, except all players can hear it. Volume is a bit different here. It can be higher than 1.0, but it will not increase in volume. Instead, it will start to increase the distance that players can hear the sound.
+모든 플레이어가 들을 수 있다는 점을 제외하고 #SOUND와 동일합니다. 볼륨은 여기서 약간 다릅니다. 1.0보다 클 수는 있지만 볼륨이 증가하지는 않습니다. 대신, 거리를 늘려 플레이어가 소리를들을 수 있게 됩니다.
 
 ### #CALL `#CALL "NamedTrigger"`
-Execute a named trigger. 
-* **Advanced Users:** By default, named triggers will run synchronously. To run concurrently: `#CALL "NamedTrigger" false`
+named trigger를 실행합니다. 
+* **고오급 기술:** 기본적으로 Named Trigger는 순차적으로 진행되기 때문에, 동시적으로 실행시키려면 false 인자를 넣어야 합니다: `#CALL "NamedTrigger" false`
 
 ### #GUI `#GUI "MainMenu"`
-Opens an inventory trigger.
+inventory trigger를 엽니다
 
 ### #CANCELEVENT `#CANCELEVENT`
-Cancel the event that has activated the trigger.
-* **Advanced Users:** This has no effect if your Trigger is running asynchronously. The event is already processed and out of your hand at the point if the Trigger is running asynchronously.
+커스텀트리거에서 이벤트를 취소시킵니다. 
+* **고오급 기술:** 트리거가 비동기적(async)으로 실행중인 경우에는 아무 효과가 없습니다. 트리거가 비동기적으로 실행중인 경우 이벤트가 이미 처리되고 트리거가 구문을 인식했을땐 이미 이벤트는 사라져있습니다.
 
 ### #SERVER `#SERVER "lobby"`
-For bungeecord setups. Sends the player to specified server.
+번지코드(Bungeecode)를 위한것으로. 플레이어를 특정 서버로 보냅니다.
+* Sponge에는 구현되지 않았습니다.
 
 ### #GIVE `#GIVE {"items.0"}`
-Gives an item to the player.
-* You can give vanilla items using the item() function. The data value is optional.
-    * `#GIVE item(ID, Amount, Data Value)`
+플레이어에게 아이템을 줍니다.
+* item() 함수를 사용하여 바닐라(기본) 아이템을 지급할 수 있습니다. 데이터 값은 선택 사항입니다.
+    * `#GIVE item(아이템 ID, 양, 데이터 값)`
 
 ### #SPAWN `#SPAWN "CREEPER"`
-Spawn an entity at the players location.
-* [List of Entities](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
-* You can use a global variable to set the location: `#SPAWN {"locations.creeperspawner"} "CREEPER"`
+플레이어 위치에 엔티티를 생성합니다.
+* 엔티티 목록: [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/EntityTypes.html)
+* 전역 변수를 사용하여 위치를 설정할 수 있습니다: `#SPAWN {"locations.creeperspawner"} "CREEPER"`
 
 ### #CLEARCHAT `#CLEARCHAT`
-Clear current player's chat. 
+플레이어의 채팅을 깔-끔하게 정리합니다. 
 
 ### #CLOSEGUI `#CLOSEGUI`
-Close the inventory which the player is currently watching.
+플레이어가 현재 보고있는 인벤토리를 닫습니다.
 
 ### #MODIFYPLAYER `#MODIFYPLAYER "HEALTH" 10`
-Modify the current player.
+플레이어의 상태를 수정합니다.
 
-|Type|Value|Desc|
+|타입|들어갈 값|설명|
 |:------|:------|:------|
-|HEALTH|Number|20 is MAX heart for vanilla|
-|FOOD|Number|20 is MAX food for vanilla|
-|SATURATION|Number|20 is MAX saturation for vanilla|
-|EXP|Number|0.0 to 1.0. 1.0 is full bar|
-|WALKSPEED|Number|0.2 is the default|
-|FLYSPEED|Number|0.1 is the default|
-|FLY|Boolean|true for enable; false for disable|
-|GAMEMODE|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(may not work for old versions)|
-|MAXHEALTH|Number|Max health of player. Similar to HEALTH|
+|HEALTH|숫자|20은 ♡10개입니다.|
+|FOOD|숫자|20은 🍗10개입니다.|
+|SATURATION|숫자|20은 최대 포만감입니다.|
+|EXP|숫자|0.0에서 1.0 설정가능. 1.0은 최대|
+|WALKSPEED|숫자|0.2는 기본 속도입니다.|
+|FLYSPEED|숫자|0.1는 기본 플라잉속도입니다.|
+|FLY|불리언(Boolean)|true는 활성화; false는 비활성화|
+|GAMEMODE|문자열|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(관전은 이전 버전에서 작동하지 않을 수 있음)|
+|MAXHEALTH|숫자|플레이어의 최대체력을 설정합니다.|
 
 ### #LIGHTNING `#LIGHTNING $worldname, 100, 70, 100`
-Strikes lightning at location
+해당 위치에 번개를 치게 합니다. 꽈광!
 
 ### #EXPLOSION `#EXPLOSION $worldname, 100, 70, 100`
-Creates explosion at location
-* You can use the following parameters
-    * power - the explosion power. 4.0 is the TNT explosion.
+해당 위치에 폭발을 일으킵니다. 꽈광!
+* 다음 매개 변수를 사용할 수 있습니다.
+    * power - 폭발력. 4.0은 TNT 폭발강도입니다.
         * `#LIGHTNING $worldname 100, 70, 100, 4.0`
-    * fire - set it if you want to set up fire for explosion.
+    * fire - 불이 붙는지 여부. true로 하면 불이 붙으면서 폭발합니다.
         * `#LIGHTNING $worldname 100, 70, 100, 4.0, true`
 
 ### #TIME `#TIME $worldname 12000`
-Change the time of the world
+월드의 시간을 바꿉니다.
 
 ### #WEATHER `#WEATHER $worldname true`
-Set weather of the world. Set it true means the world will snow/rain.
+월드의 날씨를 설정합니다. true는 비 혹은 눈이 오게 하는것입니다.
 
 ### #CLEARENTITY `#CLEARENTITY 5`
-Clear all entities around current player's radius.
+설정한 만큼의 반경에 있는 엔티티를 없앱니다.
 
 ### #POTION `#POTION "LUCK" 100`
-Gives player a potion effect.
+플레이어에게 포션효과를 지급합니다.
 
-* Potion duration should be set with ticks(20ticks = 1second)
-* You may specify the potion level
+* 표션효과의 지속 시간은 틱(20틱 = 1초)으로 설정해야합니다.
+* 포션효과의 강도(레벨)도 조정가능합니다.
     * #POTION "LUCK" 100 1
 
 ### #KILL`#KILL`
-Kill current player immediately.
+플레이어 죽이기. 😖
 
-* Only applies to the player who has health (Survival or Adventure)
+* 오로지 어드벤쳐모드나 서바이벌모드만 죽일 수 있습니다.
 
 ### #CLEARCHAT `#CLEARCHAT`
-Clear current player's chat.
+채팅을 정리합니다.
 
 ### #PERMISSION `#PERMISSION "my.permission"`
-Give permission to current player
+플레이어에게 펄미션(권한)을 지급합니다
+* Sponge에서는 지원하지 않습니다.
 
-* Error will occur if Vault is not installed.
-* You may delete permission by giving negative sign in front of the permission.
+* Vault가 설치되어 있지 않으면 오류가 발생합니다.
+* 권한을 빼고 싶다면 마이너스(-)를 붙여서 실행시키세요.
     * #PERMISSION "-my.permission"
 
 ### #MONEY `#MONEY 100`
-Give money to the current player.
+돈! 돈! 플레이어에게 돈을 지급합니다
 
-* Error will occur if Vault is not installed.
-* You can give negative money to take money instead to give money.
+* Vault가 설치되어 있지 않으면 오류가 발생합니다.
+* 돈을 차감하고 싶다면 마이너스(-)를 붙여서 실행시키세요.
     * #MONEY -100
 
 ### #VELOCITY `#VELOCITY 0, 2, 0`
-Set velocity of the current player.
+플레이어에게 움직임을 부여합니다.
 
 ### #MODIFYHELDITEM`#MODIFYHELDITEM "TITLE" "ThisIsMyItem"`
-Modify the current item's information
+들고 있는 아이템의 정보를 수정합니다.
 
-|Type|Value|Usage|
+|타입|값|사용법|
 |:------|:------|:------|
-|TITLE|String|#MODIFYHELDITEM "TITLE" "ThisIsMyItem"|
-|LORE|String, String, String, Number(optional)|#MODIFYHELDITEM "LORE" "ADD" "ThisIsMyItem" 4|
-|LORE|String, String, String, Number|#MODIFYHELDITEM "LORE" "SET" "ThisIsMyItem" 4|
-|LORE|String, String, Number|#MODIFYHELDITEM "LORE" "REMOVE" 4|
+|TITLE|문자열|#MODIFYHELDITEM "TITLE" "ThisIsMyItem"|
+|LORE|문자열, 문자열, 문자열, 숫자(선택사항)|#MODIFYHELDITEM "LORE" "ADD" "ThisIsMyItem" 4|
+|LORE|문자열, 문자열, 문자열, 숫자|#MODIFYHELDITEM "LORE" "SET" "ThisIsMyItem" 4|
+|LORE|문자열, 문자열, 숫자|#MODIFYHELDITEM "LORE" "REMOVE" 4|
 
-* Remarks
-    * using LORE ADD with index out of the range will add the line to the end of item lore anyway.
-    * using LORE SET with index out of the range will fill the lore with empty string until the specified index.
-    * LORE DELETE silently fails if index is out of range.
+* 비고
+    * 범위 밖의 인덱스를 가진 LORE ADD를 사용하면 어쨌든 아이템 전설의 끝에 라인이 추가됩니다.
+    * 범위를 벗어난 인덱스를 가진 LORE SET를 사용하면 지정된 색인까지 빈 문자열로 정보가 채워집니다.
+    * 인덱스가 범위를 벗어나면 LORE DELETE가 자동으로 실패합니다.
 
 ### #SCOREBOARD `#SCOREBOARD "OBJ" "someobjective:dummy" "SLOT" "SIDEBAR"`
-Modify the current player's scoreboard. This is individual to each players.
+현재 플레이어의 스코어보드를 수정합니다. 이것은 각 플레이어에게 개별적인 요소입니다.
 
-|Type|Value|Usage|
+|타입|값|사용법|
 |:------|:------|:------|
-|OBJ|String, String, String, Number|#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" 100|
+|OBJ|문자열, 문자열, 문자열, 숫자|#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" 100|
 |OBJ||#SCOREBOARD "OBJ" "myObjective:someCriteria" "SET" "valuename" null|
-|OBJ|String, String, String|#SCOREBOARD "OBJ" "myObjective:someCriteria" "NAME" "displayname"|
+|OBJ|문자열, 문자열, 문자열|#SCOREBOARD "OBJ" "myObjective:someCriteria" "NAME" "displayname"|
 |OBJ||#SCOREBOARD "OBJ" "myObjective:someCriteria" "SLOT" "SIDEBAR"|
-|TEAM|String, String, String|#SCOREBOARD "TEAM" "myteam" "ADD" "someplayername"|
+|TEAM|문자열, 문자열, 문자열|#SCOREBOARD "TEAM" "myteam" "ADD" "someplayername"|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "REMOVE" "someplayername"|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "PREFIX" "prefix"|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "SUFFIX" "suffix"|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "NAME" "teamname"|
-|TEAM|String, String, Boolean|#SCOREBOARD "TEAM" "myteam" "INVISHARE" true|
+|TEAM|문자열, 문자열, (불리언)Boolean|#SCOREBOARD "TEAM" "myteam" "INVISHARE" true|
 |TEAM||#SCOREBOARD "TEAM" "myteam" "TEAMDAMAGE" false|
 
-* Remarks
-    * Scoreboard will use the current one already set for the player. If scoreboard is not set already, then new one will be created.
-    * For the value for the "SLOT" option of Objective, see [DisplaySlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/DisplaySlot.html) for the names
-    * For the Team, new team will be created each time if the team with provided doesn't exist.
+* 비고
+    * 스코어보드는 이미 플레이어에 설정된 현재 스코어보드를 사용합니다. 스코어보드가 이미 설정되어 있지 않으면 새로운 스코어보드가 생성됩니다.
+    * Objective애서 "SLOT" 에 대한 값은 [여기서!](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/DisplaySlot.html) for the names
+    * 팀의 경우 제공된 팀이없는 경우 새 팀이 매번 생성됩니다.
 
 ### #BURN `#BURN 5`
-Burn current player for specified seconds.
+플레이어에게 지정시간동안 불을 붙입니다. 🔥!
 
-* If you want to specify other player or entity, you may use two parameters instead
+* 다른 플레이어 또는 엔티티를 지정하려는 경우 대신 두 개의 매개 변수를 사용할 수 있습니다.
     * #BURN {player name} {seconds}
         * `#BURN "wysohn" 5`
     * #BURN {Entity instance} {seconds}
         *`#BURN player("wysohn") 5`
-        *Though, if you are not an experienced plugin developer, ignore this one.
+        *당신이 아직 트리거에 숙련되지 않았다면 이것은 무시하세요.
 
 ### #DOORCLOSE `#DOORCLOSE -204, 78, 266`
-Close the door at the specified coordinate.
+지정 좌표에 있는 문을 닫습니다
 
 ### #DOOROPEN `#DOOROPEN -204, 78, 266`
-Open the door at the specified coordinate.
+지정 좌표에 있는 문을 엽니다
 
 ### #DOORTOGGLE `#DOORTOGGLE -204, 78, 266`
-Open/Close the door at the specified coordinate.
+지정 좌표에 있는 문을 열거나 닫습니다
 
 ### #DROPITEM `#DROPITEM 1, 1, "NONE", -204, 82, 266`
-Drop item at any location.
+드롭된 아이템을 해당 위치에 생성합니다
 
 * #DROPITEM {ID} {Amount} {Enchantment String} {x} {y} {z}
-    * Enchantment String `EnchantName:Level,EnchantName:Level,...`
-        * [EnchantName](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
+    * 인챈트 문자열 `EnchantName:Level,EnchantName:Level,...`
+        * [인챈트 리스트](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
         * `#DROPITEM 1, 1, "LUCK:0,POISON:1", -204, 82, 266`
-        * If you do not want to specify the enchantment, just put "NONE"
+        * 마법 부여를 지정하고 싶지 않으면 "NONE"을 넣으십시오.
             * `#DROPITEM 1, 1, "NONE", -204, 82, 266` 
 * #DROPITEM {ID} {Data} {Amount} {Enchantment String} {x} {y} {z}
 * #DROPITEM {ID} {Amount} {Enchantment String} {Location instance}
 * #DROPITEM {ID} {Data} {Amount} {Enchantment String} {Location instance}
 * #DROPITEM {ItemStack instance} {Location instance}
-    * You can therefore can use item saved in global variable
+    * 따라서 전역 변수에 저장된 항목을 사용할 수 있습니다.
         * `/trg vars Item {"item.on.hand.saved"}`
         * `#DROPITEM {"item.on.hand.saved"} location($worldname, -204, 82, 266)`
-            * location function can be found in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-)
+            * 위치 기능은 [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-) 에서 찾을 수 있습니다.
 
 ### #FALLINGBLOCK `#FALLINGBLOCK 1, -204, 82, 266`
-Spawn a falling block at the location
+해당 위치에 떨어지는 블럭을 생성합니다.
 
 * #FALLINGBLOCK {block id} {x} {y} {z}
 * #FALLINGBLOCK {block id} {block data} {x} {y} {z}
@@ -249,29 +253,35 @@ Spawn a falling block at the location
 ### #LEVERTOGGLE
 
 ### #SETBLOCK `#SETBLOCK 1, -204, 82, 266`
-Set block at the specified coordinate
+지정된 좌표에서 블럭을 설치합니다.
 
-* #SETBLOCk {block id} {x} {y} {z}
-* #SETBLOCk {block id} {block data} {x} {y} {z}
-* #SETBLOCk {block id} {Location instance}
-* #SETBLOCk {block id} {block data} {Location instance}
+* #SETBLOCK {block id} {x} {y} {z}
+* #SETBLOCK {block id} {block data} {x} {y} {z}
+* #SETBLOCK {block id} {Location instance}
+* #SETBLOCK {block id} {block data} {Location instance}
 
 ### #SIGNEDIT `#SIGNEDIT 0, "test", -205, 79, 266`
-Change the line of the sign post
+해당 표지판에 선택한 라인의 텍스트를 변경합니다.
 
 * #SIGNEDIT {line index} {new text} {x} {y} {z}
 * #SIGNEDIT {line index} {new text} {Location instance}
 
 ### #MYSQL `#MYSQL "myValue" "Hoho"`
-Save value into Mysql database.
+Mysql 데이터베이스에 값을 저장합니다.
 
-* The value part can be **String**, **Number**, or **Boolean**
-* For Advanced User Only:
-    * You may use any value that implements Serializable interface.
-    * ObjectOutputStream is used to serialize the data into string before saving into Mysql.
+* 값 부분은 **문자열** 또는 **숫자** 또는 **불리언** 이 들어가게 됩니다
+* 오직 고오급 유저를 위해:
+    * Serializable 인터페이스를 구현하는 모든 값을 사용할 수 있습니다.
+    * ObjectOutputStream은 Mysql에 저장하기 전에 데이터를 문자열로 직렬화하는 데 사용됩니다.
     * Even though TR uses pooled connection, it's always best practice to use MYSQL operation only in asynchronous Triggers.
 
 ### #CLEARPOTION `#CLEARPOTION`
-Clear all potion effects
+표션효과를 초기화합니다.
 
-* If you want to clear a specific potion type only, provide it as argument. `#CLEARPOTION "LUCK"`
+* 만약 일정 효과만 초기화 하고 싶다면, 인수를 하나 더 추가할 수 있습니다. `#CLEARPOTION "LUCK"`
+
+### #ACTIONBAR `#ACTIONBAR color("&cMy Action Bar")`
+플레이어에게 액션바를 띄웁니다.
+
+* 특정 플레이어에게 액션바를 보내려면 아래와 같이 인수를 추가할 수 있습니다.
+    * `#ACTIONBAR player("wysohn"), color("&cMy Action Bar")`
