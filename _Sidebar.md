@@ -17,8 +17,8 @@
 - IF statement / IF 구문
 - Null Checking / Null 여부 확인하기
 ### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables) ([한](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr))
-- Local Variables
-- Global Variables
+- Local Variables / 로컬 변수
+- Global Variables / 전역 변수
 ## Advanced
 ### 7. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods)
 - Using Methods
