@@ -1,22 +1,22 @@
-# Plugin Description
+# Plugin Description / 목차
 
 ### [Home](https://github.com/wysohn/TriggerReactor/wiki) ([한](https://github.com/wysohn/TriggerReactor/wiki/TriggerReactor_kr))
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions) ([한](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions_kr))
-### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started)([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
-### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers)([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
+### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
+### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
 - List of Triggers
-### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
+### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
 - List of Executors
-### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr))
+### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders) ([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr))
 - Using Placeholder API
 - List of Placeholders
-### 5. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions)([한](https://github.com/wysohn/TriggerReactor/wiki/Conditions_kr))
+### 5. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions) ([한](https://github.com/wysohn/TriggerReactor/wiki/Conditions_kr))
 - Creating Conditions
   - Boolean Expressions
 - Logical Operators
 - IF statement
 - Null Checking
-### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)([한](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr))
+### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables) ([한](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr))
 - Local Variables
 - Global Variables
 ## Advanced
