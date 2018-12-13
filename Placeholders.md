@@ -55,7 +55,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |:------|:------|:------|
 |$time|Number||
 |$worldname|String||
-|$blockname|String:Number:Number:Number|"worldname" : x : y : z|
+|$blockname:{World}:{x}:{y}:{z}|String:Number:Number:Number||
 
 ### Server
 |Placeholder|Type|Remark|
