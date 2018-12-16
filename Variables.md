@@ -159,7 +159,7 @@ Using this method, we can give each user their own variable based on their uuid.
 
 # Temporally Global Variable
 
-A temporary global variable is developed to address the problem where developers want to share a variable with multiple triggers, but they do not want it to be saved. This is useful to keep track of temporal information like player specific marks, such as pvp tag. It doesn't save the variables in the var.yml file, so it does not have any overhead, and you don't have to delete all the temporary variables as it will not be saved in var.yml anyway.
+A temporary global variable is developed to address the problem where developers want to share a variable with multiple triggers, but they do not want it to be saved. This is useful to keep track of temporal information like player specific marks, such as pvp tag. If you think about pvp tag, it tags player who got hit by other so that when the player who is tagged log-out to prevent item drop, he or she can be punished. This clearly should not be saved permanently. Temporally Global Variable doesn't save the variables in the var.yml file, so it does not have any overhead, and you don't have to delete all the temporary variables as it will not be saved in var.yml.
 
 ## Usage
 
@@ -174,7 +174,7 @@ Temporary Global Variable work just like the normal Global Varialbe, but it does
     {"my.variable"} = 2
     {?"my.variable"} = 3
     #MESSAGE {"my.variable"}
-    #MESSAGE {"?my.variable"}
+    #MESSAGE {?"my.variable"}
 
 Result:
 
