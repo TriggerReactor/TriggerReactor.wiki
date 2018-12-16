@@ -9,7 +9,7 @@ Placeholder는 서버 내의 변수를 참조하는 데 사용됩니다. 예를 
 
 만약 내 닉네임이 MidnightSugar라면, 이것은  "Hello MidnightSugar."라고 하는 메세지를 반출할것입니다.
 
-## Placeholder 목롯
+## Placeholder 목록
 
 이것은 현재 트리거 리액터에서 사용할 수있는 플레이스 홀더의 전체 목록입니다. 자리 표시자가 여기에 표시되지 않은 경우,
 javadocs에서 직접 내부 메서드와 변수에 액세스 할 수 있습니다!
