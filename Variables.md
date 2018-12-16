@@ -157,6 +157,32 @@ Notice how we use the concatenation operator "+" to add variables and strings to
 
 Using this method, we can give each user their own variable based on their uuid.
 
+# Temporally Global Variable
+
+A temporary global variable is developed to address the problem where developers want to share a variable with multiple triggers, but they do not want it to be saved. This is useful to keep track of temporal information like player specific marks, such as pvp tag. It doesn't save the variables in the var.yml file, so it does not have any overhead, and you don't have to delete all the temporary variables as it will not be saved in var.yml anyway.
+
+## Usage
+
+Simply, put ? sign next to the { bracket.
+
+`{?"my.variable"} = 3`
+
+## Characteristics
+
+Temporary Global Variable work just like the normal Global Varialbe, but it does not share same space with the normal Global Variable. For example, if you save 2 in a normal Global variable and 3 in Temporary Global Variable having the same name for both, they do not overwrap.
+
+    {"my.variable"} = 2
+    {?"my.variable"} = 3
+    #MESSAGE {"my.variable"}
+    #MESSAGE {"?my.variable"}
+
+Result:
+
+    2
+    3
+
+And obviously, the value 3 will be deleted as soon as the server shutdown as it's temporary.
+
 # NULL
 
 **null** is special kind of value that indicates `not exists`. If the specified variable does not exist, it becomes **null**
