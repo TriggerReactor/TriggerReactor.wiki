@@ -14,7 +14,7 @@ Now you know where are the list of Placeholders and Executors; **you need to wri
 
 ## Organizing Triggers
 
-For some triggers, you can organize them by putting them in folders
+For some triggers, you can organize them by putting them in folders (Ex. TriggerReactor/ClickTrigger/myfolder/world@1,2,3.trg
 
 * Click/Walk Trigger
   * Just cut and paste the trigger and put them into sub-folders. The plugin will go into the folders and look for .trg files automatically.
