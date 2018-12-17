@@ -20,6 +20,6 @@
   * .trg 파일을 잘라낸 후 새로 만든 폴더 안에 붙여넣으세요. 플러그인이 자동으로 폴더내에 들어가서 .trg 파일을 찾아 낼 것 입니다.
   * 만약 두개 혹은 많은 .trg 파일이 정확히 같은 이름을 가진 경우 제일 첫번째로 찾은 .trg 파일이 사용되고 또 이에 대한 에러 메시지가 콘솔에 나옵니다.
 * Named 트리거
-  * [Wiki](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger) 를 참고
+  * [Wiki](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger_kr) 를 참고
 * 다른 트리거
   * 곧 추가 될 예정입니다.
