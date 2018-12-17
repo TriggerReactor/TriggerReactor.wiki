@@ -20,11 +20,11 @@
 - Local Variables / 로컬 변수
 - Global Variables / 전역 변수
 ## Advanced
-### 7. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods)
-- Using Methods
-- Special Data Types
-- Reading Javadocs
-- Handling Enum
+### 7. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods) ([한](https://github.com/wysohn/TriggerReactor/wiki/Methods_kr))
+- Using Methods / 메소드 사용하기
+- Special Data Types / 특수한 데이터
+- Reading Javadocs / Javadoc 읽기
+- Handling Enum / Enum 처리
 ### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
 - Creating an empty array
 - Storing data into array
