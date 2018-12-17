@@ -17,9 +17,9 @@ Now you know where are the list of Placeholders and Executors; **you need to wri
 For some triggers, you can organize them by putting them in folders
 
 * Click/Walk Trigger
-- Just cut and paste the trigger and put them into sub-folders. The plugin will go into the folders and look for .trg files automatically.
-- If two or more .trg file has the identical name, the first one found will be used, and the error message will indicate it happened.
+  * Just cut and paste the trigger and put them into sub-folders. The plugin will go into the folders and look for .trg files automatically.
+  * If two or more .trg file has the identical name, the first one found will be used, and the error message will indicate it happened.
 * Named Trigger
-- Written in the [Wiki](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
+  * Written in the [Wiki](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
 * Other Triggers
-- Will be added soon
+  * Will be added soon
