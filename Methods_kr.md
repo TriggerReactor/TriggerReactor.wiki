@@ -54,61 +54,61 @@ ItemStack을 예로 들자면 이런것들을 할 수 있습니다:
 
 데이터 타입을 모두 명확하게 이해하려면 자바에 대한 이해가 필요합니다.
 
-## Reading Java Docs
+## Javadoc 읽기
 
-In order to use methods to their full potential, you need to understand how to read a javadoc. If you open the java doc for the ItemStack datatype [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html) it will list all the available methods you can use in the **Method Summary**.
+메소드를 완벽하게 활용하려면 Javadoc 을 읽고 이해 할 수 있어야합니다. ItemStack 의 javadoc을 열어 보는 경우 [클릭](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html) **Method Summary** 아래에 사용 가능한 메소드들을 볼 수 있습니다.
 
-In the method summary there are two main things you will want to look at:
-1. Method (Input)
-2. Modifier and Type (Output)
+Method summary 아래에 딱 두가지만 신경 쓰시면 됩니다:
+1. 메소드 (입력)
+2. 타입 (출력)
 
-### Method (Input)
+### 메소드 (입력)
 
-The **Method** is what you will need to put into your script.
+**메소드** 가 스크립트 안에서 사용해야 하는 문구 입니다.
 
-For example we can use the method `item.getAmount()` to get the amount of items in the ItemStack.
+예를들어서 `item.getAmount()` 로 아이템 스택에 아이템이 몇개가 있는지 가져 올 수 있습니다
 
-The brackets are the required *input* arguments that you must provide for the method to function. If the brackets are empty then you do not need to provide an input. So `item.getAmount()` will work as is.
+괄호 () 는 *입력* 을 나타내는것으로 해당 메소드에 값을 입력 할 때 꼭 넣어줘야합니다. 만약 괄호안이 비어있다면 입력이 필요가 없는 메소드라는 뜻 입니다. `item.getAmount()` 의 경우 비어있으므로 입력 값이 없어도 작동합니다.
 
-For some methods, the brackets are not empty. For example `vault.give(Player player, double amount)`. For each argument it show the required data type, followed by a brief description of what needs to go there.
+다른 메소드를 보면 괄호 안에 값이 있는 경우도 있습니다. 예를들어 `vault.give(Player player, double amount)` 가 있습니다. 각각의 입력 값은 ,(반점) 으로 나누어져 있고 또 각각의 입력에 어떤 타입이 들어가야 하는지 보여줍니다. 밑의 예제는 해당 칸에 무엇이 들어가야하나 보여줍니다.
 
-So, if we put `vault.give(player, 200)`. 
+만약 우리가 스크립트에서 `vault.give(player, 200)` 라고 넣는다면
 
-* **player** is an internal variable for whoever triggered the event, and it has a data type of `Player`. 
-* **200** is an integer or `int`. 
+* **player** 는 트리거를 작동시킨 플레이어 본인을 나타내는 로컬 변수 이고 이 로컬변수는 `Player` 타입입니다. 
+* **200** 는 정수 혹은 `int` 입니다. 
 
-This method would give the player who triggered the event 200 in-game currency.
+이 메소드가 실행되면 트리거를 동작시킨 플레이어에게 200의 게임머니를 주게 될 것 입니다.
 
-### Modifier and Type (Output)
+### 타입 (출력)
 
-The **Modifer and Type** is the return data type. This is what what the method will output.
+**타입** 은 메소드가 반환하는 값의 타입을 말합니다. 이 부분이 어떠한 값이 메소드를 실행했을때 출력 되는지 나타냅니다.
 
-* Int, short, long, and double are all child classes of Number. You can do any mathematical operations on them, like a number, but keep in mind that you cannot input a double, when the method is asking for int.
+* int, short, long, and double 의 경우 모두 숫자 타입에 속합니다. 이 값들의 경우 일반적인 사칙연산이 가능합니다. 하지만 메소드가 원하는 입력값이 int 인데 double을 넣거나 할 수는 없습니다.
 
-* Void means that the method does not return a value. These methods are usually for doing an actual function (eg. giving money to a player) rather than that getting data to work with (eg. getting a players balance).
+* Void 는 반환값이 없다는 뜻 입니다. 이 메소드들은 값을 받아오기 (예를들어 현재 플레이어가 돈이 얼마나 있는지 가져오기) 보다는 어떠한 작업을 해주는 역할 입니다 (예를들어 플레이어에게 돈을 준다던가 하는 작업)
 
-### Dot Operators
+### .(점) 연산자
 
-Dots are used to access and invoke a classes methods. For `item.getAmount()`, **item** would be class you are referencing, and **getAmount()** is the method you are invoking.
+점은 어느 클래스의 메소드를 실행 할 때 이용됩니다. `item.getAmount()` 의 경우, **item** 이 접근 하려는 클래스를 말하는 것 이고, **getAmount()** 는 실행하려는 메소드를 말합니다.
 
-You can invoke multiple methods in a single line by putting in additional dot operators. To get the display name of item, you would do `item.getMeta().getDisplayName()`. In this case, TR would invoke the `getMeta()` method first, which will return a type of ItemMeta. If you look inside the ItemMeta java doc, you will see the method `getDisplayName()`. TR will invoke this method second and return a String to you.
+여러개의 점을 이용해서 한 줄에 여러 메소드를 연쇄적으로 실행 할 수 있습니다. 아이템의 표시 이름을 보려면 `item.getMeta().getDisplayName()` 라고 할 수 있습니다. 이 경우 getMeta() 가 먼저 실행이 되고, 반환값으로 ItemMeta가 반환됩니다. 또한 ItemMeta에는 getDisplayName()이라는 메소드가 있어서 이 메소드가 다음으로 실행이 되고 마지막에 반환된 값이 아이템의 표시 이름 (String) 이 되는 것 입니다.
 
-## Handling Enum
+## Enum값 처리
 
-Sometimes a data type will be an enumeration or **enum**. An enum is a list of values that a method will allow as an input.
+메소드를 사용하다보면 입력값이 enumeration 혹은 **enum** 인 경우가 있습니다. Javadoc에서 맨위에 Class라고 된 경우 일반적인 클래스이고 Enum이라고 되어있다면 enum 입니다. Enum은 입력 가능한 값들의 목록 이라고 생각 하면 됩니다.
 
-For example:
-* The [Statistic](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html) enum is a list of available stats. 
-* The [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) enum is a list of available materials.
+예제:
+* [Statistic](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html) 사용 가능한 통계. 
+* [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) 사용 가능한 아이템 종류.
 
-To put them in a method, simply put in as a string.
+만약 메소드가 이러한 Enum값을 요구한다면, 그것과 완전히 같은 이름의 String을 넣으면 됩니다.
 
     player.getStatistic("CRAFT_ITEM", "DIAMOND_SWORD")
 
-### Using enum in conditions
+### Enum을 조건문에서 이용하기
 
-Sometimes a method will return an enum and you want to test for it in a condition. The easiest way to do this is to turn the enum into a string. You can do this by using the `name()` method found in [Enum](https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html).
+일부 메소드의 경우 반환값이 Enum인 경우가 있는데 이것을 비교하려면 먼저 String으로 변환 후에 비교하는게 편합니다. Enum의 경우 모두 기본적으로 String으로 변환해주는 `name()` 이라는 메소드가 있습니다. [Enum](https://docs.oracle.com/javase/8/docs/api/java/lang/Enum.html).
 
     IF item.getType().name() == "DIAMOND_SWORD"
-        #MESSAGE "This item is a diamond sword."
+        #MESSAGE "이 아이템은 다이아몬드 검 입니다."
     ENDIF
