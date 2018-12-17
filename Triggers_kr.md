@@ -14,7 +14,7 @@
 
 ## 트리거 정리
 
-일부 트리거의 경우 폴더에 넣어서 관리 할 수 있습니다 (예. TriggerReactor/ClickTrigger/myfolder/world@1,2,3.trg)
+일부 트리거의 경우 폴더에 넣어서 관리 할 수 있습니다. 예) TriggerReactor/ClickTrigger/myfolder/world@1,2,3.trg
 
 * Click/Walk 트리거
   * .trg 파일을 잘라낸 후 새로 만든 폴더 안에 붙여넣으세요. 플러그인이 자동으로 폴더내에 들어가서 .trg 파일을 찾아 낼 것 입니다.
