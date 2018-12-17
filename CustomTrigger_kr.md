@@ -1,0 +1,90 @@
+이 트리거는 **어떠한 이벤트가 발생했을 때**, 실행돕니다. (여기서 말하는 이벤트는 버킷에서 기본적으로 지원하는 이벤트 말고도, TriggerReactor 외 타 플러그인에서 생성한 커스텀 이벤트도 지원합니다!). **예: PlayerJoinEvent**
+
+Custom Trigger is where you can specify the (Bukkit/Sponge) Event you want to handle yourself. For example, PlayerJoinEvent is the Bukkit Event fires whenever a player join the server. **It's not limited to Bukkit Events but the Events for sponge or custom events created by third party plugins.**
+
+## Creating new Custom Trigger
+
+The basic command is
+
+    /trg custom <event> <name> [...]
+
+As an example, type
+
+    /trg custom onJoin Greeting #BROADCAST "&aGreetings, &6"+player.getName()
+
+Then, whenever a player join the server, the broadcast Greetings, <playername> will be shown to everybody on the server.
+
+## Editing Custom Trigger
+
+use the following command to edit the trigger:
+
+    /trg custom <anything> <name>
+
+The anything part can be anything as the whole purpose of 'anything' is to fulfill the number of arguments needed.
+
+For example:
+
+    /trg custom pewpew Greeting
+
+will open editor with Greeting's script on it.
+
+## Deleting Custom Trigger
+
+use the following command will delete the custom trigger
+
+    /trg del custom Greeting
+
+## Event Name
+
+### Abbreviation
+
+Trigger Reactor provides some of the pre-defined abbreviations for event name.
+
+|Abbreviation|Description|
+|:----:|:----:|
+|onJoin|Triggers when a **player** joins server.|
+|onQuit|Triggers when a **player** quits server.|
+|onPlayerDeath|Triggers when a **player** dies.|
+|onInteract|Triggers when a **player** interact with blocks.|
+|onInteractEntity|Triggers when a **player** interact with entity.|
+|onChat|Triggers when a **player** chats.|
+|onEntitySpawn|Triggers when an **entity** spawns.|
+|onEntityDeath|Triggers when an **entity** dies.|
+|onBlockPlace|Triggers when a **player** placed a **block**.|
+|onBlockBreak|Triggers when a **player** breaks a **block**.|
+|onStart|Triggers when this plugin first starts.|
+|onStop|Triggers when this plugin stops.|
+
+* I bold-ed the mostly used internal variables for your ease.
+
+### Full Event Name
+
+If you want to specifically denote the name of the event, then you can provide full class name as well.
+
+For example
+
+    /trg custom org.bukkit.event.player.PlayerJoinEvent Greeting #BROADCAST "&aGreetings, &6"+player.getName()
+
+## Hook Third Party Plugins' Events
+
+**To do so, you need to provide full class name for the event.**
+
+If you look for Zrips' Jobs Reborn plugin's [JobsJoinEvent](https://github.com/Zrips/Jobs/blob/master/src/main/java/com/gamingmesh/jobs/api/JobsJoinEvent.java), it's in the **package com.gamingmesh.jobs.api**. So the full class name for JobsJoinEvent will be **com.gamingmesh.jobs.api.JobsJoinEvent**
+
+    /trg custom com.gamingmesh.jobs.api.JobsJoinEvent JobsJoinHandle #MESSAGE player.getUserName()+" has joined the job "+job.getName()
+
+_It's very unfortunate that the variable name 'player' over-wraps with the JobsJoinEvent's 'player' variable. In this case, 'player' is JobsPlayer, not Player._
+
+as you can see from the above example, you have the variables already extracted from the event's field. Even more, you can access the event itself by using 'event' variable. 'event' variable is the exact same event that was fired by Bukkit.
+
+So code below will do the same work
+
+    /trg custom com.gamingmesh.jobs.api.JobsJoinEvent JobsJoinHandle #MESSAGE player.getUserName()+" has joined the job "+event.getJob().getName()
+
+### If you want to hook Event that is an inner class (Sponge specifically)
+
+The [Login](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/network/ClientConnectionEvent.Login.html) Event is an Event fired when a player join a Sponge installed server. However, notice that its name is somehow ClientConnectionEvent.Login, not just Login. This implies that the Join Event is an **inner class of ClientConnectionEvent**. In this case, the full class name is a little bit different
+
+    /trg custom org.spongepowered.api.event.network.ClientConnectionEvent$Login onLogin #MESSAGE player.getName()+" is here!"
+
+As you can see, the **inner class part is $ not a .(dot).**
