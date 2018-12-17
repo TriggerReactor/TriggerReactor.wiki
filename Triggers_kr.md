@@ -11,3 +11,15 @@
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger_kr) : 아무 종류의 이벤트(버킷 이벤트나 다른 플러그인의 이벤트) 가 발생 시 작동합니다. 
 - [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger_kr) : 인벤토리가 열리거나 인벤토리 내 아이템을 클릭 하거나 또는 인벤토리가 닫힐 때 작동합니다. 일종의 GUI입니다.
 - [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger_kr) : 일정 주기로 반복해서 작동되는 트리거 입니다.
+
+## 트리거 정리
+
+일부 트리거의 경우 폴더에 넣어서 관리 할 수 있습니다 (예. TriggerReactor/ClickTrigger/myfolder/world@1,2,3.trg)
+
+* Click/Walk 트리거
+  * .trg 파일을 잘라낸 후 새로 만든 폴더 안에 붙여넣으세요. 플러그인이 자동으로 폴더내에 들어가서 .trg 파일을 찾아 낼 것 입니다.
+  * 만약 두개 혹은 많은 .trg 파일이 정확히 같은 이름을 가진 경우 제일 첫번째로 찾은 .trg 파일이 사용되고 또 이에 대한 에러 메시지가 콘솔에 나옵니다.
+* Named 트리거
+  * [Wiki](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger) 를 참고
+* 다른 트리거
+  * 곧 추가 될 예정입니다.
