@@ -1,6 +1,6 @@
 ## IS Statement
 
-When using custom triggers, you will probably face the problem such as what the specific entity's type is. One way to do it is like this: `IF entity.getType().name() == "ZOMBIE"` This use the Enum to check and process only if the `entity` is a zombie. But in some cases, you might want to use IF statement to filter all the creatures, not only a zombie. What would be the solution? you could use IF statement and add all possible monster types like this: `IF entity.getType().name() == "ZOMBIE" || entity.getType().name() == "CREEPER" || blahblah...` but this is way too tedious. And as developer ourselves, we want to find better way to solve it. **And the solution is using IS statement.**
+When writing scripts, you will probably face the problem, such as what the specific entity's type is. One way to do it is like this: `IF entity.getType().name() == "ZOMBIE"` This use the Enum to check and process only if the `entity` is a zombie. But in some cases, you might want to use IF statement to filter all the creatures, not only a zombie. What would be the solution? you could use IF statement and add all possible monster types like this: `IF entity.getType().name() == "ZOMBIE" || entity.getType().name() == "CREEPER" || blahblah...` but this is way too tedious. And as developer ourselves, we want to find better way to solve it. **And the solution is using IS statement.**
 
 ### Understanding Instance
 
