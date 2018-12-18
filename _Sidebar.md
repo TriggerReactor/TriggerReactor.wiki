@@ -33,21 +33,20 @@
 - WHILE loop
 - FOR loop
   - Iterating array
-### 10. [(new) IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
-- Import class directly
-- Using class
-### 11. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
+### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
 - CANCELEVENT executor
 - Setting Sync/Async Mode
   - Custom Trigger
   - Area Trigger
-### 12. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
-### 13. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
+### 11. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
+### 12. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
 - Check And Use
   - Get Third Party Plugin
   - Check Eligibility
   - Use the Plugin
-
+### 13. Java Class
+- [IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
+- [IS Statement](https://github.com/wysohn/TriggerReactor/wiki/IS)
 # Misc
 
 ### [CustomEvents](https://github.com/wysohn/TriggerReactor/wiki/Custom-Event)
