@@ -46,7 +46,7 @@
   - Use the Plugin
 ### 13. Java Class
 - [IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
-- [IS Statement](https://github.com/wysohn/TriggerReactor/wiki/IS)
+- [IS Statement(new!)](https://github.com/wysohn/TriggerReactor/wiki/IS)
 # Misc
 
 ### [CustomEvents](https://github.com/wysohn/TriggerReactor/wiki/Custom-Event)
