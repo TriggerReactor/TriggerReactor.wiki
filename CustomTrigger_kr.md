@@ -1,18 +1,18 @@
-이 트리거는 **어떠한 이벤트가 발생했을 때**, 실행돕니다. (여기서 말하는 이벤트는 버킷에서 기본적으로 지원하는 이벤트 말고도, TriggerReactor 외 타 플러그인에서 생성한 커스텀 이벤트도 지원합니다!). **예: PlayerJoinEvent**
+이 트리거는 **어떠한 이벤트가 발생했을 때**, 실행됩니다. (여기서 말하는 이벤트는 버킷에서 기본적으로 지원하는 이벤트 말고도, TriggerReactor 외 타 플러그인에서 생성한 커스텀 이벤트도 지원합니다!). **예: PlayerJoinEvent**
 
-Custom Trigger is where you can specify the (Bukkit/Sponge) Event you want to handle yourself. For example, PlayerJoinEvent is the Bukkit Event fires whenever a player join the server. **It's not limited to Bukkit Events but the Events for sponge or custom events created by third party plugins.**
+커스텀 트리거는 당신이 사용하는 버킷(Bukkit/ Sponge/ Spigot등)에서 지원하는 이벤트중 선택하여 해당 이벤트가 발생했을 때 실행될 것을 직접 조정할 수 있도록 해줍니다. 예를 들어, `PlayerJoinEvent` 는 플레이어가 접속하면 발생하는 Bukkit 이벤트입니다. **Bukkit 이벤트 뿐만 아니라 Sponge버킷의 이벤트, 더 나아가서 제 3자 플러그인의 커스텀 이벤트까지 지원합니다.
 
-## Creating new Custom Trigger
+## 새로운 커스텀 트리거 생성하기
 
-The basic command is
+새로운 커스텀 트리거를 생성하기 위한 기본적 명령어는 아래와 같습니다.
 
     /trg custom <event> <name> [...]
 
-As an example, type
+예를 들어, As an example, type
 
-    /trg custom onJoin Greeting #BROADCAST "&aGreetings, &6"+player.getName()
+    /trg custom onJoin Greeting #BROADCAST "&a환영합니다!, &6"+player.getName()+"님"
 
-Then, whenever a player join the server, the broadcast Greetings, <playername> will be shown to everybody on the server.
+위 명령을 입력하면 **Greeting** 이라는 이름의 커스텀 트리거가 생성되며, 그 트리거 내에는 `#BROADCAST "&a환영합니다! &6"+player.getName()+"님"` 이라는 구문이 입력되어 있습니다.hen, whenever a player join the server, the broadcast Greetings, <playername> will be shown to everybody on the server.
 
 ## Editing Custom Trigger
 
