@@ -13,7 +13,7 @@ In order to understand how IS statement work, you need to know at least some por
 
 ### Using IS Statement
 
-Let's bring the example at the top again. We want to filter entities only if they are a monster. But putting every single monster type in IF statement is tedious, and in the future version of Minecraft, there might be more monster is introduced. You wouldn't want to add those monster every time when a new version of Minecraft come out.
+Let's bring the example at the top again. We want to filter entities only if they are a monster. But putting every single monster type in IF statement is tedious, and in the future version of Minecraft, there might be more monsters are introduced. You wouldn't want to add those monster every time when a new version of Minecraft come out.
 
 So, to go around, use IS statement:
 
