@@ -104,3 +104,57 @@ For example,
 This will give item saved in global variable "items.testItem" to every player currently online. 
 
 For description about getPlayers(), see [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#getPlayers--)
+
+## Break and Continue
+
+### #BREAK
+
+#BREAK is a special Executor just like #CANCELEVENT, #STOP, or #WAIT. Internally, TR will attemt to control the flow of loop inside the body of the loop, instead of the conditional statement of the loops. 
+
+#### Using #BREAK Executor
+
+The #BREAK executor used inside the loop can terminate the loop earlier than the defined condition. For example, if you have a `WHITE x < 5` and the code in it is `x = x + 1`, you can expect that the loop will run 5 times (0, 1, 2, 3, 4). However, sometimes you might want to stop the loop inside the body even the contidion didn't meet. #BREAK is what you are looking for.
+
+Simply, in the body of the WHITE or FOR, put #BREAK anywhere you want to stop the iteration.
+
+    x = 0
+    WHITE x < 5
+        x = x + 1
+        IF x > 1
+            #BREAK
+        ENDIF
+    ENDWHILE
+
+The x will be 2 instead of 4 as when x reaches 2 by `x = x + 1`, the conditional statement x > 1 meet, so the #BREAK Executor is fired, and it stopped the loop during its process.
+
+### #CONTINUE
+
+#CONTINUEis a special Executor just like #BREAK, but it works a little bit different. Unlike the #BREAK just stop the entire process of the loop, #CONTINUE just skip the process below it, but does not terminate the loop.
+
+#### Using #CONTINUE Executor
+
+The #CONTINUE skips the code below it and start the next iteration.
+
+Simply, in the body of the WHITE or FOR, put #Continue anywhere you want to stop the iteration.
+
+    i = 0
+    x = 0
+    WHITE x < 5
+        x = x + 1
+        IF x > 1
+            #CONTINUE
+        ENDIF
+        i = i + 1
+    ENDWHILE
+
+For this time, x will be 4, but i will be 1. Lets make a table:
+
+|iteration|x|i|
+|---|---|---|
+|init|0|0|
+|1|1|1|
+|2|2|1|
+|3|3|1|
+|4|4|1|
+
+As you can see, the `i = i + 1` is ignored as soon as x reaches 2. It's because #CONTINUE ignore the codes below it, but it does not stop the loop unlike #BREAK does.
