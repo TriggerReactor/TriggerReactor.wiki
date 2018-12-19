@@ -17,6 +17,9 @@ Executors는 트리거에서 사용할 수 있는 명령입니다. #MESSAGE는 �
 ### #WAIT `#WAIT 5`
 구문을 입력한 수의 초만큼 중단합니다. 단위는 초 입니다.
 
+### #BREAK 와 #CONTINUE
+반복문을 제어 할 수 있습니다. [Loop](https://github.com/wysohn/TriggerReactor/wiki/Loop) 에서 자세한 내용을 확인하세요.
+
 ### #COOLDOWN `#COOLDOWN 10`
 트리거를 다시 실행시키기 위한 쿨타임을 지정합니다.
 
