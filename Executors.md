@@ -270,6 +270,7 @@ _(Since Bukkit 1.13, only material name is allowed.)_
 Rotate the block to the given direction
 
 * #ROTATEBLOCK {"Direction (see the link below)"}
+* #ROTATEBLOCK {"Direction"} {location}
 * #ROTATEBLOCK {"Direction"} {x} {y} {z}
 
 Directions: [Bukkit](https://jd.bukkit.org/org/bukkit/block/BlockFace.html), [Sponge](https://jd.spongepowered.org/7.1.0/org/spongepowered/api/util/Direction.html)
