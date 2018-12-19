@@ -18,6 +18,9 @@ and no other codes will be interpreted.
 ### #WAIT `#WAIT 5`
 Pause the script for a time in seconds.
 
+### #BREAK and #CONTINUE
+Control the flow of WHILE and FOR loop. See [Loop](https://github.com/wysohn/TriggerReactor/wiki/Loop) for details.
+
 ### #COOLDOWN `#COOLDOWN 10`
 Add a cooldown to the trigger in seconds.
 
