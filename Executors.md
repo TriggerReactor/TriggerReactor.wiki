@@ -259,7 +259,7 @@ Spawn a falling block at the location
 ### #SETBLOCK `#SETBLOCK "STONE", -204, 82, 266`
 Set block at the specified coordinate
 
-* * Since Bukkit 1.13, only material name is allowed.
+_(Since Bukkit 1.13, only material name is allowed.)_
 
 * #SETBLOCK {block id} {x} {y} {z}
 * #SETBLOCK {block id} {block data} {x} {y} {z}
