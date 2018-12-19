@@ -83,3 +83,4 @@ You can use these variables in your walk triggers.
 |player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|Player who triggered the event
 |from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
 |to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|This is not Location. Check out SimpleLocation|
+|block|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html), [Sponge](https://jd.spongepowered.org/7.1.0/org/spongepowered/api/world/Location.html)|The trigger block. (Sponge use location to handle all the blocks)|
