@@ -255,8 +255,10 @@ inventory trigger를 엽니다
 
 ### #LEVERTOGGLE
 
-### #SETBLOCK `#SETBLOCK 1, -204, 82, 266`
+### #SETBLOCK `#SETBLOCK "STONE", -204, 82, 266`
 지정된 좌표에서 블럭을 설치합니다.
+
+_(1.13 부터는 블록 타입으로 숫자를 사용 할 수 없습니다.)_
 
 * #SETBLOCK {block id} {x} {y} {z}
 * #SETBLOCK {block id} {block data} {x} {y} {z}
@@ -268,6 +270,15 @@ inventory trigger를 엽니다
 
 * #SIGNEDIT {line index} {new text} {x} {y} {z}
 * #SIGNEDIT {line index} {new text} {Location instance}
+
+### #ROTATEBLOCK `#ROTATEBLOCK "EAST", -204, 82, 266`
+블록을 주어진 방향으로 돌립니다
+
+* #ROTATEBLOCK {"방향 (아래 링크 확인)"}
+* #ROTATEBLOCK {"방향 "} {location}
+* #ROTATEBLOCK {"방향 "} {x} {y} {z}
+
+방향 : [버킷](https://jd.bukkit.org/org/bukkit/block/BlockFace.html), [스펀지](https://jd.spongepowered.org/7.1.0/org/spongepowered/api/util/Direction.html)
 
 ### #MYSQL `#MYSQL "myValue" "Hoho"`
 Mysql 데이터베이스에 값을 저장합니다.
