@@ -265,12 +265,6 @@ _(1.13 부터는 블록 타입으로 숫자를 사용 할 수 없습니다.)_
 * #SETBLOCK {block id} {Location instance}
 * #SETBLOCK {block id} {block data} {Location instance}
 
-### #SIGNEDIT `#SIGNEDIT 0, "test", -205, 79, 266`
-해당 표지판에 선택한 라인의 텍스트를 변경합니다.
-
-* #SIGNEDIT {line index} {new text} {x} {y} {z}
-* #SIGNEDIT {line index} {new text} {Location instance}
-
 ### #ROTATEBLOCK `#ROTATEBLOCK "EAST", -204, 82, 266`
 블록을 주어진 방향으로 돌립니다
 
@@ -279,6 +273,12 @@ _(1.13 부터는 블록 타입으로 숫자를 사용 할 수 없습니다.)_
 * #ROTATEBLOCK {"방향 "} {x} {y} {z}
 
 방향 : [버킷](https://jd.bukkit.org/org/bukkit/block/BlockFace.html), [스펀지](https://jd.spongepowered.org/7.1.0/org/spongepowered/api/util/Direction.html)
+
+### #SIGNEDIT `#SIGNEDIT 0, "test", -205, 79, 266`
+해당 표지판에 선택한 라인의 텍스트를 변경합니다.
+
+* #SIGNEDIT {line index} {new text} {x} {y} {z}
+* #SIGNEDIT {line index} {new text} {Location instance}
 
 ### #MYSQL `#MYSQL "myValue" "Hoho"`
 Mysql 데이터베이스에 값을 저장합니다.
