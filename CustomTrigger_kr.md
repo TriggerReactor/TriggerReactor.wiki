@@ -12,40 +12,48 @@
 
     /trg custom onJoin Greeting #BROADCAST "&a환영합니다!, &6"+player.getName()+"님"
 
-위 명령을 입력하면 **Greeting** 이라는 이름의 커스텀 트리거가 생성되며, 그 트리거 내에는 `#BROADCAST "&a환영합니다! &6"+player.getName()+"님"` 이라는 구문이 입력되어 있습니다.hen, whenever a player join the server, the broadcast Greetings, <playername> will be shown to everybody on the server.
+위 명령을 입력하면 **Greeting** 이라는 이름을 가지고 **onJoin시 실행** 이라는 실행 정보를 가진 커스텀 트리거가 생성되며, 그 트리거 내에는 `#BROADCAST "&a환영합니다! &6"+player.getName()+"님"` 이라는 구문이 입력되어 있습니다. 이 트리거는 즉, `플레이어가 접속할 때, **환영합니다! Steve님** 과 같은 메시지를 서버 전체에 전송하시오` 라는 의미를 담고 있습니다.
 
-## Editing Custom Trigger
+## 커스텀 트리거 수정하기
 
-use the following command to edit the trigger:
+다음 명령을 입력함으로써, 해당 이름<name>을 가진 커스텀 트리거를 편집할 수 있습니다.
 
     /trg custom <anything> <name>
 
-The anything part can be anything as the whole purpose of 'anything' is to fulfill the number of arguments needed.
+**위 명령에서 <anything>부분이 의아할 수 있습니다. 저 부분에는 말 그대로 _아무거나_ 입력하시면 됩니다.  <anything> 부분에 들어간 건 커스텀 트리거에 어느 영향도 미치지 않습니다. <anything>부분이 존재하는 이유는 명령어에서 필요로 하는 인자 개수를 맞추기 위함입니다. **
 
-For example:
+**예:**
 
     /trg custom pewpew Greeting
 
-will open editor with Greeting's script on it.
+위 명령은 `Greeting` 이라는 이름을 가진 커스텀 트리거를 편집하도록 인게임 에디터를 실행합니다.
+**pewpew
+아무 일도 일어나지 않습니다.
 
-## Deleting Custom Trigger
+## 커스텀 트리거 삭제하기
 
-use the following command will delete the custom trigger
+다음 명령을 입력함으로써, <name>이라는 이름을 가진 커스텀 트리거를 삭제할 수 있습니다.
+
+    /trg del custom <name> 
+
+**예:**
 
     /trg del custom Greeting
 
-## Event Name
+위 명령은 Greeting이라는 이름을 가진 커스텀 트리거를 삭제할 것 입니다. **일단 입력하면 되돌릴 수 없으니 주의하세요!**
 
-### Abbreviation
+## 이벤트 이름
 
-Trigger Reactor provides some of the pre-defined abbreviations for event name.
+### Trigger Reactor에서 지원하는 축약어
 
-|Abbreviation|Description|
+Trigger Reactor에서는 사용자의 편의를 위하여, 몇몇 이벤트에 사전에 정의된 축약어를 적용하였습니다.
+
+|축약어|이벤트 설명|
 |:----:|:----:|
-|onJoin|Triggers when a **player** joins server.|
-|onQuit|Triggers when a **player** quits server.|
-|onPlayerDeath|Triggers when a **player** dies.|
-|onInteract|Triggers when a **player** interact with blocks.|
+|onJoin|플레이어( **player** )가 서버에 접속할 때 발생하는 이벤트 입니다.|
+|onQuit|플레이어( **player** )가 서버에서 퇴장할 때 발생하는 이벤트 입니다.|
+|onPlayerDeath|플레이어( **player** )가 죽었을 때 발생하는 이벤트 입니다.|
+|onInteract|플레이어( **player** )가 블럭과 상호작용 했을 때, 발생하는 이벤트 입니다.|
 |onInteractEntity|Triggers when a **player** interact with entity.|
 |onChat|Triggers when a **player** chats.|
 |onEntitySpawn|Triggers when an **entity** spawns.|
