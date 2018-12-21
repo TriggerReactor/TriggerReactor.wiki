@@ -67,7 +67,8 @@ _**인벤토리 트리거는 GUI가 열릴 때(open), 닫힐 때(close), GUI내�
         ENDIF
     ENDIF  
 
-위 구문의 경우에는, In this case, the start button in slot index 0 will start the FOR loop for 10 seconds (because WAIT waits 1 second each loop), and you do not want people to start another FOR loop while previous loop is running. To do so:
+위 구문의 경우, 인벤토리 슬롯 넘버 0에 자리한 Start버튼은 FOR반복문을 10초동안 실행합니다.(왜냐하면 매 반복할 때마다 `#WAIT 1` 을 거치게 되며, 이게 10번 반복되면 10초간 실행되는 것 입니다)
+위 FOR반복문을 활용하여 FOR반복문이 실행중에는 또다른 FOR문 즉 또다른 task에서 FOR문을 시작하지 못하도록 설정하려면:
 
     IF trigger == "click"
         IF slot == 0
@@ -76,33 +77,34 @@ _**인벤토리 트리거는 GUI가 열릴 때(open), 닫힐 때(close), GUI내�
             ENDIF
 
             isRunning = true
+
             FOR 0:10
-                do some slot thing
+                //슬롯에서 할거 아무거나
                 #WAIT 1
             ENDFOR
             isRunning = false
         ENDIF
     ENDIF
 
-Basically, it stops the trigger right away if isRunning is set to true. Whenever the FOR loop of previous 'task' is done, the isRunning will set back to false, so user can click the slot 0 button again.
+기본적으로, isRunning 지역변수가 true로 설정되어 있으면 바로 구문은 종료됩니다. 또한 FOR반복문 'task'가 반복을 종료하여 끝난다면, isRunning 지역변수는 false로 되돌아옵니다.  그리하여 유저는 다시 0번 슬롯을 이용할 수 있게됩니다.
 
-**This is possible because all the ''tasks'' share the variables together. So you can safely assume that the isRunning will be both shared between two ''tasks''**
+**모든 ''task'' 는 변수를 공유하기 때문에 이러한 것이 가능합니다. 즉, isRunning변수는 두 ''tasks'' 에서 서로 공유하고 있기 때문에 안심하고 이 방식을 채택하여도 됩니다.**
 
-There are a lot of variations to do it, so take your time to come up with the best solution!
+위에서 언급한 방법 말고도 매우 많은 변형의 구문이 있습니다. 잠시 시간을 내어 본인에게 가장 알맞은 방법을 찾아 사용하시기 바랍니다.
 
-**WARNING! Do not put infinite loop inside the trigger == "close" section. open or click section are safe to use infinite loop because the trigger will just stop when the inventory closes, but TriggerReactor cannot automatically stop the "close" section because it starts after the inventory closes.**
+**주의바람: 트리거 이벤트 형식이 "close"인 부분에 절대로 무한루프 구문을 넣지 마세요! "open"형식과 "click"형식의 트리거 이벤트는 인벤토리가 종료될 때 함께 종료되어 안전하지만, "close"형식은 인벤토리가 닫힌 후에 실행되기 때문에 TriggerReactor에서 자동적으로 멈출 수 있는 방법이 없습니다.**
 
-But you are encouraged to put infinite loop inside the "open," so you can update the item, title, or lore real time. This can be useful if you want to implement animation for your inventory trigger. **But use #WAIT to give some interval is must! Without the #WAIT, it will be updated too fast, and it can suck up all the CPU usage.**
+하지만 "open" 형식에서는 무한루프를 사용하기를 추천드립니다. 그 이유는 실시간으로 트리거 내부에 위치한 아이템이나 아이템 이름, 또는 아이템의 로어(lore, 부가설명)를 실시간으로 업데이트 하기 위함입니다. 만약 인벤토리 트리거로 GUI를 이용한 애니메이션을 만들고 싶다면 open에 무한루프를 넣는 방법이 꽤 유용하게 사용되어 질 수 있습니다. **하지만** `#WAIT` **을 사용하여 업데이트에 지연시간을 부여하는걸 권장드립니다. 지연시간이 없다면 너무 빠르게 업데이트되어 CPU사용량을 모조리 빨아먹을 수 있습니다.**
 
-### Adding icon
+### 인벤토리에 아이콘(아이템) 넣기
 
-Now you made your Inventory Trigger, you need to add the icon that will be shown to the users.
+이제 인벤토리 트리거 하나를 생성하였습니다. 자 이제 유저에게 보여질 아이콘을 넣어봅시다.
 
-to do so, try the following command
+아이콘을 추가하려면, 다음 명령을 입력하면 됩니다.
 
     /trg i Test item 0
 
-Notice that the index of Inventory starts from 0 not 1.
+**인벤토리 슬롯은 1이 아닌 0에서부터 시작합니다. 이점 꼭 명심하시길 바랍니다.**
 
 When you are using /trg i Test item 0 command, you should be holding item that you want to add as an icon
 
