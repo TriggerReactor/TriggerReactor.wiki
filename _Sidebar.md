@@ -4,7 +4,7 @@
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions) ([한](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions_kr))
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
-- List of Triggers / 트리거 목록
+- List and usage of Triggers / 트리거 목록과 사용하는 방법
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
 - List of Executors / 실행자(Executor) 목록
 ### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders) ([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr))
