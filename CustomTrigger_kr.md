@@ -1,7 +1,6 @@
 이 트리거는 **어떠한 이벤트가 발생했을 때**, 실행됩니다. (여기서 말하는 이벤트는 버킷에서 기본적으로 지원하는 이벤트 말고도, TriggerReactor 외 타 플러그인에서 생성한 커스텀 이벤트도 지원합니다!). **예: PlayerJoinEvent**
 
-커스텀 트리거는 당신이 사용하는 버킷(Bukkit/ Sponge/ Spigot등)에서 지원하는 이벤트중 선택하여 해당 이벤트가 발생했을 때 실행될 것을 직접 조정할 수 있도록 해줍니다. 예를 들어, `PlayerJoinEvent` 는 플레이어가 접속하면 발생하는 Bukkit 이벤트입니다. **Bukkit 이벤트 뿐만 아니라 Sponge버킷의 이벤트, 더 나아가서 제 3자 플러그인의 커스텀 이벤트까지 지원합니다.
-**
+커스텀 트리거는 당신이 사용하는 버킷(Bukkit/ Sponge/ Spigot등)에서 지원하는 이벤트중 선택하여 해당 이벤트가 발생했을 때 실행될 것을 직접 조정할 수 있도록 해줍니다. 예를 들어, `PlayerJoinEvent` 는 플레이어가 접속하면 발생하는 Bukkit 이벤트입니다. **Bukkit 이벤트 뿐만 아니라 Sponge버킷의 이벤트, 더 나아가서 제 3자 플러그인의 커스텀 이벤트까지 지원합니다.**
 
 ## 새로운 커스텀 트리거 생성하기
 
@@ -21,15 +20,14 @@
 
     /trg custom <anything> <name>
 
- **위 명령에서 `<anything>` 부분이 의아할 수 있습니다. 저 부분에는 말 그대로 _아무거나_ 입력하시면 됩니다.  <anything> 부분에 들어간 건 커스텀 트리거에 어느 영향도 미치지 않습니다. `<anything>` 부분이 존재하는 이유는 명령어에서 필요로 하는 인자 개수를 맞추기 위함입니다.**
+ **위 명령에서 `<anything>` 부분이 의아할 수 있습니다. 저 부분에는 말 그대로 _아무거나_ 입력하시면 됩니다.  `<anything>` 부분에 들어간 건 커스텀 트리거에 어느 영향도 미치지 않습니다. `<anything>` 부분이 존재하는 이유는 명령어에서 필요로 하는 인자 개수를 맞추기 위함입니다.**
 
 **예:**
 
     /trg custom pewpew Greeting
 
 위 명령은 `Greeting` 이라는 이름을 가진 커스텀 트리거를 편집하도록 인게임 에디터를 실행합니다.
-**pewpew
-에 관련해서는 아무 일도 일어나지 않습니다.**
+**pewpew에 관련해서는 아무 일도 일어나지 않습니다.**
 
 ## 커스텀 트리거 삭제하기
 
@@ -80,23 +78,25 @@ Trigger Reactor에서는 사용자의 편의를 위하여, 몇몇 이벤트에 �
 
 제 3자 플러그인의 이벤트를 불러오려면, 위에서 했던 것과 같이 **이벤트의 전체 경로** 를 트리거에 제공하여야 합니다.
 
-bob7l님의 Clearlagg(아이템 청소)플러그인을 예로 들자면, 해당 플러그인의 [EntityRemoveEvent]는
-If you look for Zrips' Jobs Reborn plugin's [JobsJoinEvent](https://github.com/Zrips/Jobs/blob/master/src/main/java/com/gamingmesh/jobs/api/JobsJoinEvent.java), it's in the **package com.gamingmesh.jobs.api**. So the full class name for JobsJoinEvent will be **com.gamingmesh.jobs.api.JobsJoinEvent**
+bob7l님의 Clearlagg(아이템 청소)플러그인을 예로 들자면, 해당 플러그인의 [EntityRemoveEvent](https://dev.bukkit.org/projects/clearlagg/pages/developer-api)는 아이템 청소가 실행될 때, 발생하는 이벤트로써 **me.minebuilders.clearlag.events** 패키지에 종속되어 있습니다. 즉, `EntityRemoveEvent` 이벤트의 전체경로는 **me.minebuilders.clearlag.events.EntityRemoveEvent** 가 되는 것 입니다.
 
-    /trg custom com.gamingmesh.jobs.api.JobsJoinEvent JobsJoinHandle #MESSAGE player.getUserName()+" has joined the job "+job.getName()
+위 `EntityRemoveEvent` 를 토대로 커스텀 트리거를 생성한다면,
 
-_It's very unfortunate that the variable name 'player' over-wraps with the JobsJoinEvent's 'player' variable. In this case, 'player' is JobsPlayer, not Player._
+    /trg custom me.minebuilders.clearlag.events.EntityRemoveEvent ClearLaggHandle #BROADCAST event.getEntityList()
 
-as you can see from the above example, you have the variables already extracted from the event's field. Even more, you can access the event itself by using 'event' variable. 'event' variable is the exact same event that was fired by Bukkit.
+_그리고 위 예시에서는 언급되지 않았지만, 제3자 플러그인의 커스텀 이벤트에서 따로 player(이벤트 실행자) 변수를 필요로 하는 경우가 있습니다. 이 경우에는 기존의 Player타입의 player내부변수가 그 플러그인이 원하는 타입의 변수로 **덮어 씌워 집니다.** 이점 유의하시고 사용하시기 바랍니다._
 
-So code below will do the same work
+위 예시에서 보셨듯이, 기본적인 변수는 이미 이벤트에서 추출되어 있습니다. 또한, `event` 내부변수를 통해서 이벤트 자체에 엑세스할 수 있으며, 이는 버킷에서 실행된 이벤트와 정확히 똑같은 이벤트입니다.
 
-    /trg custom com.gamingmesh.jobs.api.JobsJoinEvent JobsJoinHandle #MESSAGE player.getUserName()+" has joined the job "+event.getJob().getName()
+**예(이벤트에서 청소된 엔티티 리스트 불러오기):**
+    /trg custom me.minebuilders.clearlag.events.EntityRemoveEvent ClearLaggHandle #BROADCAST event.getEntityList()
 
-### If you want to hook Event that is an inner class (Sponge specifically)
+### 만약 한 클래스 안에 종속되어 있는 이벤트를 가져올 경우 (스폰지 버킷에 해당)
 
-The [Login](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/network/ClientConnectionEvent.Login.html) Event is an Event fired when a player join a Sponge installed server. However, notice that its name is somehow ClientConnectionEvent.Login, not just Login. This implies that the Join Event is an **inner class of ClientConnectionEvent**. In this case, the full class name is a little bit different
+[Login](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/network/ClientConnectionEvent.Login.html) 이벤트는 플레이어가 Sponge로 실행되고 있는 서버에서 접속하면 발생하는 이벤트 입니다. 하지만, 왠지모르게 이벤트 이름이 그냥 Login이 아닌 `ClientConnectionEvent.Login` 입니다. 이것은 즉 `Login` **이벤트가** `ClientConnectionEvent` **클래스 내에 종속되어 있다는 것** 을 의미합니다. 이러한 경우에는 전체 이벤트 경로가 약간 다르게 나타납니다.
 
-    /trg custom org.spongepowered.api.event.network.ClientConnectionEvent$Login onLogin #MESSAGE player.getName()+" is here!"
+위에서 말한 Sponge의 `Login` 이벤트는 다음과 같은 명령으로 불러올 수 있습니다.
 
-As you can see, the **inner class part is $ not a .(dot).**
+    /trg custom org.spongepowered.api.event.network.ClientConnectionEvent$Login onLogin #MESSAGE player.getName()+" 님이 접속했네요!"
+
+위와 같이, **특정 클래스 내부에 종속된 이벤트는 .(점) 이 아닌 $(달러표시)로 나타냅니다.**
