@@ -1,46 +1,62 @@
-_**Activates when GUI is opened, clicked, or closed**_
+_**인벤토리 트리거는 GUI가 열릴 때(open), 닫힐 때(close), GUI내에서 특정 슬롯을 클릭할 때(click) 실행되는 트리거 입니다.**_
 
-In new design, you will have one .yml file which saves the Size of inventory, and pre-defined items for the inventory. Then, you have one flat file that has same name with .yml file; that is the actual code file. Unlike the previous design, you have to specify the slot number yourself and define the behaviors depends on the number of slot.
+새로운 형식의 인벤토리 트리거에서는,  인벤토리의 크기와 사전에 정의된 아이템이 저장되어 있는 .yml 파일을 볼 수 있고, 이 .yml파일과 이름이 같은 또하나의 빈 텍스트파일(.trg)이 생성됩니다. 이 텍스트파일이 바로 우리가 사용하는 구문을 작성하는 파일 입니다. 이전의 형식과는 다르게, 새로운 형식에서는 슬롯 넘버를 선택하고, 그 슬롯넘버를 기반으로 하여 실행될 구문을 작성하여야 합니다.
+
+새롭게 Test라는 이름의 인벤토리 트리거를 만들었다면, 다음과 같이 두 파일이 생성됩니다:
 
     plugins/TriggerReactor/InventoryTrigger/Test.yml
     plugins/TriggerReactor/InventoryTrigger/Test.trg
 
-## Creating new Inventory Trigger
+## 새로운 인벤토리 트리거 만들기
 
-As an example, type
+예를 들어 설명하도록 하겠습니다.
+
 
     /trg i Test create 54
 
-This will create an Inventory Trigger with capable of 54 slots. **The size should be always multiple of 9 and should not be larger than 54**
+위 명령을 입력하면 54슬롯 크기의 인벤토리 트리거가 생성됩니다. 이때 `54` 부분 즉 슬롯 개수를 입력하는 부분에는 **무조건 9의 배수이어야 하며, 54보다 크면 안됩니다.**
 
-You can check plugins/TriggerReactor/InventoryTrigger/ folder to see the following two files are created:
+위 명령을 입력하고 나서 `plugins/TriggerReactor/InventoryTrigger` 경로의 폴더를 들어가면, 다음 두 파일이 생성되어 있는 것을 볼 수 있습니다:
 
     plugins/TriggerReactor/InventoryTrigger/Test.yml
     plugins/TriggerReactor/InventoryTrigger/Test.trg
 
-TIP) Even though you can one line code like this:
+팁) 만약 코드가 그저 1라인밖에 없다면 다음과 같이 입력해도 됩니다:
 
     /trg i Test create 54 #MESSAGE "HI"
 
-It's not recommended as it will run every time on inventory open, inventory click, and inventory close. There is a specific variable to distinguishing what has 'triggered' this trigger, so I highly recommend to write your code in in-game code editor or notepad etc.
+위 명령은 해당 GUI가 열릴 때(open), 닫힐 때(close), 특정 슬롯을 클릭할 때(click) 모두 `#MESSAGE "HI"` 를 실행하며, 이 방법은 추천하지 않습니다. 인벤토리 트리거에는 어떠한 형식의 트리거가 `실행` 되었는지 구별하는 내부 변수가 있기 때문에, **인게임 구문 에디터나 외부 텍스트파일 에디터로 직접 구문을 입력하는 것** 을 추천합니다.
 
-### Trigger behavior (since 0.1.8)
+### 인벤토리 트리거 내의 행위 형식(0.1.8버전부터 지원)
 
-For in depth explanation, there are three possible events that can trigger Inventory Trigger: open, click, and close. These are defined in variable name 'trigger,' and you should use IF statement to differentiate them.
+깊이 있게 설명을 하자면, 인벤토리 트리거 내에서 실행될 수 있는 이벤트는 **open, close, click** 이 세가지 입니다.이 이벤트명은 `trigger` 이라는 내부 변수에 정의되고, 이 세가지를 구문 내에서 구분지으려면 IF조건문을 사용하여야 합니다.
+
+**IF조건문으로 구분짓는 방법은 다음과 같습니다:**
 
     IF trigger == "open"
         ...
     ENDIF
 
     IF trigger == "click"
+        ...
     ENDIF
 
-and so on.
+    IF trigger == "close"
+        ...
+    ENDIF
 
-But you might wonder how three events are handled while having only one trigger; the answer is behind the multi-threading. You don't have to understand what 'multi-threading' is. What you have to know is that every time when a trigger is activated, they are translated into a 'task,' and that task is different than the other 'task' that has activated by another. For example, you may can click item in the 0 index of the inventory, and you click it again, then you have total of two 'tasks' running at the same time that does the exact same thing. They run concurrently! 
+하지만 어떻게 단지 하나의 트리거에서 3개의 이벤트를 다룰수 있는가 궁금할 수 있습니다. 그것에 대한 답은 바로 Trigger Reactor의 자랑인 **Multi-Threading** 에 있습니다. 하지만 그렇다고 해서 Multi-Threading을 이해려고 하지 않으셔도 됩니다. 알아야 할 것은, 매번 트리거가 실행될 때마다, 그 실행은 "task"로 옮겨지고, 이 "task"는 다른것에서 실행된 "task"와 다르다는 것 입니다. 예를 들어, GUI에서 당신이 인벤토리 슬롯 번호 0번을 클릭 했다고  하고, 그 슬롯을 또다시 한번 클릭했다고 하면, 당신은 똑같은 일을 하지만 서로 다른 task를 실행시킨 것 이라고 볼 수 있습니다. 그리고 task 여러개가 동시에 실행되는 것을 지원하는 기술, 그것이 바로 *Multi-Threading** 입니다. 
 
-### Concurrency issue
-But most of time, I'm pretty sure that you don't want two exact same 'tasks' running at the same time. Imagine the following scenario: You have created a slot machine game with Inventory Trigger, and if people can activate the start button while the previous one is already running, then they eventually have no 'delay' between every game. That's why you need to stop this using local variable. Unlike other triggers, any local variables will be preserved for the 'inventory' until it is closed. For example:
+### 동시 실행 문제
+하지만 언제든지 간에, 두개의 task가 동시에 실행중인 상태가 되는 것은 그다지 원치 않습니다. 
+
+다음 경우를 생각해보세요.
+
+> 당신은 인벤토리 트리거로 슬롯머신 기계를 만들었습니다. 그리고 만약 이용자들이 이전의 task가 이미 실행중에 있음에도 불구하고(이전 슬롯머신이 아직 돌아가고 있음) 또 start버튼을 누른다면, 결론적으로 두 실행간에는 전혀 딜레이가 없습니다.
+
+위 경우같은 상황을 대비하여, 우리는 지역변수를 활용하여 이를 막아주어야 합니다. 다른 트리거들과는 다르게, 인벤토리 트리거 내에서 생성된 지역변수는 인벤토리 표시를 위해, 닫힐때까지 값이 보존됩니다.
+
+**예:**
 
     IF trigger == "click"
         IF slot == 0
@@ -51,7 +67,7 @@ But most of time, I'm pretty sure that you don't want two exact same 'tasks' run
         ENDIF
     ENDIF  
 
-In this case, the start button in slot index 0 will start the FOR loop for 10 seconds (because WAIT waits 1 second each loop), and you do not want people to start another FOR loop while previous loop is running. To do so:
+위 구문의 경우에는, In this case, the start button in slot index 0 will start the FOR loop for 10 seconds (because WAIT waits 1 second each loop), and you do not want people to start another FOR loop while previous loop is running. To do so:
 
     IF trigger == "click"
         IF slot == 0
