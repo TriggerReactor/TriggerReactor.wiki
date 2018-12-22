@@ -102,71 +102,111 @@ _**인벤토리 트리거는 GUI가 열릴 때(open), 닫힐 때(close), GUI내�
 
 아이콘을 추가하려면, 다음 명령을 입력하면 됩니다.
 
-    /trg i Test item 0
+    /trg i <InvTrigger Name> item <slot index>
 
-**인벤토리 슬롯은 1이 아닌 0에서부터 시작합니다. 이점 꼭 명심하시길 바랍니다.**
+여기서 말하는 `<InvTrigger Name>` 은 생성한 인벤토리 트리거의 이름이며, `<slot index>` 는 슬롯 번호를 나타냅니다.
 
-When you are using /trg i Test item 0 command, you should be holding item that you want to add as an icon
-
-### Deleting icon
-
-Simply, use the same command as add command, but this time, do not hold anything on your hand.
+**예:**
 
     /trg i Test item 0
 
-it will delete the icon at index 0
+**인벤토리 슬롯 번호는 1이 아닌 0에서부터 시작합니다. 이점 꼭 명심하시길 바랍니다.**
 
-## Editing Inventory Trigger
+**또한,** `/trg i <InvTrigger Name> item <slot index>` **명령을 이용하여 인벤토리 트리거에 아이템을 추가할 때는 손에 어떤 아이템이던 들고있어야 합니다. 현재 손에 들고 있는 아이템이 인벤토리 트리거에 아이콘으로써 슬롯 내에 삽입됩니다.**
 
-Simply use
+### 인벤토리에서 아이콘(아이템) 삭제하기
 
-    /trg i <name> edit
+인벤토리에 이미 삽입되어 배치되어 있는 아이템을 지우려면, 간단히 다음 명령을 사용합니다. **다만 이번에는 손에 어떤 아이템도 들고 있으면 안됩니다.**
 
-Command.
+    /trg i <InvTrigger Name> item <slot index>
 
-## Deleting Inventory Trigger
+**예:**
 
-Use following command will delete the Inventory Trigger; this cannot be undone, so be careful!
+    /trg i Test item 0
+
+위 예시는 Test라는 이름을 가진 인벤토리 트리거의 슬롯 0번에 있는 아이템을 제거합니다.
+
+
+번역자 내용 추가) **슬롯에 추가와 삭제를 하는 커맨드가 완전히 동일한 것을 볼 수 있습니다. 이는 즉 현재 손에 아이템을 들고있는지를 체크하여 추가, 삭제를 구별해 내는 것이라고 보시면 됩니다.** 
+
+## 인벤토리 트리거 수정하기
+
+간단하게 다음 명령을 이용하여 인벤토리 트리거를 수정할 수 있습니다.
+
+    /trg i <InvTrigger Name> edit
+
+*(인게임 에디터가 실행됩니다)*
+
+**예:**
+
+    /trg i Test edit
+
+## 인벤토리 트리거 삭제하기
+
+다음 명령을 사용하여 존재하는 인벤토리 트리거를 삭제할 수 있습니다.
+
+    /trg i <InvTrigger Name> delete
+
+**예:**
 
     /trg i Test delete
 
-## Set custom title and lore for icons
+_**일단 한번 삭제가 실행되면 멈추거나 되돌릴 수 없으니 조심하시기 바랍니다.**_
+ 
 
-You can set title and lore using simple command provided by TriggerReactor
+## 트리거 내 아이템에 사용자 정의(커스텀) 이름, 로어 사용하기
 
-To change title
+단순하게도, TriggerReactor에서 제공하는 명령어로 아이템의 이름및 로어를 설정할 수 있습니다.
 
-    /trg misc title &aMyTitle
+아이템의 이름을 바꾸려면, 다음 명령을 입력하세요.
 
-To add lore
+    /trg misc title <title>
 
-    /trg misc lore add &6Lore1
+**예:**
 
-To delete lore
+    /trg misc title &a야생으로 이동
 
-    /trg misc lore remove 0
+아이템에 로어를 추가하려면, 다음 명령을 입력하세요.
 
-To reset lore
+    /trg misc lore add <lore>
 
-    /trg misc lore set 0 &7New lore!
+**예:**
 
-### Color
-
-You might wonder why the color is not shown but the & sign and color code
-
-the reason is because TriggerReactor will not change it to color code unless you put them into Inventory Trigger
-
-this is because adding color code right into the item is troublesome when it comes to save them into yml file.
-
-some UTF-8 symbols doesn't work with text editors, and minecraft color code is one of them.
+    /trg misc lore add &6야생으로 이동합니다.
 
 
-### Long example
+아이템에서 `<index>` 번의 로어를 삭제하려면, 다음 명령을 입력하세요.
+
+    /trg misc lore remove <index>
+
+
+아이템에서 `<index>` 번의 로어를 바꾸려면, 다음 명령을 입력하세요.
+
+    /trg misc lore set <index> <lore> &7New lore!
+
+**예:**
+
+    /trg misc lore set 0 &a와일드한 야생으로 이동!
+
+번역자 내용 추가) **로어 번호 역시 슬롯 번호처럼 0부터 시작합니다. 이점 명심하시길 바랍니다.**
+**+ /trg misc 명령어는 손에 든 아이템의 정보를 수정하는 것 입니다.**
+### 색깔 적용에서의 유의점
+
+아이템에 &등으로 색깔을 부여하면, &또는 색코드를 포함하여 색으로는 바뀌지 않고 입력한 것 그대로 나타나는 것을 볼 수 있습니다.
+
+이러한 현상이 발생하는 이유는 Trigger Reactor에서 인벤토리 트리거에 해당 아이템을 넣기 전까지는 색코드 변환을 하지 않기 때문입니다.
+
+색코드 변환을 하지 않는 이유는 색코드를 그대로 .yml파일에 적용시키는 작업이 약간 복잡하고 번거롭기 때문입니다.
+
+UTF-8 기호들 중에서 몇몇은 텍스트 에디터에서 작동하지 않으며, 그중 하나가 바로 마인크래프트에서 사용하는 색코드 입니다. 즉, 이것을 피하기 위하여 위와 같이 작동하도록 하였습니다.
+
+
+### 긴 예시
 
 .../plugins/TriggerReactor/InventoryTrigger/menu.trg
 
-    IF trigger == "open" // This only happens when the inventory first open
-        WHILE true // infinite loop is safe in the "open" as closing the inventory will terminate it later.
+    IF trigger == "open" // 해당 인벤토리 트리거가 처음 열릴 때 실행할 코드
+        WHILE true // 무한루프를 infinite loop is safe in the "open" as closing the inventory will terminate it later.
             //sky
             index = 0 //set index variable to zero before calling "Bungee:ItemServerInfo" NamedTrigger
             address = "127.0.0.1:25501" //set address variable
@@ -268,4 +308,4 @@ This is a list of the internal variables you can use in your inventory triggers.
 |slot|Number|Clicked slot number|
 |trigger|String|Indicates what trigger is being used. (**open**, **click**, or **close**)|
 
-To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)6
