@@ -25,8 +25,7 @@
 - Special Data Types / 특수한 데이터
 - Reading Javadocs / Javadoc 읽기
 - Handling Enum / Enum 처리
-### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
-([한](https://github.com/wysohn/TriggerReactor/wiki/Array_kr))
+### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array) ([한](https://github.com/wysohn/TriggerReactor/wiki/Array_kr))
 - Creating an empty array
  / 빈 배열변수 만들기
 - Storing data into array
