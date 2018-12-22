@@ -201,99 +201,96 @@ _**일단 한번 삭제가 실행되면 멈추거나 되돌릴 수 없으니 조
 UTF-8 기호들 중에서 몇몇은 텍스트 에디터에서 작동하지 않으며, 그중 하나가 바로 마인크래프트에서 사용하는 색코드 입니다. 즉, 이것을 피하기 위하여 위와 같이 작동하도록 하였습니다.
 
 
-### 긴 예시
+### 장문 예시
+
 
 .../plugins/TriggerReactor/InventoryTrigger/menu.trg
 
+**open 부분 예시**
+
     IF trigger == "open" // 해당 인벤토리 트리거가 처음 열릴 때 실행할 코드
-        WHILE true // 무한루프를 infinite loop is safe in the "open" as closing the inventory will terminate it later.
-            //sky
-            index = 0 //set index variable to zero before calling "Bungee:ItemServerInfo" NamedTrigger
-            address = "127.0.0.1:25501" //set address variable
-            message = "&a>> Click to move to wild server" //set message variable
-            #CALL "Bungee:ItemServerInfo" //now let the "Bungee:ItemServerInfo" NamedTrigger to handle the rest
-            //war
-            index = 2
+        WHILE true // 인벤토리가 닫힐 때 구문이 자동으로 종료되므로 실시간 업데이트를 위해 무한루프를 사용하여도 안전합니다.
+            // 야생 서버
+            // Bungee폴더 내에 있는 ItemServerInfo 지명 트리거를 불러오기 전에, 필요한 변수들을 정의합니다.
+            index = 0 // index 지역변수를 0으로 설정합니다.
+            address = "127.0.0.1:25501" // 서버 주소정보를 지역변수 address에 담습니다.
+            message = "&a>> 야생서버로 이동합니다." // 보내질 메시지를 지역변수 message에 담습니다.
+            #CALL "Bungee:ItemServerInfo" // 모두 설정되었다면, ItemServerInfo를 불러와 나머지를 처리하도록 합니다.
+            // 전쟁 서버
+ - 야생서버에서 설정했던 방식대로 합니다.
+            index = 2 // index 지역변수를 2로 설정합니다. 
             address = "127.0.0.1:25502"
-            message = "&a>> Click to move to pvp server"
+            message = "&a>> pvp서버로 이동합니다."
             #CALL "Bungee:ItemServerInfo"
-            //mini
+    
+            // 미니게임 서버 - 야생서버에서 설정했던 방식대로 합니다.
             index = 4
             address = "127.0.0.1:25503"
-            message = "&a>> Click to move to minigames server"
+            message = "&a>> 미니게임 서버로 이동합니다."
             #CALL "Bungee:ItemServerInfo"
 
-            #WAIT 1 //be aware of this part. This makes the loop to wait for one second before proceed
-                    //without the #WAIT, the update will be too fast, and it will be buggy on client side
-            
-            //sky
-            index = 0
-            address = "127.0.0.1:25501"
-            message = "&f>> Click to move to wild server"
-            #CALL "Bungee:ItemServerInfo"
-            //war
-            index = 2
-            address = "127.0.0.1:25502"
-            message = "&f>> Click to move to pvp server"
-            #CALL "Bungee:ItemServerInfo"
-            //mini
-            index = 4
-            address = "127.0.0.1:25503"
-            message = "&f>> Click to move to minigames server"
-            #CALL "Bungee:ItemServerInfo"
+            #WAIT 1 // 이 부분은 이미 설명드렸듯이, 반복문에서 1초의 지연을 주기 위함입니다.
+                    // 지연 없이는 반복문이 매우 빠르게 돌아가며, 이는 서버 이용자및 서버에 매우 큰 무리를 줍니다.
 
-            #WAIT 1
-        ENDWHILE
-    ENDIF
 
-    IF trigger == "click" // This is when a player click the slot. Doesn't matter if there is icon or not.
-                          // Still will be called even if the slot is empty.
-        IF isCoolddown // check if the player pressed icon too quickly.
-                       // notice that if isCooldown is not set, it will be treated as false
-                       // check out Conditions section of Wiki for more information.
-            #MESSAGE "&6Please slow down!"
-            #STOP //stop the trigger immediately, so the codes below will not be executed
+**click 부분 예시**
+
+    IF trigger == "click" // 인벤토리 트리거에서 아이템을 클릭했을때, 실행되는 트리거
+                          // 클릭한 슬롯이 비어있더라도 이 구문은 호출됩니다.
+        IF isCooldown // 플레이어가 아이템 클릭을 너무 빠르게 연속적으로 누르는지 체크합니다.
+                       // isCooldown 지역변수가 설정(정의)되어 있지 않으면 false로 작용합니다.기억하세요!
+                       // 더 많은 정보는 위키의 Conditions 메뉴를 참조하세요.
+            #MESSAGE "&c너무 빠르게 누르고 있습니다! 진정하세요!"
+            #STOP // 트리거를 즉각 중지시켜 구문 실행을 막습니다.
         ENDIF
         
-        isCoolddown = true // set isCooldown to 'true.' This will stop player from clicking the slot until
-                           // isCooldown is set to 'false' again.
+        isCooldown = true // isCooldown변수를 'true'로 설정합니다. 이 변수는 구문이 종료되고 false가 될 때까지
+                           // IF에서 true로 작용하여 구문 반복실행을 막습니다.
         
         IF slot == 0
-            #SERVER "skyblock"
-            #BROADCAST "&8[&6ServerMove&8]&7 &6"+$playername+" &7-> &6Wild"
+            #SERVER "wild"
+            #BROADCAST "&8[&6서버 이동&8] &6"+$playername+" &7-> &a야생 서버"
         ENDIF
         IF slot == 2
             //#SERVER "war"
-            //#BROADCAST "&8[&6ServerMove&8]&7 &6"+$playername+" &7-> &6War"
+            //#BROADCAST "&8[&6서버 이동&8] &6"+$playername+" &7-> &6전쟁 서버"
         ENDIF
         IF slot == 4
             #SERVER "minigames"
-            #BROADCAST "&8[&6ServerMove&8]&7 &6"+$playername+" &7-> &6MiniGames"
+            #BROADCAST "&8[&6서버 이동&8] &6"+$playername+" &7-> &6미니게임 서버"
         ENDIF
         
-        #WAIT 1 // wait for one second
-        isCoolddown = false // now set isCooldown to false so player can click the slots again.
+        #WAIT 1 // 1초의 딜레이를 설정합니다.
+        isCoolddown = false // 이제 위 구문이 실행 완료되었고, isCooldown이 false로 설정되어 플레이어는 다시 슬롯을 이용할 수 있습니다.
     ENDIF
 
 .../plugins/TriggerReactor/NamedTriggers/Bungee/ItemServerInfo
 
-    //'inventory' inventory to update
-    //'index' item index
-    //'address' address of server
-    //'message' message color
+    //'inventory' 실시간으로 업데이트될 인벤토리
+    //'index' 슬롯 번호
+   
+    //'address' 서버 주소
+    //'message' 메시지 색
 
-    IF placeholder //check if PlaceholderAPI exists.
-        item = inventory.getItem(index) // get item in the 'index'th slot of the inventory
-        clearLore(item) // first delete all lores
-        addLore(item, placeholder.parse(player, "&7Status&8: &6%pinger_isonline_"+address+"%"))
-        addLore(item, placeholder.parse(player, "&7Online Players&8: &6%pinger_players_"+address+"%"))
-        addLore(item, placeholder.parse(player, "&7Version&8: &6%pinger_gameversion_"+address+"%"))
+    IF placeholder //서버에 PlaceholderAPI 플러그인이 있는지 체크합니다.
+        item = inventory.getItem(index) // 인벤토리 트리거에서 'index'번 슬롯에 있는 아이템을 불러옵니다.
+        clearLore(item) // 모든 로어(lore, 부가설명)을 삭제합니다.
+        //서버 상태를 실시간으로 업데이트하는 로어를 추가합니다.
+        addLore(item, placeholder.parse(player, "&7서버 상태&8: &6%pinger_isonline_"+address+"%"))
+        // 서버에 접속되어 있는 온라인 플레이어 수(명)을 실시간으로 업데이트하는 로어를 추가합니다.
+        addLore(item, placeholder.parse(player, "&7온라인&8: &6%pinger_players_"+address+"%"))
+        // 서버 버전을 실시간으로 업데이트하는 로어를 추가합니다.
+        addLore(item, placeholder.parse(player, "&7서버 버전&8: &6%pinger_gameversion_"+address+"%"))
+        // 빈줄(공백)의 로어를 추가합니다.
         addLore(item, "")
+        // message변수에 있는 내용을 color()를 이용하여 색을 적용한 후에 로어로써 추가합니다. 
         addLore(item, color(message))
-        inventory.setItem(index, item) // you put item back the inventory
+        // 이제 모든 설정이 끝났기에 'index'번 슬롯에 'item' 아이템을 배치합니다.
+        inventory.setItem(index, item)
     ENDIF
 
-## Internal Variables
+**color()에 관련하여 궁금하시다면 [CommandFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommandFunctions.html#color-java.lang.String-)
+## 내부 변수 목록
 
 This is a list of the internal variables you can use in your inventory triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
 
