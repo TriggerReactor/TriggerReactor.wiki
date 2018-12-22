@@ -26,7 +26,7 @@
 - Reading Javadocs / Javadoc 읽기
 - Handling Enum / Enum 처리
 ### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
- `([한](https://github.com/wysohn/TriggerReactor/wiki/Array_kr))
+ ([한](https://github.com/wysohn/TriggerReactor/wiki/Array_kr))
 - Creating an empty array
  / 빈 배열변수 만들기
 - Storing data into array
