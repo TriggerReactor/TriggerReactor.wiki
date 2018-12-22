@@ -295,13 +295,18 @@ UTF-8 기호들 중에서 몇몇은 텍스트 에디터에서 작동하지 않�
 
 |변수명|변수 타입|변수 설명|
 |:------|:------|:------:|
-|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryOpenEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/item/inventory/InteractInventoryEvent.Open.html)|The event called when a player opens an inventory. Used in **open** trigger.
-|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryClickEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/item/inventory/ClickInventoryEvent.html)|The event called when a player clicks a slot in an inventory. Used in **click** trigger.
-|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryCloseEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/item/inventory/InteractInventoryEvent.Close.html)|The event called when a player closes an inventory. Used in **close** trigger.
-|player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|Player who triggered the event
-|inventory|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/item/inventory/type/GridInventory.html)|The current inventory the playing is looking at. You may add or delete items to/from GUI dynamically with it.|
-|item|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/item/inventory/ItemStack.html)|The item player clicked.|
-|slot|Number|Clicked slot number|
-|trigger|String|Indicates what trigger is being used. (**open**, **click**, or **close**)|
+|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryOpenEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/item/inventory/InteractInventoryEvent.Open.html)|플레이어가 GUI를 열 때 발생하는 이벤트 입니다. **open** 행위 형식의 트리거에서 사용됩니다.
+|
+|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryClickEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/item/inventory/ClickInventoryEvent.html)|플레이어가 GUI에서 특정 슬롯을 클릭할 때 발생하는 이벤트 입니다. **click** 행위 형식의 트리거에서 사용됩니다.
+|
+|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryCloseEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/item/inventory/InteractInventoryEvent.Close.html)|플레이어가 GUI를 닫거나 자동으로 닫힐 때 발생하는 이벤트 입니다. **close** 행위 형식의 트리거에서 사용됩니다.|
+|player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|해당 이벤트를 실행시킨 플레이어를 받아옵니다.
+|
+|inventory|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/Inventory.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/item/inventory/type/GridInventory.html)|플레이어가 트리거를 실행하여 현재 플레이어의 화면에 표시되어 있는 GUI를 받아옵니다. 이 변수로 해당 GUI에 아이템을 추가하거나 삭제할 수 있습니다.|
+|item|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/item/inventory/ItemStack.html)|플레이어가 클릭한 아이템을 받아옵니다.|
+|slot|Number|플레이어가 클릭한 슬롯을 받아옵니다.|
+|trigger|String|어떠한 형식의 트리거가 사용되었는지 판별하여 받아옵니다. ( **open** , **click** , **close** 중 하나)|
 
-To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)6
+변수에 대하여 더 알고 싶으시다면, [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables) 문서를 참고하시기 바랍니다.
+
+번역자 내용 추가) **해당 트리거는 체스트커맨드등의 플러그인 대용으로 사용할 수 있습니다.**
