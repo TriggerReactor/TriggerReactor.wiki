@@ -26,9 +26,13 @@
 - Reading Javadocs / Javadoc 읽기
 - Handling Enum / Enum 처리
 ### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array)
+ ([한](https://github.com/wysohn/TriggerReactor/wiki/Array_kr))
 - Creating an empty array
+ / 빈 배열변수 만들기
 - Storing data into array
+ / 배열변수 내에 데이터값 저장하기
 - Read data from array
+ / 배열변수에서 데이터 읽기(불러오기)
 ### 9. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
 - WHILE loop
 - FOR loop
