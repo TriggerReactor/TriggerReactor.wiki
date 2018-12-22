@@ -1,19 +1,45 @@
-배열은 쉽게말해서 Array is simply just series of items. Using array can give access to a lot of Bukkit world things.
+배열은 쉽게말해서 **일련의 항목** 입니다. 배열변수를 사용하면 버킷의 월드 관련하여 매우 많은 기능에 접근하여 사용할 수 있습니다.
 
-## Creating an empty array
+## 빈 배열 만들기
+
+기본적인 문법은 다음과 같습니다:
+
+    <Array Name> = array(<size of array>)
+
+위 문법에서, `<Array Name>` 에는 배열의 이름이 들어가고 `<size of array>` 에는 배열의 크기가 들어갑니다.
+
+**예:**
 
     myArray = array(10)
 
-Above code will create an array of size 10. Which means that there are 10 consecutive places where you can store or get items inside.
+위 구문은 크기가 **10** 이고 myArray라는 이름을 가진 배열을 생성합니다. 즉, 하나의 배열변수에 10개의 연속된 공간이 생겼고, 각각에 항목(데이터)를 삽입, 총 10개의 항목을 삽입할 수 있습니다.
 
-## Storing data into array
+## 배열 내에 데이터(항목) 삽입하기
 
+기본적인 문법은 아래와 같습니다
+
+    <Array Name>[<Array index>] = <data(item) value>
+
+위 문법에서, `<Array Name>` 은 앞에서 사전에 생성된 배열의 이름을 나타내고,
+`<Array index>` 는 **배열의 N번 자리** 를 나타내며, `<data value>` 는 삽입할 데이터 값을 의미합니다.
+
+*번역자 내용 추가) `<Array index>` **부분이 이해가 안될 수 있습니다. 다음 예시를 보며 함께 설명하겠습니다.**
+
+**예:**
     myArray[9] = "Hey";
 
-You can basically put anything in the array, but you should be careful when you are specifying the index. The number inside the [] bracket is called 'index,' and it starts from 0 to size - 1. Because we just made an array of size 10, you can use it with index 0 to 9. Index 10 doesn't exists because that will require array of size 11 not 10.
+*번역자 내용 추가) 위 구문에서는 `myArray` 라는 배열의 **9** 번 자리에 `"Hey"` 라는 문자열 데이터값을 삽입했습니다. 여기서 []내부에 있는, 위에서 언급한 `<Array index>` 에 대하여 조금 더 설명하자면, 배열변수는 말그대로 하나의 변수에 여러개의 값들이 배열되어 있는 형태입니다. 즉, 1변수 1데이터 법칙에서 제외되는 변수로써, 불러올 때는 이 법칙을 적용시키기 위해 해당 배열에서 _**N번 항목(값)을 불러온다**_ 라고 지정해주어야 하는데, 그것의 역할을 하는게 바로 `<Array index>` 입니다. 이 수는 **1이 아닌 0에서 시작하여 배열의 크기만큼 자연수들** 로 이루어집니다. (즉, 배열의 크기가 10이라면 0번에서 시작하여 9번까지 사용이 가능합니다. **배열의 크기가 10이라고 10번까지 사용가능한 것으로 혼동하지 마세요!** ) 이해가 되셨는지요? 이제 본론으로 넘어가도록 하겠습니다.
 
-## Read data from array
+기본적으로 배열에는 어떠한 형태의 값( **Str, Int 등** )이든 삽입할 수 있습니다. 하지만 가장 주의해야 할 것은 바로 위에서 계속적으로 언급한 `<Array index>` 를 지정해주는 것 입니다. 이를 지정해주지 않으면 오류가 발생할 수 있습니다. **무조건 지정해 주시기 바랍니다.**
+
+## 배열에서 데이터(항목) 읽어오기(불러오기)
+
+바로 예시로 넘어갑니다.
+
+**예:**
 
     #MESSAGE myArray[9]
 
-Not so difficult right?
+위 구문은 `**myArray** 배열번수의 9번 항목(값)을 불러와서, 메시지로 전달한다` 는 뜻 입니다. 어렵지 않죠?
+
+*번역자 내용 추가) 배열이 이해가 잘 안가시면, args를 떠올리시면 됩니다. 대표적인 문자열 배열이 바로 args[] 배열입니다. args도 1번째가 args[0]부터 시작하죠? 이것과 같다라고 생각하면 됩니다.
