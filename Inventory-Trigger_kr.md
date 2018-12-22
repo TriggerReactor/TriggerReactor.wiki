@@ -216,8 +216,7 @@ UTF-8 기호들 중에서 몇몇은 텍스트 에디터에서 작동하지 않�
             address = "127.0.0.1:25501" // 서버 주소정보를 지역변수 address에 담습니다.
             message = "&a>> 야생서버로 이동합니다." // 보내질 메시지를 지역변수 message에 담습니다.
             #CALL "Bungee:ItemServerInfo" // 모두 설정되었다면, ItemServerInfo를 불러와 나머지를 처리하도록 합니다.
-            // 전쟁 서버
- - 야생서버에서 설정했던 방식대로 합니다.
+            // 전쟁 서버 - 야생서버에서 설정했던 방식대로 합니다.
             index = 2 // index 지역변수를 2로 설정합니다. 
             address = "127.0.0.1:25502"
             message = "&a>> pvp서버로 이동합니다."
@@ -289,12 +288,12 @@ UTF-8 기호들 중에서 몇몇은 텍스트 에디터에서 작동하지 않�
         inventory.setItem(index, item)
     ENDIF
 
-**color()에 관련하여 궁금하시다면 [CommandFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommandFunctions.html#color-java.lang.String-)
+**color()에 관련하여 궁금하시다면 [CommandFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommandFunctions.html#color-java.lang.String-) 를 참조하세요.**
 ## 내부 변수 목록
 
-This is a list of the internal variables you can use in your inventory triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
+다음 목록은 인벤토리 트리거에서 사용할 수 있는 내부 변수입니다. 또한  You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables) 페이지에 있는 변수도 모두 사용할 수 있습니다.
 
-|Variable|Data Type|Description|
+|변수명|변수 타입|변수 설명|
 |:------|:------|:------:|
 |event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryOpenEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/item/inventory/InteractInventoryEvent.Open.html)|The event called when a player opens an inventory. Used in **open** trigger.
 |event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryClickEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/item/inventory/ClickInventoryEvent.html)|The event called when a player clicks a slot in an inventory. Used in **click** trigger.
