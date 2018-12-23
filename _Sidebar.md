@@ -27,26 +27,28 @@
 - Handling Enum / Enum 처리
 ### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array) ([한](https://github.com/wysohn/TriggerReactor/wiki/Array_kr))
 - Creating an empty array
- / 빈 배열변수 만들기
+ / 빈 배열 만들기
 - Storing data into array
  / 배열변수 내에 데이터값 저장하기
 - Read data from array
  / 배열변수에서 데이터 읽기(불러오기)
-### 9. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) 
-- WHILE loop
-- FOR loop
-  - Iterating array
-### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode)
-- CANCELEVENT executor
-- Setting Sync/Async Mode
+### 9. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) ([한](https://github.com/wysohn/TriggerReactor/wiki/Loop_kr))
+- WHILE loop / WHILE 반복문
+- FOR loop / FOR 반복문
+  - Iterating array / 배열형식 변수 전체 불러오기
+  - BREAK executor / BREAK 익시큐터
+  - CONTINUE executor / CONTINUE 익시큐터
+### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode) ([한](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode_kr))
+- CANCELEVENT executor / CANCELEVENT 익시큐터
+- Setting Sync/Async Mode / 동기, 비동기 모드 전환하기
   - Custom Trigger
   - Area Trigger
-### 11. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
-### 12. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger)
-- Check And Use
-  - Get Third Party Plugin
-  - Check Eligibility
-  - Use the Plugin
+### 11. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor) ([한](https://github.com/wysohn/TriggerReactor/wiki/Vreating-Executor_kr))
+### 12. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger_kr))
+- Check And Use / 플러그인 존재여부 확인하기
+  - Get Third Party Plugin / 제 3자 플러그인 불러오기
+  - Check Eligibility / 호환성 확인하기 
+  - Use the Plugin / 플러그인 사용하기
 ### 13. Java Class
 - [IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
 - [IS Statement(new!)](https://github.com/wysohn/TriggerReactor/wiki/IS)
