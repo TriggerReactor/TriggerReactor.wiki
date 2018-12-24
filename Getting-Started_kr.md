@@ -48,7 +48,7 @@ Executor는 간단하게 복잡한 코드 없이 어떠한 작업을 하기 위�
 * `#MESSAGE`
 * `#SPAWN`
 
-사용 가능한 Executor들은 이곳에서 찾아 볼 수 있습니다: [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors)
+사용 가능한 Executor들은 이곳에서 찾아 볼 수 있습니다: [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
 
 ----------------------------------------
 ### Placeholder
@@ -57,7 +57,7 @@ Placeholder는 해당 트리거와 관련된 정보를 참조 하기 위해 사�
 
 * `$playername`
 
-사용 가능한 Placeholder들은 이곳에서 찾아 볼 수 있습니다: [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders)
+사용 가능한 Placeholder들은 이곳에서 찾아 볼 수 있습니다: [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders) ([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr))
 
 ----------------------------------------
 ## TR이 스크립트를 읽는 방식에 대해 알아봅시다
