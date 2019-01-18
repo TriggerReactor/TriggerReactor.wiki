@@ -1,7 +1,8 @@
 트리거 리액터에서는 2가지 반복문을 사용하실 수 있습니다. : WHILE문과 FOR문
 
 ## WHILE문
-WHILE문은 기본적으로 WHILE과 ENDWHILE안의 코드를 실행합니다.
+WHILE문은 기본적으로 WHILE과 ENDWHILE안의 코드를 실행합니다.  
+
 기본 구조는 이러합니다.
 ```
 WHILE <boolean>  
@@ -75,3 +76,17 @@ count = count -1
 이 경우 WHILE 루프 내의 모든 항목이 무시되고 다음 코드가 실행됩니다.
 
 ## FOR문
+FOR문은 기본적으로 FOR와 ENDFOR사이의 구문을 실행시킵니다.  
+
+기본 구조는 이러합니다.
+```
+FOR <variable> = <iterator>
+    <your codes>
+ENDFOR
+```
+예를 들어, 
+```
+FOR i = 0:10
+    #BROADCAST "Hi everyone "+i
+ENDFOR
+```
