@@ -119,7 +119,7 @@ WHILE 반복문은 기본적으로 WHILE 자신과 ENDWHILE 사이에 있는 구
 
 위 예시 구문은 현재 서버에 접속한 모든 플레이어에게 전역변수 `items.testItem` 에 저장된 아이템을 지급합니다. 
 
-For description about getPlayers(), see [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#getPlayers--)
+[CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#getPlayers--)
  을(를) 참조하시면 `getPlayers()` 는 접속한 각각의 플레이어를 하나로 합쳐 Array(배열) 형식으로 가지고 있다고 되어 있습니다. 그럼 배열 내부에서 한 자리에 플레이어가 한 명씩 있다고 보면 되고, 
 **FOR** 구문에서는 반복적으로 실행하여 Array내부에 있는 플레이어 한명한명 모두 addItem()을 실행시키는 것 입니다. 
 
