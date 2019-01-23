@@ -125,7 +125,7 @@ For description about getPlayers(), see [CommonFunctions](https://wysohn.github.
 
 **역자 내용추가:** 위 내용이 정말로 이해가 안가신다면 위와 같은 예제의 경우 **FOR** 을 `~동안` 의 뜻이 아닌 `~에게` 라고 취급하는것도 무방합니다.
  
-## #Break Executor와 #Continue Executor
+## #BREAK Executor와 #CONTINUE Executor
 
 ### #BREAK
 
