@@ -10,7 +10,7 @@
 #### **고급** (Repeat 트리거 외 한글 번역 지원)
 - [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger_kr) : 아무 종류의 이벤트(버킷 이벤트나 다른 플러그인의 이벤트) 가 발생 시 작동합니다. 
 - [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger_kr) : 인벤토리가 열리거나 인벤토리 내 아이템을 클릭 하거나 또는 인벤토리가 닫힐 때 작동합니다. 일종의 GUI입니다.
-- [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger_kr) : 일정 주기로 반복해서 작동되는 트리거 입니다.
+- Repeating : 일정 주기로 반복해서 작동되는 트리거 입니다.
 
 ## 트리거 정리
 
