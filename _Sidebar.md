@@ -36,8 +36,8 @@
 - WHILE loop / WHILE 반복문
 - FOR loop / FOR 반복문
   - Iterating array / 배열형식 변수 전체 불러오기
-  - BREAK executor / BREAK 익시큐터
-  - CONTINUE executor / CONTINUE 익시큐터
+  - BREAK executor / #BREAK Executor
+  - CONTINUE executor / #CONTINUE Executor
 ### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode) ([한](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode_kr))
 - CANCELEVENT executor / CANCELEVENT 익시큐터
 - Setting Sync/Async Mode / 동기, 비동기 모드 전환하기
@@ -49,9 +49,16 @@
   - Get Third Party Plugin / 제 3자 플러그인 불러오기
   - Check Eligibility / 호환성 확인하기 
   - Use the Plugin / 플러그인 사용하기
-### 13. Java Class
-- [IMPORT](https://github.com/wysohn/TriggerReactor/wiki/Import)
-- [IS Statement(new!)](https://github.com/wysohn/TriggerReactor/wiki/IS)
+### 13. [IMPORT Statement](https://github.com/wysohn/TriggerReactor/wiki/Import) ([한](https://github.com/wysohn/TriggerReactor/wiki/Import_kr))
+- Creating new instance / 새 인스턴스 생성하기
+- Accessing static method / 종속 메소드 불러오기
+- Accessing static field / 종속 Enum 불러오기 
+### 14. [IS Statement(new!)](https://github.com/wysohn/TriggerReactor/wiki/IS) ([한](https://github.com/wysohn/TriggerReactor/wiki/IS_kr))
+- Understanding / 이해하기
+  - Understanding Instance / 인스턴스 이해하기
+  - Understanding Superclass / 부모클래스 이해하기
+  - Understanding Subclass / 자식클래스 이해하기
+- Using IS Statement / IS조건연산자 사용하기
 # Misc
 
 ### [CustomEvents](https://github.com/wysohn/TriggerReactor/wiki/Custom-Event)
