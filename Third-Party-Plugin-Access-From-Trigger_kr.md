@@ -45,20 +45,20 @@
     
 위 구문은 `{<플레이어 이름>.getloc}` 에 유저의 실제 접속 위치(대한민국 서울, 일본 도쿄 등)를 저장합니다.
 
-### If other plug ins use static method for API
+### 만약 플러그인이 API에서 Static Method를 사용할 경우
 
-You can use IMPORT statement which is newly added since 2.1.0
+TR 2.1.0 버전에서 추가된 **IMPORT 구문** 으로 특정 클래스를 불러올 수 있습니다.
 
-Though, you still have to check if the plugin is available
+Static Method를 사용한다고 할지라도, **IF 조건문을 통한 적합성 검사는 여전히 필요합니다.**
 
-    IF tt
-        IMPORT some.full.class.name.SomeClass
-        SomeClass.somemethod()
+    IF ess
+        IMPORT com.earth2me.essentials.클래스.경로.입력.하기
+        <클래스 이름>.<클래스에 종속된 메소드>()
     ENDIF
 
-or if you have to pass arguments
+만약 사용하려는 메소드에 인자가 필요할 경우,
 
-    IF tt
-        IMPORT some.full.class.name.SomeClass
-        SomeClass.somemethod(1, 3, 4, "hoho")
+    IF ess
+        IMPORT com.earth2me.essentials.클래스.경로.입력.하기
+        <클래스 이름>.<클래스에 종속된 메소드>(<인자>, <인자>, <인자>, <인자>, ....)
     ENDIF
