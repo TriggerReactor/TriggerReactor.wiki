@@ -50,11 +50,13 @@
 
 ### 만약 당신이 만든 트리거가 어떤것도 수정하지 않을 때
 
-(추후 수정)For example, if you hook PlayerTeleportEvent and want to cancel this event, you are clearly modifying the natural behavior of the game. So anything that does not change the natural behavior of game, and you think **your trigger only read** data, then you should set **sync mode to false.**
+예를 들어, 당신이 PlayerTeleportEvent를 취소시키고 싶을 때, 이는 유저의 게임 플레이에 **직접적인 영향**을 미칩니다. 
+위 예시와 정 반대인 것이 바로 **Async Mode** 즉 **비동기 모드** 입니다. 비동기 모드는 유저의 게임에 직접적인 영향을 미치지 않을 때, 즉, **당신의 트리거가 아무것도 수정하지 않고 값만 불러오거나 한다고 생각될 경우** 비동기 모드가 적합합니다.  
 
-### 만약 당신이 만든 트리거가 한번이라도 수정을 할 때
+### 만약 당신이 만든 트리거가 한번이라도 플레이에 영향을 미칠 때
 
-(추후 수정)For example, if you spawn a new Entity to the world, because it's not a natural spawn, it's modifying the natural behavior. Just like that, if you want to cancel movement of player by using #CANCELEVENT in the trigger, you are clearly **modifying the natural behavior of the game**. In these cases, you should set **sync mode to true.**
+예를 들어, 당신이 월드에 새 엔티티를 스폰하고 싶을 때, 알고 있듯이 **해당 행위는 절대적으로 자연적인 스폰이 아닌 인공적 스폰**입니다. 즉 해당 행위는 유저의 게임 플레이에 **직접적인 영향**을 미치게 됩니다. 
+Sync모드가 True로 설정되어야 하는 경우의 이유도 비슷합니다. 만약 플레이어의 움직임을 `#CANCELEVENT`를 통해서 취소하도록 할 때, 이 행위 역시 유저의 게임 플레이에 **직접적인 영향**을 미칩니다. 이를 위해서는 버킷에서 조정해주어야 하는데 이것을 가능케 해주는 것이 **Sync Mode**라고 생각하시면 쉽게 이해되실 겁니다.
 
 ## SYNC/ASYNC 선언구문
 
