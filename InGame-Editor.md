@@ -1,1 +1,1 @@
-# This part should be filled with information about In-game Editor
+# This field should be filled with information about In-game Editor
