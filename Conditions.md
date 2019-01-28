@@ -4,7 +4,7 @@ Conditions in Trigger Reactor are very powerful. You can compare any two values 
 
 ## Boolean Expressions
 
-A boolean expression is an expression that can be either **TRUE** or **FALSE** which are called **boolean**s. They evaluate two values with the use of boolean operators ==, !=, >, <, >=, and <=.
+A boolean expression is an expression that can be either **TRUE** or **FALSE**.  They compare two values with the use of boolean operators ==, !=, >, <, >=, and <=.
 
 |Operator|Comparison|
 |:------|:------|
@@ -38,7 +38,7 @@ In order for this condition to pass, both expressions must be true. If one or bo
 * `1 == 2 && 1 == 2` - FAIL    ---    `false && false`
 
 ### ||(OR) Operator
-In order for this condition to pass, one or both of the expressions must be true. If both are false however, then the condition will fail.
+In order for this condition to pass, one or both of the expressions must be true. If both are false, then the condition will fail.
 
 * `1 == 1 || 2 == 2` - PASS    ---    `true || true`
 * `1 == 2 || 2 == 2` - PASS    ---    `false || true`
@@ -52,7 +52,7 @@ This operator will flip the condition. It the condition was original false, usin
 * `!(1 == 2 || 1 == 2)` - PASS    ---    `!(false || false)`
 
 # IF statement
-Here comes the IF statement! This is where things gets really fun. Now you are fully armed with variables and specially, Boolean operations, you are now capable of controlling the flow of the code. How you do that? Use IF statement.
+Here comes the IF statement! This is where things gets really fun. Now you are fully armed with variables and specially, Boolean operations, you are now capable of controlling the flow of the code using the IF statement.
 
 ## Basic structure
 
@@ -89,7 +89,7 @@ First, takeItem() is one of the function you can find in [CommonFunctions](https
 
 In CommonFunctions, you might wonder "what the heck are these?" But don't worry! **you don't have to know every single part of them**. All you need to look at is the **Method Summary**.
 
-Under **Method Summary**, you will be able to find _takeItem(Player player, int id, int amount)_ somewhere bottom of the list. You still do not have to worry about all of the components. All you need to understand is that **its type is boolean**, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because takeItem()'s type is **boolean**, **you can use it in IF statement**.
+Under **Method Summary**, you will be able to find _takeItem(Player player, int id, int amount)_ somewhere towards the bottom of the list. You still do not have to worry about all of the components. All you need to understand is that **its type is boolean**, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because takeItem()'s type is **boolean**, **you can use it in IF statement**.
 
 Now, just in your intuition, we know that **boolean** is just the value **true** or **false**; what true or false will mean for takeItem() function? Obviously, **it will be true if it successfully take item from the player, but if it fails, it will be false instead.**
 
@@ -103,7 +103,7 @@ IF takeItem() was false, we can make only one conclusion: The player doesn't hav
 
 4. `ENDIF`
 
-Like I said, if you use IF statement, always close it with ENDIF
+Like I said, if you use IF statement, always close it with ENDIF.
 
 ### Boolean Placeholders
 Do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of \<boolean> if the type of it is **boolean**. 
@@ -111,12 +111,12 @@ Do you remember the Boolean type Placeholders (like $isop)? You can plug anythin
     IF $isop
         #MESSAGE "Hey, you are op!"
     ELSEIF $haspermission:"some.permission"
-        #MESSAGE "Hey, you are not op but has 'some.permission'!"
+        #MESSAGE "Hey, you are not op but you have 'some.permission'!"
     ELSE
         #MESSAGE "dang, you have nothing. Sorry!"
     ENDIF
 
-And obviously, implement what you've learn from this chapter to create boolean value yourself!
+And obviously, implement what you've learned from this chapter to create boolean value yourself!
 
     IF $playername == "wysohn"
         #MESSAGE "your name is wysohn"
@@ -142,7 +142,7 @@ And obviously, implement what you've learn from this chapter to create boolean v
 
 ## Can IF statement be inside the IF statement?
 
-Of course. Any kind of statements (like loops you will learn in later chapter) can be inside of another statement.
+Of course. Any kind of statement (like loops you will learn in later chapter) can be inside of another statement.
 
     IF x < 10
         IF x < 6
@@ -157,7 +157,7 @@ For the above code, what can you expect?
 
 If any x value is less than 10, it will pass the `IF x < 10`, but it might not pass inner IF `IF x < 6`. Confusing? Lets put some number in the x.
 
-* Case 1) `11 was in x`
+* Case 1) `x = 11`
 In this case, x < 10 will become false as 11 is bigger than 10. Therefore, the code inside it will never run, and the `IF x < 6` will have no chance to be executed at all.
 
 Result:
@@ -165,22 +165,22 @@ Result:
     code finished
     
 
-* Case 2) `8 was in x`
-Now in this case, x < 10 will become true; therefore, codes in it will be executed. But how about the inner IF statement? we still have 8 in x, so if we compare x < 6, it will become false as 8 is bigger than 6. Therefore codes in the inner IF statement will be ignored. Like I'm keep reminding you, I ended this IF statement with ENDIF already.
+* Case 2) `x = 8`
+Now in this case, x < 10 will become true; therefore, codes in it will be executed. But how about the inner IF statement? we still have 8 in x, so if we compare x < 6, it will become false as 8 is bigger than 6. Therefore codes in the inner IF statement will be ignored. Like I keep reminding you, I ended this IF statement with ENDIF already.
 
-However, `#MESSAGE "x is smaller than 10"` doesn't belong to the inner statement (as we already used ENDIF to denote the end of inner IF statement), it will be still executed. Therefore, player will see the message `x is smaller than 10`
+However, `#MESSAGE "x is smaller than 10"` doesn't belong to the inner statement (as we already used ENDIF to denote the end of inner IF statement), it will be still executed. Therefore, player will see the message `x is smaller than 10`.
 
 Result:
 
     x is smaller than 10
     code finished
 
-* Case 3) `2 was in x`
-In this case, x < 10 will be true obviously, so the codes in it will be executed until it meets the ENDIF.
+* Case 3) `x = 2`
+In this case, x < 10 will be true, so the codes in it will be executed until it meets the ENDIF.
 
-In outer statement, we once again find inner IF statement, but for this time, x < 6 will become true as 2 is definitely smaller than 6. Now the codes in it will be executed and will show message `x is smaller than 6`
+In outer statement, we once again find an inner IF statement, but this time, x < 6 will become true as 2 is smaller than 6. Now the codes in it will be executed and will show message `x is smaller than 6`.
 
-After the Inner IF statement ends, the outer IF statement still continues as it didn't reach the its own ENDIF yet. (The previous ENDIF was for the inner IF statement right?). And before reaching ENDIF, there is code `#MESSAGE "x is smaller than 10"`, so the player will also see the message `x is smaller than 10`
+After the Inner IF statement ends, the outer IF statement still continues as it didn't reach the its own ENDIF yet. (The previous ENDIF was for the inner IF statement) Before reaching the ENDIF, there is the command: `#MESSAGE "x is smaller than 10"`, so the player will also see the message `x is smaller than 10`.
 
 Result:
 
