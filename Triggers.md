@@ -1,16 +1,16 @@
 ## Available Triggers
-Now you know where are the list of Placeholders and Executors; **you need to write your script**. Pick appropriate Trigger that will execute your script.
+Now that you know where the list of Placeholders and Executors are, **you need to write your script**. Pick the appropriate Trigger that will execute your script.
 
 #### **Beginner**
 - [Click/Walk](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers) : Activates when a player clicks or walks on a block.
-- [Command](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger) : Activates when a player use command
+- [Command](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger) : Activates when a player uses a command.
 #### **Intermediate**
-- [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger) : Activates when a player enter/exit the specified region
-- [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger) : This trigger can be used only via #CALL executor.
+- [Area](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger) : Activates when a player enters/exits the specified region.
+- [Named](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger) : This trigger can be used only via the #CALL executor.
 #### **Advanced**
-- [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger) : Activates when any events(This includes Custom Events created by third party plugins) occurs. 
-- [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger) : Activates when GUI is opened, clicked, or closed
-- [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger) : Repeat itself within specified interval
+- [Custom](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger) : Activates when any events(This includes Custom Events created by third party plugins) occur.
+- [Inventory](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger) : Activates when a GUI is opened, clicked, or closed.
+- [Repeating](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger) : Repeats itself within a specified interval.
 
 ## Organizing Triggers
 
@@ -18,7 +18,7 @@ For some triggers, you can organize them by putting them in folders (Ex. Trigger
 
 * Click/Walk Trigger
   * Just cut and paste the trigger and put them into sub-folders. The plugin will go into the folders and look for .trg files automatically.
-  * If two or more .trg file has the identical name, the first one found will be used, and the error message will indicate it happened.
+  * If two or more .trg files have an identical name, the first one found will be used, and the error message will indicate it happened.
 * Named Trigger
   * Written in the [Wiki](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
 * Other Triggers
