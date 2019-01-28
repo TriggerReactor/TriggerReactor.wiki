@@ -1,34 +1,37 @@
 번역이 곧 시작될 예정입니다.
 
-## IS Statement
+## IS 조건연산자
 
-When writing scripts, you will probably face the problem, such as what the specific entity's type is. One way to do it is like this: `IF entity.getType().name() == "ZOMBIE"` This use the Enum to check and process only if the `entity` is a zombie. But in some cases, you might want to use IF statement to filter all the creatures, not only a zombie. What would be the solution? you could use IF statement and add all possible monster types like this: `IF entity.getType().name() == "ZOMBIE" || entity.getType().name() == "CREEPER" || blahblah...` but this is way too tedious. And as developer ourselves, we want to find better way to solve it. **And the solution is using IS statement.**
+구문을 여러개 작성하다 보면, 우리는 특정한 엔티티의 타입이 무엇인지 판단해야 하는 상황이 한번씩은 옵니다. 그럴때마다 우리는 조건문을 사용하는데, 예를 들어, 특정 엔티티가 좀비인지 판별하고 싶을 때, 
+우리는 `IF entity.getType().name()` 을 사용, 즉 Enum을 사용하여 이 엔티티의 타입이 좀비인지를 판별합니다.  하지만 특정한 몇몇 상황에서는, 좀비뿐만이 아닌 모든것을 전부 포함시키고 싶을 때가 있습니다. 이럴 때는 어떻게 하는게 좋을까요? 아는대로라면, `IF entity.getType().name() == "ZOMBIE" || entity.getType().name() == "CREEPER" || 어쩌고 저쩌고...` 같이 모든 몹을 IF 조건문에 넣어서 판별해야 할 것입니다. 하지만 이 작업은 시간이 너무 오래걸리고 구문이 너무 복잡해집니다. 모든 몹들을 한번에 판별해내는, 마치 `IF entity.getTypeIn() == "MONSTER"` 처럼 할 수 있는게 없을까요? 우리 개발자들도, 이 문제에 대해서 심히 고민하고 해결할 방법을 연구하였습니다. **그리하여 해결책으로 나온 것이 바로 IS 조건 연산자입니다.
 
-### Understanding Instance
+### 인스턴스의 개념 이해하기
 
-In order to understand how IS statement work, you need to know at least some portion of how Java's Class hierarchy. [Zombie](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Zombie.html)(Click it to open the Javadoc), for example, you can see in the `All Superinterfaces:` list that one of the superclasses of Zombie is Monster. If you click on the Monster, in the `All Known Subinterfaces:` list, you probably will notice that the subclass of Monster is list of entities that can damage players, and that's what we are looking for. 
+IS 조건연산자가 어떻게 작동하는지 이해하기 위해서는, 먼저 자바 클래스 체계를 약간 알아야 합니다. [Zombie](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Zombie.html)(Click it to open the Javadoc) 엔티티를 예로 들어보자면, `All Superinterfaces` 라는 부분이 있고 거기에 **Monster** 이라는 것이 포함되어 있는 것이 보일겁니다. 그걸 클릭해보면 다시 `Interface Monster` 라는 것으로 이동되는데, 거기서 `All Known Subinterfaces` 라고 적힌 부분을 보면, 플레이어에게 데미지를 줄 수 있는 엔티티들, 즉 여러분들이 찾고 있던 **몬스터 리스트** 가 있는걸 볼 수 있습니다. 
 
-### Understanding Superclass and Subclass
+### 부모클래스와 자식클래스의 개념 이해하기
 
-- Superclass: superclass is the mother class. For example, if there is a class Animal, you can have subclasses of Animal, such as Pig, Dog, Cow, etc. It's some kind of circle that groups multiple classes together. In the above example, the Monster class was grouping all the entities that can harm players.
-- Subclass: Like already said, it's the child of the mother class. Zombie is subclass of Monster.
+- **부모클래스:** 부모클래스는 상위클래스 개념입니다. 예를 들어, `Animal`이라는 클래스가 있다면, 그 Animal 클래스는 **Pig, Dog, Cow, Sheep 등** 과 같은 **하위 클래스**를 가지고 있을겁니다. 즉 Animal 클래스는 동물에 속하는 Dog, Cow 등의 클래스들을 그룹화하는 일종의 원같은 존재입니다. 집합관계로 설명하자면, **자식 클래스는 부모클래스의 부분집합이며, 모든 자식클래스의 합집합은 부모클래스와 같습니다.**  위에서 사용한 예시에서 말해보자면, `Monster` 이라는 부모클래스는 플레이어에게 데미지를 입히는 모든 몹들을 자식 클래스로써 가지고 있습니다.
+- **자식클래스:** 이미 말했듯이, 자식 클래스는 부모클래스의 하위에 종속되어 있는 클래스입니다. 위에서 사용한 예시에서 말해보자면, Zombie 클래스는 Monster클래스의 자식클래스 입니다.
 
-### Using IS Statement
+### IS 조건 연산자 사용하기
 
-Let's bring the example at the top again. We want to filter entities only if they are a monster. But putting every single monster type in IF statement is tedious, and in the future version of Minecraft, there might be more monsters are introduced. You wouldn't want to add those monster every time when a new version of Minecraft come out.
+자 이제 제일 위에서 예로 들었던 것을 다시 상기해 봅시다. 우리는 특정 엔티티가 몬스터인지 판별하고 싶습니다. 그러나, IF 조건문으로 몬스터의 타입 이름 하나하나 전부 써넣는 것은 귀찮고 복잡할 뿐더러, 버전이 새롭게 출시되면 새로운 몬스터가 등장할 수도 있습니다. 예컨데, 새로운 버전이 나올때마다 몹 이름을 추가하고 싶지는 않을겁니다. 
 
-So, to go around, use IS statement:
+그래서, 그 해결책으로 바로 **IS 조건연산자**를 사용하는겁니다:
 
     IMPORT org.bukkit.entity.Monster
     IF entity IS Monster
-        do something if a monster...
+        <엔티티가 몬스터라면 실행할 구문>
     ENDIF
 
     IMPORT org.bukkit.entity.Player
     IF entity IS Player
-        do something if a player...
+        <엔티티가 플레이어라면 실행할 구문>
     ENDIF
 
-Notice that you have to IMPORT the class you want to use for IS statement. This is because you want to compare the type of entity directly with the exact class.
+**기억해야 할 점은, IS 조건연산자를 사용하기 위해서는 꼭 사용할 부모 클래스를 IMPORT를 통해 불러와야 한다는 것 입니다.** entity 그 자체를 바로 클래스와 비교시키는 행위이기 때문에 IMPORT를 통한 불러오기가 꼭 필요합니다.
 
-Plus, more the general the mother class is, the more IF statement will catch. For example, Monster is also a subclass of [Entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html)(open and check it yourself), so if you filter it like `IF entity IS Entity`, it is same as not using the IF statement as entity is always an Entity anyway.
+덧붙이자면, 더 광역적인, 즉 더 상위의 부모클래스를 불러온다면, 더 많은 자식 클래스를 포함하기 때문에 결과적으로 **IF문을 만족하는 경우가 더욱 늘어납니다.** 예를 들어, `Monster` 클래스 또한 [Entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html) 클래스의 자식클래스 입니다.(직접 열어서 확인해보세요), 그러므로 만약 필터를 `IF entity IS Entity` 식으로 작성했으면, 실질적으로 IF 조건문을 통한 필터는 없는 것과 같습니다. 그도그런게, entity는 어떤 경우가 됐던간에, 일단은 Entity라는 전제 하에 있기 때문입니다.
+
+- **역자 내용추가:** 부모클래스, 자식 클래스, 인스턴스가 이해가 되지 않으시면, 그냥 IS 조건연산자 사용시에 IMPORT가 필요하다는 점과 판단할 엔티티 종류를 알아놔야 한다는 것을 꼭 기억하시기 바랍니다.
