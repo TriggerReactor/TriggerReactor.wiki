@@ -3,7 +3,7 @@
 ### [Home](https://github.com/wysohn/TriggerReactor/wiki) ([한](https://github.com/wysohn/TriggerReactor/wiki/TriggerReactor_kr))
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions) ([한](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions_kr))
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
-### 특강. [How to use In-game Scripter](https://github.com/wysohn/TriggerReactor/wiki/InGame-Scripter)([한](https://github.com/wysohn/TriggerReactor/wiki/InGame-Scripter_kr))
+### S.L. [In-game Scripter](https://github.com/wysohn/TriggerReactor/wiki/InGame-Scripter)([한](https://github.com/wysohn/TriggerReactor/wiki/InGame-Scripter_kr))
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
 - List and usage of Triggers / 트리거 목록과 사용하는 방법
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
