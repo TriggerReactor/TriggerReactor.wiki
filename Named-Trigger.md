@@ -1,6 +1,6 @@
 _**This trigger can be used only via the #CALL executor. You can call a Named Trigger inside of a Named Trigger too, but don't ever call a named trigger inside of itself if you don't know what you are doing.  It could cause an infinite loop.**_
 
-There are no commands to create a named trigger. Instead, just create an empty file and start coding from there. 
+There are no commands to create a named trigger. Instead, just create an empty file and start coding from there. **Make sure your file has the .trg extension.**  If you want a named trigger called foo, the file should be named foo.trg
 
 ## Using Named Trigger
 
