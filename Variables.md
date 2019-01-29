@@ -1,9 +1,12 @@
 # Types of variables
 
-All variables(internal, local, global) can have different type, and you have to be aware the types. For basic, you only have to know about these three variables: **String, Number,** and **Boolean**. 
+All variables (internal, local, global) can have a different type, and you have to be aware the types. For basic usage, you only have to know about these three types: **String, Number,** and **Boolean**. 
 
 ## String
-String is some special datatype which represents collection of characters. Most importantly, String are wrapped with the double quotes. `"HI"`
+String is a special datatype which represents collection of characters. To define a set of characters as a String, wrap them in double quotes. `"HI"`
+
+## Number
+Pretty much self explanatory. This type encompasses any number, and because the Number type is a number just like its name, you can do arithmetic operations on it.
 
 For example, we might can have a Number 111 and a String "111". What are their difference? It becomes very obvious just looking at the example
 
@@ -13,11 +16,8 @@ Example Code:
     #MESSAGE 111 + 1 // 112
 
 Do you see the difference? For the String, the + sign appended the 1 to the end of it, but For Number, the + sign did arithmetic operation, so the result is 112. For String, + is not addition but **String Concatenation**, which will append whatever value next to + sign to the left String operand.
-
-## Number
-Pretty much self explanatory. This type regard any number, and because Number type is number just like its name, you can do arithmetic operations on it.
     
-Example Code
+Another example:
 
     //Notice the bracket is used to do arithmetic operation first instead of 
     //  String concatenation.
@@ -35,7 +35,7 @@ Example Code
     //For example, 2.0/5 or 2/5.0 will be 0.4
 
 ## Boolean
-Boolean is a special kind of type that has only two values: **true** and **false**. You will learn more about this in next chapter, [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions).
+Boolean is a special kind of type that has only two values: **true** and **false**. You will learn more about these in next chapter, [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions).
 
 # Local Variables
 
@@ -52,7 +52,7 @@ Here we are creating a new local variable, and are assigning the value of 5 to i
 
 -----------------
 
-We don't have to assign number, we can also assign other variables. We can also parse math expressions.
+Numbers aren’t the only variable type that can be assigned to a variable, other types can also be used.  We can also parse math expressions.
 
     temp2 = temp - 3
     #MESSAGE temp2
@@ -61,7 +61,7 @@ This would output **2**, because 5 - 3 equals 2.
 
 ----------------
 
-Variables can also hold other data types, such as strings. Strings are just a fancy term for **text**.
+Example of variable assignment with a String.  Strings are just a fancy term for **text**.
 
     temp3 = "text"
     #MESSAGE temp3
@@ -70,11 +70,11 @@ This would output "text".
 
 -----------------------
 
-Note that these kind of variables are temporary. When your script is complete, they will be deleted.
+Note that these kinds of variables are temporary. When your script is complete, they will be deleted.
 
 # Internal Variable
 
-Some variables are called **Internal Variable**, and they represents actual components of your server. For example, `player` variable pretty much exists in any Trigger, and this variable allow you to do bunch of operations related to the player. You may want to check [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods) for more detail, but it's not mandatory for now.
+Some variables are called **Internal Variables**, and they represent actual components of your server. For example, `player` variable pretty much exists in every Trigger, and this variable allow you to do operations related to the player. You may want to check [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods) for more detail, but it's not mandatory for now.
 
 ### WARNING!
 
@@ -82,7 +82,7 @@ The most important thing to point out is that you still can replace this `player
 
     player = 5.0
 
-You are going to lose access to all the player information within the trigger. So be careful not use any internal variables when creating local variables.
+You are going to lose access to all the player information within the trigger. So be careful not use any internal variable names when creating local variables.
 
 To find out what **internal variable** are available, there is/are section/sections under every Trigger wiki pages.
 
@@ -93,7 +93,7 @@ You will come across cases where simply putting in a single variable will not be
     age = 16
     #MESSAGE "My age is " + age + "."
 
-This would output "My age is 16." The double quotes tell TR that it is a string and to output the text as is. If there are no double quotes, TR will know that it is a variable. The plus sign is the **concatenation operator**. This adds the strings and variables together so it will output the full sentence.
+This would output "My age is 16." The double quotes tell TR that it is a string and to output the text as is. If there are no double quotes, TR will think that it is a variable. The plus sign is the **concatenation operator**. This adds the strings and variables together so it will output the full sentence.
 
     age = 16
     year = 2018
@@ -107,7 +107,7 @@ However, if you are not familiar with the order of operations, the **order is ju
 
 # Global Variables
 
-Global variables are very similar to local variables. The main differences is you can use them from anywhere in TR, and they will not disappear when your script is complete.
+Global variables are very similar to local variables. The main difference is that you can use them from anywhere in TR, and they will not disappear when your script is complete.
 
 ## Creating Global Variables
 
@@ -125,7 +125,7 @@ After running the script above, if you open up **var.yml** you will find the fol
     Plugin:
         Enabled: true
 
-This is how TR stores your global variables. It can be accessed from anywhere in TR. Notice how "Enabled" is a child node of "Parent". We use the "." operator to organize global variables in a yaml structure.
+This is how TR stores your global variables. It can be accessed from anywhere in TR. Notice how "Enabled" is a child node of "Plugin". We use the "." operator to organize global variables in a yaml structure.
 
 ### Global Variables Using Commands
 
@@ -159,17 +159,17 @@ Using this method, we can give each user their own variable based on their uuid.
 
 # Temporally Global Variable
 
-A temporary global variable is developed to address the problem where developers want to share a variable with multiple triggers, but they do not want it to be saved. This is useful to keep track of temporal information like player specific marks, such as pvp tag. If you think about pvp tag, it tags player who got hit by other so that when the player who is tagged log-out to prevent item drop, he or she can be punished. This clearly should not be saved permanently. Temporally Global Variable doesn't save the variables in the var.yml file, so it does not have any overhead, and you don't have to delete all the temporary variables as it will not be saved in var.yml.
+A temporary global variable is developed to address the problem where developers want to share a variable with multiple triggers, but they do not want it to be saved. This is useful to keep track of temporal information like player specific marks, such as pvp tag. A pvp tag is a tag a player gets when they get hit by another player. When the player who is tagged logs-out during combat to prevent inventory loss, he or she can be punished. Clearly, this information should not be saved permanently. Temorary Global Variables don’t save their content in var.yml, so it does not have any overhead, and you don't have to delete all the temporary variables as it will not be saved in var.yml.
 
 ## Usage
 
-Simply, put ? sign next to the { bracket.
+To create a temporary global variable, put a ? sign next to the { bracket.
 
 `{?"my.variable"} = 3`
 
 ## Characteristics
 
-Temporary Global Variable work just like the normal Global Varialbe, but it does not share same space with the normal Global Variable. For example, if you save 2 in a normal Global variable and 3 in Temporary Global Variable having the same name for both, they do not overwrap.
+Temporary Global Variables work just like the normal Global Variables, but they don’t share the same space with normal Global Variables. For example, if you save 2 in a normal Global variable and 3 in Temporary Global Variable with the same name, they do not overlap.
 
     {"my.variable"} = 2
     {?"my.variable"} = 3
@@ -181,11 +181,11 @@ Result:
     2
     3
 
-And obviously, the value 3 will be deleted as soon as the server shutdown as it's temporary.
+The value 3 will be deleted as soon as the server shuts down as it's temporary.
 
 # NULL
 
-**null** is special kind of value that indicates `not exists`. If the specified variable does not exist, it becomes **null**
+**null** is special kind of value indicating that a variable doesn’t exist.  If the specified variable does not have a value, it defaults to **null**.
 
     #MESSAGE test //null
     test = "yo"
