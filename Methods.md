@@ -1,17 +1,17 @@
 In Trigger Reactor, you can **directly** access the methods used by plugin developers. This means that there are virtually no limitations in what you can do with your scripts. 
 
-Working with methods does require some knowledge of java however. This article cover the basics that you will need to use them in your scripts.
+Working with methods does require some knowledge of Java however. This article cover the basics that you will need to use them in your scripts.
 
 ## What are Methods?
 
-What are the methods? A **method** is the term used by java to describe a function. Basically, a method is a small bit of code that does some kind of operation.
+What are the methods? A **method** is the term used by Java to describe a function. Basically, a method is a small bit of code that does some kind of operation.
 
 There are three kinds of methods used in TR:
 ### Common Methods
 
-These methods can be used in any trigger. 
+These methods can be used in any trigger.
 * A list of common methods can be found here: [Shared](https://wysohn.github.io/io/github/wysohn/triggerreactor/core/manager/trigger/share/CommonFunctions.html) [Bukkit](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) [Sponge](https://wysohn.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/CommonFunctions.html)
-* Notice that Bukkit or Sponge specific methods are almost the same to each other. 
+* Notice that Bukkit or Sponge specific methods are almost the same.
 
 
 ### Internal Variable Methods
@@ -73,7 +73,7 @@ For some methods, the brackets are not empty. For example `vault.give(Player pla
 So, if we put `vault.give(player, 200)`. 
 
 * **player** is an internal variable for whoever triggered the event, and it has a data type of `Player`. 
-* **200** is an integer or `int`. 
+* **200** is an integer or `int`. Integers are a positive or negative whole number; decimals will cause an error.
 
 This method would give the player who triggered the event 200 in-game currency.
 
@@ -81,7 +81,7 @@ This method would give the player who triggered the event 200 in-game currency.
 
 The **Modifer and Type** is the return data type. This is what what the method will output.
 
-* Int, short, long, and double are all child classes of Number. You can do any mathematical operations on them, like a number, but keep in mind that you cannot input a double, when the method is asking for int.
+* Int, short, long, and double are all child classes of Number. You can do any mathematical operations on them, like a number, but keep in mind that you cannot input a double when the method is asking for an int because doubles can be a decimal number while ints cannot.
 
 * Void means that the method does not return a value. These methods are usually for doing an actual function (eg. giving money to a player) rather than that getting data to work with (eg. getting a players balance).
 
@@ -93,7 +93,7 @@ You can invoke multiple methods in a single line by putting in additional dot op
 
 ## Handling Enum
 
-Sometimes a data type will be an enumeration or **enum**. An enum is a list of values that a method will allow as an input.
+Sometimes a data type will be an enumeration or **enum**. An enum is a pre-defined list of values that a method will allow as an input.
 
 For example:
 * The [Statistic](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html) enum is a list of available stats. 
