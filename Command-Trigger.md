@@ -20,8 +20,8 @@ For example, to edit our hi trigger:
 
     /trg cmd hi
 
-You can also edit the trigger by locating it in the server files, edit the file, then do `/trigger reload`.
-Delete the trigger by doing `/trigger delete cmd <command>`, or by deleting in the server files.
+You can also edit the trigger by locating it in the server files, editing the file, then running `/trg reload`.
+Delete the trigger by doing `/trg delete cmd <command>`, or by deleting in the server files.
 
 
 ## Internal Variables
