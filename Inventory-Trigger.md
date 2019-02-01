@@ -1,6 +1,6 @@
 _**Activates when GUI is opened, clicked, or closed**_
 
-In the new design, there will be one .yml file which saves the Size of inventory, and pre-defined items for the inventory. Then, you have one flat file that has same name as the .yml file; that is the actual code file. Unlike the previous design, you have to specify the slot numbes yourself when you add items and define the behaviors depending on the number of slot.
+In the new design, there will be one .yml file which saves the Size of the inventory, and pre-defined items for the inventory. Then, you will have one flat file that has same name as the .yml file with the actual code file. Unlike the previous design, you have to specify the slot numbes yourself when you add items and define the behaviors depending on the slot number.
 
     plugins/TriggerReactor/InventoryTrigger/Test.yml
     plugins/TriggerReactor/InventoryTrigger/Test.trg
@@ -22,7 +22,7 @@ TIP) Even though you can one line code like this:
 
     /trg i Test create 54 #MESSAGE "HI"
 
-It's not recommended as it will run every time the inventory opens, gets clicked on, and closes. There is a specific variable to distinguish what has 'triggered' this trigger, so I highly recommend to write your code in in-game code editor or notepad etc.
+It's not recommended to define inventory triggers in this way as it will run every time the inventory opens, is clicked on, and closes. There is a specific variable you can use to distinguish what 'triggered' this trigger, so I highly recommend to write your code in in-game code editor or notepad etc.
 
 ### Trigger behavior (since 0.1.8)
 
@@ -40,7 +40,7 @@ and so on.
 You might wonder how three events are handled while having only one trigger; the answer is multi-threading. You don't have to understand what 'multi-threading' is, but you have to know that every time a trigger is activated, the script runs inside of its own 'task,' and that task is seperate than any other tasks that are running.  For example, if you click the first item in an inventory, and you click it again, then you have total of two 'tasks' running at the same time that do the exact same thing. They run concurrently! 
 
 ### Concurrency issue
-Most of time, you don't want two identical tasks running at the same time. Imagine the following scenario: You have created a slot machine game with Inventory Trigger, and if people can activate the start button while the previous one is already running, then they have no delay between every game. That's why you need to stop this using local variable. Unlike other triggers, any local variables will be preserved for the 'inventory' until it is closed. For example:
+Most of time, you don't want two identical tasks running at the same time. Imagine the following scenario: You have created a slot machine game with Inventory Trigger, and if people can activate the start button while the previous one is already running, then they have no delay between every game. That's why you need to stop this using a local variable. Unlike other triggers, any local variables will be preserved for the 'inventory' until it is closed. For example:
 
     IF trigger == "click"
         IF slot == 0
@@ -132,13 +132,12 @@ To reset lore
 
 ### Color
 
-You might wonder why the color is not shown but the & sign and color code
+You might wonder why the color is not shown but the & sign and color code are.
 
-the reason is because TriggerReactor will not change it to color code unless you put them into Inventory Trigger
+the reason is because TriggerReactor will not evaluate the color code until the item is displayed in an Inventory Trigger.
+This is because adding color code right into the item is troublesome when it comes to saving them into the yml file.
 
-this is because adding color code right into the item is troublesome when it comes to save them into yml file.
-
-some UTF-8 symbols doesn't work with text editors, and minecraft color code is one of them.
+Additionally, UTF-8 symbols don’t work with some text editors, and minecraft’s color code symbol is a UTF-8 symbol.
 
 
 ### Long example
