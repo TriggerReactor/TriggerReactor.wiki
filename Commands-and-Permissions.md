@@ -48,7 +48,7 @@ _/trg misc -> /trg item_
 
 ## Aliases
 
-* **trg**: trigger, triggerreactor
+* **trg**: triggerreactor
     * **walk**: w
     * **click**: c
     * **command**: cmd
