@@ -1,6 +1,6 @@
 _**Activates when GUI is opened, clicked, or closed**_
 
-In new design, you will have one .yml file which saves the Size of inventory, and pre-defined items for the inventory. Then, you have one flat file that has same name with .yml file; that is the actual code file. Unlike the previous design, you have to specify the slot number yourself and define the behaviors depends on the number of slot.
+In the new design, there will be one .yml file which saves the Size of inventory, and pre-defined items for the inventory. Then, you have one flat file that has same name as the .yml file; that is the actual code file. Unlike the previous design, you have to specify the slot numbes yourself when you add items and define the behaviors depending on the number of slot.
 
     plugins/TriggerReactor/InventoryTrigger/Test.yml
     plugins/TriggerReactor/InventoryTrigger/Test.trg
@@ -22,11 +22,11 @@ TIP) Even though you can one line code like this:
 
     /trg i Test create 54 #MESSAGE "HI"
 
-It's not recommended as it will run every time on inventory open, inventory click, and inventory close. There is a specific variable to distinguishing what has 'triggered' this trigger, so I highly recommend to write your code in in-game code editor or notepad etc.
+It's not recommended as it will run every time the inventory opens, gets clicked on, and closes. There is a specific variable to distinguish what has 'triggered' this trigger, so I highly recommend to write your code in in-game code editor or notepad etc.
 
 ### Trigger behavior (since 0.1.8)
 
-For in depth explanation, there are three possible events that can trigger Inventory Trigger: open, click, and close. These are defined in variable name 'trigger,' and you should use IF statement to differentiate them.
+There are three possible events that can an trigger Inventory Trigger: open, click, and close.  The internal variable 'trigger' will change depending on which one triggered the script, and you can use an IF statement to differentiate them.
 
     IF trigger == "open"
         ...
@@ -37,10 +37,10 @@ For in depth explanation, there are three possible events that can trigger Inven
 
 and so on.
 
-But you might wonder how three events are handled while having only one trigger; the answer is behind the multi-threading. You don't have to understand what 'multi-threading' is. What you have to know is that every time when a trigger is activated, they are translated into a 'task,' and that task is different than the other 'task' that has activated by another. For example, you may can click item in the 0 index of the inventory, and you click it again, then you have total of two 'tasks' running at the same time that does the exact same thing. They run concurrently! 
+You might wonder how three events are handled while having only one trigger; the answer is multi-threading. You don't have to understand what 'multi-threading' is, but you have to know that every time a trigger is activated, the script runs inside of its own 'task,' and that task is seperate than any other tasks that are running.  For example, if you click the first item in an inventory, and you click it again, then you have total of two 'tasks' running at the same time that do the exact same thing. They run concurrently! 
 
 ### Concurrency issue
-But most of time, I'm pretty sure that you don't want two exact same 'tasks' running at the same time. Imagine the following scenario: You have created a slot machine game with Inventory Trigger, and if people can activate the start button while the previous one is already running, then they eventually have no 'delay' between every game. That's why you need to stop this using local variable. Unlike other triggers, any local variables will be preserved for the 'inventory' until it is closed. For example:
+Most of time, you don't want two identical tasks running at the same time. Imagine the following scenario: You have created a slot machine game with Inventory Trigger, and if people can activate the start button while the previous one is already running, then they have no delay between every game. That's why you need to stop this using local variable. Unlike other triggers, any local variables will be preserved for the 'inventory' until it is closed. For example:
 
     IF trigger == "click"
         IF slot == 0
@@ -70,29 +70,27 @@ In this case, the start button in slot index 0 will start the FOR loop for 10 se
 
 Basically, it stops the trigger right away if isRunning is set to true. Whenever the FOR loop of previous 'task' is done, the isRunning will set back to false, so user can click the slot 0 button again.
 
-**This is possible because all the ''tasks'' share the variables together. So you can safely assume that the isRunning will be both shared between two ''tasks''**
+**This is possible because all the tasks share the variables together. So you can safely assume that the isRunning will be both shared between two tasks**
 
 There are a lot of variations to do it, so take your time to come up with the best solution!
 
-**WARNING! Do not put infinite loop inside the trigger == "close" section. open or click section are safe to use infinite loop because the trigger will just stop when the inventory closes, but TriggerReactor cannot automatically stop the "close" section because it starts after the inventory closes.**
+**WARNING! Do not put an infinite loop inside the trigger == "close" section. It’s safe to put infinite loops inside of the open or click sections because the trigger will just stop when the inventory closes, but TriggerReactor cannot automatically stop the "close" section because it starts after the inventory closes.**
 
-But you are encouraged to put infinite loop inside the "open," so you can update the item, title, or lore real time. This can be useful if you want to implement animation for your inventory trigger. **But use #WAIT to give some interval is must! Without the #WAIT, it will be updated too fast, and it can suck up all the CPU usage.**
+However, you are encouraged to put infinite loop inside the "open," so you can update the item, title, or lore in real time. This can be useful if you want to implement animation for your inventory trigger. **If you use an infinite loop inside of the open section, use #WAIT to give some delay between loop iterations! Without the #WAIT, the inventory will be updated too fast, and it can suck up all the CPU usage.**
 
 ### Adding icon
 
 Now you made your Inventory Trigger, you need to add the icon that will be shown to the users.
 
-to do so, try the following command
+to do so, try the following command while holding an item:
 
     /trg i Test item 0
 
-Notice that the index of Inventory starts from 0 not 1.
-
-When you are using /trg i Test item 0 command, you should be holding item that you want to add as an icon
+Notice that the index numbers of Inventories start at 0 not 1.
 
 ### Deleting icon
 
-Simply, use the same command as add command, but this time, do not hold anything on your hand.
+Simply use the same command as add command, but this time, do not hold anything on your hand.
 
     /trg i Test item 0
 
