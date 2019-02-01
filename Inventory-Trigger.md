@@ -118,19 +118,19 @@ You can set title and lore using simple command provided by TriggerReactor
 
 To change title
 
-    /trg misc title &aMyTitle
+    /trg item title &aMyTitle
 
 To add lore
 
-    /trg misc lore add &6Lore1
+    /trg item lore add &6Lore1
 
 To delete lore
 
-    /trg misc lore remove 0
+    /trg item lore remove 0
 
 To reset lore
 
-    /trg misc lore set 0 &7New lore!
+    /trg item lore set 0 &7New lore!
 
 ### Color
 
