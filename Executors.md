@@ -71,6 +71,7 @@ Execute a named trigger.
 
 ### #GUI `#GUI "MainMenu"`
 Opens an inventory trigger.
+If the player already has an inventory open, that inventory will close.
 
 ### #CANCELEVENT `#CANCELEVENT`
 Cancel the event that has activated the trigger.
