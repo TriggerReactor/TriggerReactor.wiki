@@ -39,24 +39,18 @@
 
 .
 # In-game Editor
-**In-game Editor**는 TR의 대표적인 기능중 하나입니다. 기존에 사용하던 여러 스크립팅 플러그인들은 구문을 한줄한줄 추가하고 view 커맨드를 통해서 확인하거나, 아얘 게임 내에서 작성이 불가능했습니다. 이 방법은 구문을 몇줄 추가하고 확인하는 과정을 반복하기 때문에 매우 번거로웠습니다. 이를 이미 알고있는 우리 개발자들은 이러한 단점을 보완하기 위하여 **인게임에서도 채팅을 이용하여 윈도우의 메모장처럼 구문을 자유롭게 작성하고, 지울 수 있는, 이른바 "인게임 에디터"를 선보였습니다.**
+**In-game Editor** is one of the greatest way to write down your script of TR in the game directly. Many scripting plugins ,except for TR, are really inconvenient for scripting in game. VT's scripting way, for example, is "write each line and confirm if the script was written correctly". In my view, this is too onerous and tedious for TR developer. TR's In-game Editor can solve this problem. With this, you can use Minecraft's chat window as Notepad++.
 
-### In-game Editor은 어디서 볼 수 있나요?
-**In-game Editor**는 사용자가 구문작성을 더욱 편리하게 할 수 있도록 만들어 주기 위해 탄생하였습니다. 즉, **In-game Editor는 인게임에서 구문을 작성하는 트리거를 만들 경우, 바로 사용할 수 있도록 설정되어 있습니다.**
 
-**인게임에서 대부분 구문을 작성하는 트리거는 다음과 같습니다:**
-- **클릭 트리거**
-- **워크 트리거**
-- **커맨드 트리거**
-- **커스텀 트리거**
+### Where can I use In-game Editor?
+**In-game Editor** was born for convenience of TR developer's scripting. In other words, you can use In-game Editor whatever you can create in the game. But, as you know,  Named Trigger has no command for it. That's why Named Trigger isn't possible to be edited with In-game Editer. Just like this.
 
-_사실 **Named Trigger** 이외에는 전부 인게임 에디터를 사용합니다. 하지만 제시된 4개의 트리거를 가장 많이 사용하기에 해당 본문에 서술한 점 양해 부탁드립니다._
+## Usage of In-game Editor
 
-## In-game Editor 사용하기
+Let's learn this with examples.
+I used Click Trigger, because it is the most frequently used one.
 
-가장 In-game Editor 사용빈도가 높은 Click Trigger 을 예시로 하여 설명하도록 하겠습니다.
-
-**먼저, 구문을 입력하기 위해서 다음과 같이 입력합니다.**
+**First of all, Type the command below if you want to enter In-game Editing Mode.**
 
     /trg c
 
