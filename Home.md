@@ -20,7 +20,7 @@ TriggerReactor is an advanced scripting plugin by wysohn. It is inspired by Vari
 ## Support
 
 Please join our discord if you need help, have suggestions, or just want to say hello! 
-**When you join the discord channel, you should select your language first.
+**When you join the discord channel, you should select your language first.**
 
 * Discord: https://discord.gg/U3pyUYc
 
