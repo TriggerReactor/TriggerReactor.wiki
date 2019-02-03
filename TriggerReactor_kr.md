@@ -19,8 +19,7 @@ TriggerReactor는 wysohn의 고급 스크립팅 플러그인입니다. VT (Varia
 
 TR을 하시면서 도움이 필요할 때, 기능을 제안하고 싶을 때, "ㅎㅇ!"를 외치고 싶을 때, 저희 디스코드에 참여하세요!
 카카오톡을 사용하신다면? 카카오톡 TR 공식 오픈채팅에서도 도움을 받을 수 있습니다!
-* 영어: https://discord.gg/Df8vgut
-* 한국어: https://discord.gg/KubaFcd
+* 디스코드: https://discord.gg/U3pyUYc
 * 카카오톡 오픈채팅: https://open.kakao.com/o/gMblUbdb
 
 ## 도움되는 링크들
