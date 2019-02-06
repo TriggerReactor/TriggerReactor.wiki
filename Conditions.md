@@ -1,4 +1,4 @@
-Conditions in Trigger Reactor are very powerful. You can compare any two values together and run scripts based on whether it passes or not.
+Conditions in Trigger Reactor are very powerful. You can compare any two values and run scripts based on whether or not a condition is met.
 
 # Creating Conditions
 
@@ -15,11 +15,11 @@ A boolean expression is an expression that can be either **TRUE** or **FALSE**. 
 |a >= b|a is greater than or equal to b|
 |a <= b|a is less than or equal to b|
 
-**The result will be always boolean value.** `1 == 1 will become true` `1 > 5 will become false`
+**The result will always be a boolean value.** `1 == 1 will become true` `1 > 5 will become false`
 
 Here are some examples of valid boolean expressions.
 
-* `$isop` - This placeholder is **boolean** itself. You do not need any comparison in fact
+* `$isop` - This placeholder is **boolean** itself. You do not need any comparison.
     * `$isop` is identical to `$isop == true`
 * `myLocalVariable != 10` - Checks if local variable does not equal 10.
 * `{"myGlobalVariable"} >= 10` - Checks if global variable is greater or equal to 10.
@@ -68,42 +68,42 @@ Here comes the IF statement! This is where things gets really fun. Now you are f
         <codes to run if none of the booleans in above are true.>
     ENDIF
 
-* If you started your IF statement, you need to specify ENDIF to denote where is the end of the IF statement.
-* ELSEIF and ELSE statement can be omitted if you do not want it
+* If you started your IF statement, you need to specify ENDIF to denote where the end of the IF statement is.
+* ELSEIF and ELSE statement can be omitted if you do not want them.
 
 ## Example
 
-Well, lets take a look at the example!
+Let’s take a look at the example!
 
-    IF takeItem(player, 265, 1) -- 1
-        #SOUND player.getLocation(), LEVEL_UP, 1.0, 1.0 -- 2
-        #CMDCON "econ add "+player.getName()+" 10" -- 3
-        #MESSAGE "&aSold!" -- 4
-    ELSE -- 5
-        #MESSAGE "&cYou do not have an iron." -- 6
-    ENDIF -- 7
+    IF takeItem(player, 265, 1) // 1
+        #SOUND player.getLocation(), LEVEL_UP, 1.0, 1.0 // 2
+        #CMDCON "econ add "+player.getName()+" 10" // 3
+        #MESSAGE "&aSold!" // 4
+    ELSE // 5
+        #MESSAGE "&cYou do not have an iron ingot." // 6
+    ENDIF // 7
 
 1. `IF takeItem(player, 265, 1)`
 
-First, takeItem() is one of the function you can find in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html).
+First, takeItem() is one of the functions you can find in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html).
 
 In CommonFunctions, you might wonder "what the heck are these?" But don't worry! **you don't have to know every single part of them**. All you need to look at is the **Method Summary**.
 
-Under **Method Summary**, you will be able to find _takeItem(Player player, int id, int amount)_ somewhere towards the bottom of the list. You still do not have to worry about all of the components. All you need to understand is that **its type is boolean**, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because takeItem()'s type is **boolean**, **you can use it in IF statement**.
+Under **Method Summary**, you will be able to find _takeItem(Player player, int id, int amount)_ somewhere towards the bottom of the list. You still do not have to worry about all of the components. All you need to understand is that **its type is boolean**, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because takeItem()'s type is **boolean**, **you can use it in an IF statement**.
 
-Now, just in your intuition, we know that **boolean** is just the value **true** or **false**; what true or false will mean for takeItem() function? Obviously, **it will be true if it successfully take item from the player, but if it fails, it will be false instead.**
+You already know that **boolean** is just the value **true** or **false**, but what true or false will mean for the takeItem() function? **It will be true if it successfully takes the item from the player, but if it fails, it will be false instead.**
 
 2. `IF takeItem() was true`
 
-I think you already got the idea. IF takeItem() is true, we can assume that takeItem() took item id with 265 and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
+You get the idea: IF takeItem() is true, we can assume that takeItem() took item id with 265 and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
 
 3. `IF takeItem() was false`
 
-IF takeItem() was false, we can make only one conclusion: The player doesn't have enough amount of item. In this case, player doesn't have item with id 265 at all. Therefore, code 6 will run as **ELSE statement will run if any of IF or ELSEIF statement doesn't have boolean value true**
+IF takeItem() was false, we can make only one conclusion: The player doesn't have enough of the item. In this case, the player doesn't have item 265 at all. Therefore, line 6 will run because **the ELSE statement will run if any of the IF or ELSEIF statements don’t evaluate to true**
 
 4. `ENDIF`
 
-Like I said, if you use IF statement, always close it with ENDIF.
+Marks the end of the IF statement at line 1.
 
 ### Boolean Placeholders
 Do you remember the Boolean type Placeholders (like $isop)? You can plug anything in the place of \<boolean> if the type of it is **boolean**. 
@@ -116,7 +116,7 @@ Do you remember the Boolean type Placeholders (like $isop)? You can plug anythin
         #MESSAGE "dang, you have nothing. Sorry!"
     ENDIF
 
-And obviously, implement what you've learned from this chapter to create boolean value yourself!
+You can also use non-Boolean placeholders combined with a Boolean operator to create a Boolean value yourself!
 
     IF $playername == "wysohn"
         #MESSAGE "your name is wysohn"
@@ -140,7 +140,7 @@ And obviously, implement what you've learned from this chapter to create boolean
         #MESSAGE "&aI am on top of the nether!!"
     ENDIF
 
-## Can IF statement be inside the IF statement?
+## Can an IF statement be inside another IF statement?
 
 Of course. Any kind of statement (like loops you will learn in later chapter) can be inside of another statement.
 
@@ -155,7 +155,7 @@ Of course. Any kind of statement (like loops you will learn in later chapter) ca
 
 For the above code, what can you expect?
 
-If any x value is less than 10, it will pass the `IF x < 10`, but it might not pass inner IF `IF x < 6`. Confusing? Lets put some number in the x.
+If any x value is less than 10, it will pass the `IF x < 10`, but it might not pass inner IF `IF x < 6`. Confusing? Lets put a some different values into x to see what happens:
 
 * Case 1) `x = 11`
 In this case, x < 10 will become false as 11 is bigger than 10. Therefore, the code inside it will never run, and the `IF x < 6` will have no chance to be executed at all.
@@ -166,9 +166,9 @@ Result:
     
 
 * Case 2) `x = 8`
-Now in this case, x < 10 will become true; therefore, codes in it will be executed. But how about the inner IF statement? we still have 8 in x, so if we compare x < 6, it will become false as 8 is bigger than 6. Therefore codes in the inner IF statement will be ignored. Like I keep reminding you, I ended this IF statement with ENDIF already.
+Now in this case, x < 10 will become true; therefore, codes in it will be executed. But how about the inner IF statement? we still have 8 in x, so if we compare x < 6, it will become false as 8 is bigger than 6. Therefore codes in the inner IF statement will be ignored.
 
-However, `#MESSAGE "x is smaller than 10"` doesn't belong to the inner statement (as we already used ENDIF to denote the end of inner IF statement), it will be still executed. Therefore, player will see the message `x is smaller than 10`.
+However, since `#MESSAGE "x is smaller than 10"` doesn't belong to the inner IF statement, (it’s outside of the ENDIF that matches the inner IF statement) it will be still executed. Therefore, the player will see the message `x is smaller than 10`.
 
 Result:
 
@@ -211,13 +211,13 @@ is identical to
 
 ### Rules
 
-Assuming you are using the IF statement like below
+If you are using the IF statement like below:
 
     IF value
         ...
     ENDIF
 
-There are some rules apply for this case.
+There are some rules about how non-Booleans are handled in that case:
 
 _**1) IF value is boolean**_
 
@@ -225,11 +225,11 @@ In this case, the value can be either true, false, or null. By using the above s
 
 _**2) IF value is number**_
 
-In this case, the **value will be false if and only if 0**(or 0.0 if decimal). All **other values will be treated as true.** If you are familiar with C language, it's same concept.
+In this case, the **value will be false if and only if 0**(or 0.0 if decimal). All **other values will be treated as true.** If you are familiar with the C programming language, it's the same concept.
 
 _**3) IF value is other than null**_
 
-For this last case, anything other than the special condition listed above, **if the value is not null, it's always true. **
+If none of the other rules above apply to the value, **if the value is not null, it's always true. **
 
 # Examples
 
