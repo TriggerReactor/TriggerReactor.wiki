@@ -28,88 +28,90 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$health|숫자|현재 플레이어의 체력|
 |$maxhealth|숫자|현재 플레이어의 최대 체력|
 |$food|숫자|현재 플레이어의 배고픔|
-|$air|숫자||
-|$exp|숫자||
-|$explevel|숫자||
-|$isop|불리언(Boolean)|플레이어가 오피인지(참이면 true)|
-|$isflying|불리언(Boolean)|플레이어가 날 수 있는 상태인지(참이면 true)|
-|$issprinting|불리언(Boolean)|플레이어가 달리고 있는지|
-|$isburning|불리언(Boolean)|플레이어가 불에 타고 있는지|
-|$issneaking|불리언(Boolean)|플레이어가 웅크리고 있는지|
+|$air|숫자|현재 플레이어의 숨(물방울)|
+|$exp|숫자|현재 플레이어의 experience point(경험치)|
+|$explevel|숫자|현재 플레이어의 경험치 레벨|
+|$isop|불리언(Boolean)|플레이어가 오피인지의 여부|
+|$isflying|불리언(Boolean)|플레이어가 날 수 있는 상태인지의 여부|
+|$issprinting|불리언(Boolean)|플레이어가 달리고 있는지의 여부|
+|$isburning|불리언(Boolean)|플레이어가 불에 타고 있는지의 여부|
+|$issneaking|불리언(Boolean)|플레이어가 웅크리고 있는지의 여부|
 |$haseffect:{문자열}|불리언(Boolean)|`IF $haseffect:"LUCK"` [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/potion/PotionEffectTypes.html)|
-|$emptyslot|숫자|첫번째로 빈 슬롯을 찾아냅니다. -1 은 모든 인벤이 꽉차있다는 것입니다.|
-|$emptyslots|숫자|빈 슬롯들을 찾아냅니다.|
+|$emptyslot|숫자|첫번째로 빈 슬롯을 찾아내 슬롯번호를 숫자로 반환함. 모든 인벤이 꽉차있을 경우, -1이 반환됨.|
+|$emptyslots|숫자|빈 슬롯들을 반환함|
 
 ### 위치(Location)
 |Placeholder|타입|참고|
 |:------|:------|:------|
-|$playerloc|문자열|예시 반출 내용) `someworld@100,10,100`|
-|$playerlocexact|문자열|예시 반출 내용) `someworld@100.5,10.34,233.55`|
-|$x|숫자|블록 좌표. _소수점이 없습니다_|
-|$y|숫자|블록 좌표. _소수점이 없습니다_|
-|$z|숫자|블록 좌표. _소수점이 없습니다_|
-|$biome|문자열||
+|$playerloc|문자열|플레이어의 위치를 반환함. **예시 반출 내용)** `someworld@100,10,100`|
+|$playerlocexact|문자열|플레이어의 위치를 정확하게 반환함. **예시 반출 내용)** `someworld@100.5,10.34,233.55`|
+|$x|숫자|플레이어의 위치에서 x좌표값을 반환. _소수점이 없음_|
+|$y|숫자|플레이어의 위치에서 y좌표값을 반환. _소수점이 없음_|
+|$z|숫자|플레이어의 위치에서 z좌표값을 반환. _소수점이 없음_|
+|$biome|문자열|플레이어가 위치한 곳의 바이옴 이름을 반환.|
 
 ### 월드(World)
 |Placeholder|타입|참고|
 |:------|:------|:------|
-|$time|숫자||
-|$worldname|문자열||
-|$blockname:{월드이름}:{x}:{y}:{z}|문자열:숫자:숫자:숫자||
+|$time|숫자|현재 플레이어가 있는 월드의 시간을 반환함(틱단위, 하루는 24000틱)|
+|$worldname|문자열|현재 플레이어가 있는 월드의 이름을 반환함|
+|$blockname:{월드이름}:{x}:{y}:{z}|문자열| {월드이름}의 이름을 가진 월드의 {x}, {y}, {z} 위치에 있는 블럭의 이름을 반환함|
 
 ### 서버(Server)
 |Placeholder|타입|Remark|
 |:------|:------|:------|
-|$onlineplayers|숫자||
-|$tps|숫자|0 ~ 20.0|
+|$onlineplayers|숫자|현재 동시접속자의 수를 반환함|
+|$tps|숫자|현재 tps(Transaction Per Second) 를 반환함 **0 ~ 20.0 사잇값 반환**|
 
 ### 아이템(Items)
 |Placeholder|타입|참고|
 |:------|:------|:------|
-|$helditemname|문자열|들고 있는 아이템의 메테리얼(material) 이름(`"IRON_INGOT"`)|
-|$helditemdisplayname|문자열|들고 있는 아이템의 표시된 이름 (있을 경우)|
-|$helditemid|숫자|들고 있는 아이템의 아이디|
-|$helditemlore:{숫자}|문자열|`IF $helditemlore:0 == "+100 damage"`|
-|$helditemhasenchant:{문자열}|불리언(Boolean)|`IF $helditemhasenchant:"LUCK"`|
-|$helditemhasenchant:{문자열}:{숫자}|불리언(Boolean)|`IF $helditemhasenchant:"LUCK":1`|
+|$helditemname|문자열|들고 있는 아이템의 메테리얼(material) 이름을 반환 **예:**(`"IRON_INGOT"`)|
+|$helditemdisplayname|문자열|들고 있는 아이템의 표시된 이름을 반환 (있을 경우)|
+|$helditemid|숫자|들고 있는 아이템의 아이디를 반환|
+|$helditemlore:{숫자}|문자열|{숫자} 번째의 lore에 적힌 내용을 반환. **index 기준**`IF $helditemlore:0 == "+100 damage"`|
+|$helditemhasenchant:{문자열}|불리언(Boolean)|{문자열}에 적힌 인첸트가 들고있는 아이템에 적용되어 있는지의 여부를 반환함 `IF $helditemhasenchant:"LUCK"`|
+|$helditemhasenchant:{문자열}:{숫자}|불리언(Boolean)|{문자열}에 적힌 인첸트의 {숫자} 레벨의 인첸트가 들고있는 아이템에 적용되어 있는지의 여부를 반환함`IF $helditemhasenchant:"LUCK":1`|
 
-* 1 미만의 레벨을 가진 $helditemhasenchant는 무시됩니다.
+**1 미만의 레벨을 가진 $helditemhasenchant는 무시됨**
 
 ### Vault
 |Placeholder|타입|참고|
 |:------|:------|:------|
-|$group|문자열|펄미션 그룹 **Vault가 요구됩니다!**|
-|$haspermission:{문자열}|불리언(Boolean)|`IF $haspermission:"some.per.mission"`|
-|$money|숫자|`#MESSAGE "you have "+$money+" dollars!"`|
-|$prefix|문자열||
-|$suffix|문자열||
+|$group|List|플레이어의 펄미션 그룹 리스트 반환. List는 [Array](https://github.com/wysohn/TriggerReactor/wiki/Array_kr) 참고  **Vault가 무조건 필요함**|
+|$haspermission:{문자열}|불리언(Boolean)|플레이어가 {문자열}에 입력한 펄미션을 가지고 있는지의 여부를 반환함.`IF $haspermission:"some.per.mission"`|
+|$money|숫자|현재 플레이어가 소유하고 있는 돈의 액수를 반환함.`#MESSAGE "you have "+$money+" dollars!"`|
+|$prefix|문자열|플레이어의 prefix를 반환함|
+|$suffix|문자열|플레이어의 suffix를 반환함|
 
 ### Mysql
 |Placeholder|타입|참고|
 |:------|:------|:------|
-|$mysql:{문자열}|*Depends|제공된 키와 관련된 mysql에서 값을 가져옵니다.|
+|$mysql:{문자열}|*Depends|제공된 키와 관련된 mysql에서 값을 가져와 반환함|
 
-_*반출되는 값은 [#MYSQL](https://github.com/wysohn/TriggerReactor/wiki/Executors#mysql-mysql-myvalue-hoho)에서 Executor의 사용에 따라 달라질 수 있습니다._
+_*반환되는 값은 [#MYSQL](https://github.com/wysohn/TriggerReactor/wiki/Executors#mysql-mysql-myvalue-hoho)에서 Executor의 사용에 따라 달라질 수 있음._
 
-* 고오급 기술:
-    * TR에사 풀링된 것을 사용하더라도, MYSQL는 비동기적(async) 트리거에서 사용하는것이 가장 정확합니다.
+* 고급 기술:
+    * TR에서 풀링된 것을 사용하더라도, MYSQL는 비동기(Async)로 설정된 트리거에서 사용하는것이 가장 정확함.
 
 ### 특수
 |Placeholder|타입|참고|
 |:------|:------|:------|
-|$random:{숫자}|숫자|`#MESSAGE "0~5. 뭘까요?: "+$random:6`|
-|$random:{숫자}:{숫자}|Number|`#MESSAGE "1~7. 뭘까요?: "+$random:1:7`|
-|$currenttimeseconds|숫자|현재 시각(1970.01.01 이후) 초단위로 구해냅니다. 예) 2018년 11월 2일 2시 30분 : `1541136600`|
+|$random:{숫자}|숫자| 0부터 {숫자}-1 까지 중에서 랜덤으로 정수를 반환함.`#MESSAGE "0~5. 뭘까요?: "+$random:6`|
+|$random:{숫자A}:{숫자B}|숫자|{숫자A}부터 {숫자B}까지 중에서 랜덤으로 정수를 반환함.`#MESSAGE "1~7. 뭘까요?: "+$random:1:7`|
+|$currenttimeseconds|숫자|현재 시각을 1970.01.01 이후부터 초단위로 얼마나 흘렀는지 반환합니다. **예)** 2018년 11월 2일 2시 30분 : `1541136600`|
+|$round:{숫자}:{소숫점 아래 자리}|숫자|{숫자}에 적은 값을 {소숫점 아래 자리}까지 반올림하여 반환함. **예)** `$round:1.3449:2` = 1.35|
+|$packlist:{값 형식}:{값}:{값}:.....:{값}|List|{값 형식}을 따르는 List를 생성하여 index 0부터 {값}을 차례대로 넣어 List 자체를 반환함. {값}에 아무것도 적지 않으면 빈 배열이 생성됨. **주의: 값 형식과 맞는 값을 입력해야 함**|
 -----------------------------------
 
-## 플랜(Planned)
+## 추가예정(Planned)
 
-**현재 지원하지 않는 기능입니다!! =(**
+**현재 지원하지 않는 기능으로 추가 예정중에 있는 플레이스 홀더 목록**
 
 |Placeholder|타입|
 |:------|:------|
 |$server_name:{문자열}|불리언(boolean)|
-|$server_motd:{문자영}|불리언(boolean)|
+|$server_motd:{문자열}|불리언(boolean)|
 |$server_online_player:{문자열}|불리언(boolean)|
 |$server_max_player:{문자열}|불리언(boolean)|
 
