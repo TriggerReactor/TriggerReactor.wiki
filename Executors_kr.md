@@ -66,7 +66,7 @@ Executors는 트리거에서 사용할 수 있는 명령입니다. #MESSAGE는 �
 
 ### #CALL `#CALL "NamedTrigger"`
 named trigger를 실행합니다. 
-* **고오급 기술:** 기본적으로 Named Trigger는 순차적으로 진행되기 때문에, 동시적으로 실행시키려면 false 인자를 넣어야 합니다: `#CALL "NamedTrigger" false`
+* **고오급 기술:** 기본적으로 Named Trigger는 SYNC(동시적)으로 진행되기 때문에, ASYNC(비동기적)으로 실행시키려면 false 인자를 넣어야 합니다: `#CALL "NamedTrigger" false`
 
 ### #GUI `#GUI "MainMenu"`
 inventory trigger를 엽니다
