@@ -142,9 +142,6 @@ inventory trigger를 엽니다
 
 * 오로지 어드벤쳐모드나 서바이벌모드만 죽일 수 있습니다.
 
-### #CLEARCHAT `#CLEARCHAT`
-채팅을 정리합니다.
-
 ### #PERMISSION `#PERMISSION "my.permission"`
 플레이어에게 펄미션(권한)을 지급합니다
 * Sponge에서는 지원하지 않습니다.
