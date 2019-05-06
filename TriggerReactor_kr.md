@@ -26,7 +26,7 @@ TR을 하시면서 도움이 필요할 때, 기능을 제안하고 싶을 때, "
 
 * Spigot: https://www.spigotmc.org/resources/triggerreactor-script-for-everything.40987/
 * TR 개발버전: https://github.com/wysohn/TriggerReactor/releases
-* TR 웹사이트: http://triggerreactor.dothome.co.kr
+* TR 웹사이트: http://trg-reactor.co.kr
 
 ### 유튜브
 * 강원기_ 님의 강좌: https://www.youtube.com/watch?v=SiKD2hA677Q
