@@ -48,8 +48,8 @@ Sends a message to the player.
 * To send multiple lines of messages, separate them with spaces or comma
     * `#MESSAGE "Hello There!" "How are you?" "Welcome!"`
 
-### #TP `#TP 100, 60, 100`
-Teleports the player to coordinates x, y, and z. 
+### #TP `#TP 100, 60, 100 , 90, 20`
+Teleports the player to coordinates x, y, z, yaw, and pitch. 
 
 * You can also use a global variable in place of coordinates.
     * `/trg vars Location some.place.to.tp`
