@@ -47,8 +47,8 @@ Executors는 트리거에서 사용할 수 있는 명령입니다. #MESSAGE는 �
 * 여러줄의 메세지는 콤마(,)나 공백으로 표기하면 됩니다
     * `#MESSAGE "Hello There!" "How are you?" "Welcome!"`
 
-### #TP `#TP 100, 60, 100`
-플레이어를 입력한 x,y,z 좌표로 텔레포트 시킵니다.
+### #TP `#TP 100, 60, 100, 90, 30`
+플레이어를 입력한 x,y,z,yaw,pitch 좌표로 텔레포트 시킵니다.
 
 * 좌표 대신에 전역 변수를 사용할 수도 있습니다.
     * `/trg vars Location some.place.to.tp`
