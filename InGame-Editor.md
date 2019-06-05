@@ -16,7 +16,9 @@ We will explain the Click Trigger, which is the most frequently used in-game edi
 
 First, to enter the syntax, type:
 
+<lines>
 /trg c
+<lines>
 
 If you type, you will see the In-game Editor not appearing and only the unknown English in the chat window for a long time:
 
