@@ -17,6 +17,7 @@ We will explain the Click Trigger, which is the most frequently used in-game edi
 First, to enter the syntax, type:
 
 /trg c
+
 If you type, you will see the In-game Editor not appearing and only the unknown English in the chat window for a long time:
 
 In edit mode, you cannot receive any message from the other users. 
@@ -28,7 +29,10 @@ il to insert a new line and dl to delete current line.
 Look for << sign to see where you are currently at. 
 You can also type anything and press Tab key to copy the code where the cursor is pointing. 
 Because of how minecraft client is made, you need to specify space with ^ to insert spaces. 
-For example, you might can add four spaces before the code like this: ^^^^#MESSAGE "Hi"
+For example, you might can add four spaces before the code like this:
+
+^^^^#MESSAGE "Hi"
+
 Now enter anything to continue.
 
 In edit mode, you can not view other players' chats or send chats.
