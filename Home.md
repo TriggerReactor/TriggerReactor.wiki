@@ -1,5 +1,5 @@
 # Home
-Why do you type in Korean?
+
 TriggerReactor is an advanced scripting plugin by wysohn. It is inspired by Variable Triggers, which was an amazing plugin that is now abandoned by its author.
 
 [한국어를 사용하시나요?](https://github.com/wysohn/TriggerReactor/wiki/TriggerReactor_kr)
