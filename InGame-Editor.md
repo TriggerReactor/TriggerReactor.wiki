@@ -5,10 +5,10 @@ In-game Editor was created to make it easier for users to write syntax. In other
 
 Most of the triggers that create syntax in InGame are:
 
-Click Trigger
-Work trigger
-Command trigger
-Custom trigger
+* Click Trigger
+* Work trigger
+* Command trigger
+* Custom trigger
 In fact, all but Named Triggers use the InGame Editor. However, in order to use the four triggers shown most often, please understand that I have mentioned in the text.
 
 Using the In-game Editor
