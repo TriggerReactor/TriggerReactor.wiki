@@ -144,9 +144,6 @@ Kill current player immediately.
 
 * Only applies to the player who has health (Survival or Adventure)
 
-### #CLEARCHAT `#CLEARCHAT`
-Clear current player's chat.
-
 ### #PERMISSION `#PERMISSION "my.permission"`
 Give permission to current player
 * Not implemented in Sponge.
