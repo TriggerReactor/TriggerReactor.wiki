@@ -283,4 +283,4 @@ Are you sure to exit? Unsaved data will be deleted! Type yes to exit or type any
 
 Enter anything other than yes to cancel the exit.
 
-[Be written by Pro_Snape and contributors]
+[Be written by Pro_Snape and translated by contributors]
