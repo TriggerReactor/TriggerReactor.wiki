@@ -10,12 +10,12 @@ This is a list of the executors you will use most often. Be careful when putting
 
 Things to note:
 * **Strings have double quotes, while numbers, variables, and boolean do not.**
-* **Item/Entity references since 1.13.2+ should use <String ID> instead of item number.**
-Example:
-`#DROPITEM <String ID>, 1, "NONE", -204, 82, 266`
-`#DROPITEM "APPLE", 1, "NONE", -12, 0, 15`
-String ID is based on Material Enum
-https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+* **Item/Entity references since 1.13.2+ should use <String ID> instead of item number.**  
+Example:  
+`#DROPITEM <String ID>, 1, "NONE", -204, 82, 266`  
+`#DROPITEM "APPLE", 1, "NONE", -12, 0, 15`  
+String ID is based on Material Enum  
+https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html  
 
 ### #ACTIONBAR `#ACTIONBAR color("&cMy Action Bar")`
 Show actionbar to the current player.
