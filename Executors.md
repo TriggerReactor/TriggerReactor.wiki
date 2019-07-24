@@ -81,7 +81,7 @@ Open/Close the door at the specified coordinate.
 Drop item at any location.
 -------
 Update using 1.13.2+ syntax:
-#DROPITEM <String ID>, 1, "NONE", -204, 82, 266
+`#DROPITEM <String ID>, 1, "NONE", -204, 82, 266`
 String ID is based on Material Enum
 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 Example:  #DROPITEM "APPLE", 1, "NONE", -12, 0, 15
