@@ -10,7 +10,7 @@ This is a list of the executors you will use most often. Be careful when putting
 
 Things to note:
 * **Strings have double quotes, while numbers, variables, and boolean do not.**
-* **Item/Entity references since 1.13.2+ should use <String ID> instead of item number.**  
+* **Item/Entity references since 1.13.2+ should use String ID instead of item number.**  
 Example:  
 `#DROPITEM <String ID>, 1, "NONE", -204, 82, 266`  
 `#DROPITEM "APPLE", 1, "NONE", -12, 0, 15`  
