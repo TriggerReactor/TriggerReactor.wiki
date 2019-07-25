@@ -103,10 +103,10 @@ Drop item at any location.
 ### #EXPLOSION `#EXPLOSION $worldname, 100, 70, 100`
 Creates explosion at location
 * You can use the following parameters
-    * power - the explosion power. 4.0 is the TNT explosion.
-        * `#LIGHTNING $worldname 100, 70, 100, 4.0`
-    * fire - set it if you want to set up fire for explosion.
-        * `#LIGHTNING $worldname 100, 70, 100, 4.0, true`
+    * power - the explosion power. 4.0 is equivalent to a TNT explosion.
+        * `#EXPLOSION $worldname 100, 70, 100, 4.0`
+    * fire - set it to true if you want the explosion to cause fire. (like a ghast fireball)
+        * `#EXPLOSION $worldname 100, 70, 100, 4.0, true`
 
 ### #FALLINGBLOCK `#FALLINGBLOCK 1, -204, 82, 266`
 Spawn a falling block at the location
