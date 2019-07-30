@@ -62,3 +62,50 @@ As you know, **'+ (plus symbol)'** means "ADD". And this symbol is also used to 
 
 For Example, `"HI! MY NAME IS JEFF!"` is also can be `"HI!" + "MY NAME IS" + "JAFF" + "!"`
 
+If you use this way, you can also use variable with String value like, `"HI! MY NAME IS "+$playername+"!"` 
+(By the way, $playername returns name of a player(who executed a trigger))
+
+### Defining Integer
+
+**What is Integer? It's just number**, actually netural number, negative number or 0 (from -2,147,483,648 to 2,147,438,647). We can **calculate** with this value, like `1 + 1 = 2`, and defining it is really simple. 
+
+**Just Type A Number!** 
+&nbsp;
+This can be strange, but it's true. If you want to add Integer value on a variable named A, just add `A = 22` in the middle of your script. 
+
+####BUT then, If you want to show Integer value **with your own message, like:
+
+    A = 22
+    str = "Hi! My age is: "
+    #MESSAGE str + A
+
+You may think that be work and shows `Hi! My age is: 22`. **but, It doesn't work, why?**
+
+It's because Trigger Reactor's **+ (plus symbol)** only acts between same type of value, like `String + String` or `Int + Int`. So `String + int` cannot be possible. *but then, how can we switch Integer Value to String Value?**
+
+First, you have to add  `IMPORT java.lang.String` on the top of your code. Then, use `String.valueOf(int)`.
+This might be complex java code for you, but it's simple. Think this way, **"valueOf() method switches Type of value."` For example:
+
+    IMPORT java.lang.String
+    A = 22
+    str = "Hi! My age is: "
+    strA = String.valueOf(A)
+    #MESSAGE str + strA
+
+
+This code will work, and perfectly prints "Hi! My Age is: 22". 
+
+### Defining Boolean
+
+Boolean is **'0 or 1', or 'True or False'.** This type of value has only both true or false.
+#### As a result, you can define Boolean value with `true` or `false`
+For Example:
+
+    bool = false
+    IF bool == false
+        #MESSAGE "Hi"
+    ELSE
+        #MESSAGE "Bye"
+    ENDIF
+
+This code will print `Hi`, because bool has **false** value.
