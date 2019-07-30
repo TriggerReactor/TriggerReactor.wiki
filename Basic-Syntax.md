@@ -38,3 +38,27 @@ Even though I already used them in example, the comments are useful tool when yo
 The first comment is the **'double slash' comment**. The double slash comment can be used when you want TriggerReactor to ignore the entire line next to it before the next line. In example, the first code will be ignore as the double slash is commenting the code next to it. Next line will be not affected.
 
 Another comment is **using '/\* \*/'.** Unline the double slash comment, this comment can be used when you want to specify the region of codes you want to ignore. In the example, the third line starts with /\* comment, and at the forth line, \*/ is closing the comment section. Therefore, the code between /\* and \*/ will be all treated as comment, and it will be ignored by interpreter.
+
+## Define Value's Type
+As you know, because Trigger Reactor is one of Minecraft Java Edition's plugins, Trigger Reactor is based on Java. There are some 'Types' we usually use in Java, String, Integer, Double, and Boolean.
+
+### Defining String
+String is a type that have a stream of characters, like **"ABCD"** having a stream of 4 characters A, B, C, and D. So if you want to send a message of a sentence to user, you have to use String value mostly.
+
+Then, **how can we make our message defined as String?** It's simple.
+If you attach **" (Double Quote)** on start and end of the sentence, then you defined the sentence between those two Double Quotes as **String**.
+
+
+For example, if you want  this sentence to be defined as **String** on TR: `HI I'm Mr.John!  Nice To meet you!`
+
+You just attach **"**  on start and end of the sentence:`"HI I'm Mr.John!  Nice To meet you!"`
+
+
+&nbsp;
+
+#### **BUT** then, **how can we add variable that has String value?**
+
+As you know, **'+ (plus symbol)'** means "ADD". And this symbol is also used to put two String together.
+
+For Example, `"HI! MY NAME IS JEFF!"` is also can be `"HI!" + "MY NAME IS" + "JAFF" + "!"`
+
