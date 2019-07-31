@@ -69,11 +69,7 @@ If you use this way, you can also use variable with String value like, `"HI! MY 
 
 **What is Integer? It's just number**, actually netural number, negative number or 0 (from -2,147,483,648 to 2,147,438,647). We can **calculate** with this value, like `1 + 1 = 2`, and defining it is really simple. 
 
-**Just Type A Number!** 
-&nbsp;
-This can be strange, but it's true. If you want to add Integer value on a variable named A, just add `A = 22` in the middle of your script. 
-
-####BUT then, If you want to show Integer value **with your own message, like:
+**Try it yourself!**
 
     A = 22
     str = "Hi! My age is: "
@@ -82,6 +78,8 @@ This can be strange, but it's true. If you want to add Integer value on a variab
 This will print `Hi! My age is: 22` indeed.
 
 It's because when Trigger Reactor's **+ (plus symbol)** is encountered and either left or right hand operand is String, the non-String type will be **automatically converted to String type** and then **concatenated together**.
+
+---
 
 If you are Java enthusiast and want to do this manually:
 
