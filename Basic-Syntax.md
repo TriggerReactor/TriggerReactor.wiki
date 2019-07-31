@@ -79,9 +79,11 @@ This can be strange, but it's true. If you want to add Integer value on a variab
     str = "Hi! My age is: "
     #MESSAGE str + A
 
-You may think that be work and shows `Hi! My age is: 22`. **but, It doesn't work, why?**
+This will print `Hi! My age is: 22` indeed.
 
-It's because Trigger Reactor's **+ (plus symbol)** only acts between same type of value, like `String + String` or `Int + Int`. So `String + int` cannot be possible. *but then, how can we switch Integer Value to String Value?**
+It's because when Trigger Reactor's **+ (plus symbol)** is encountered and either left or right hand operand is String, the non-String type will be **automatically converted to String type** and then **concatenated together**.
+
+If you are Java enthusiast and want to do this manually:
 
 First, you have to add  `IMPORT java.lang.String` on the top of your code. Then, use `String.valueOf(int)`.
 This might be complex java code for you, but it's simple. Think this way, **"valueOf() method switches Type of value."` For example:
