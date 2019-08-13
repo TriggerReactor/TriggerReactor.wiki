@@ -5,18 +5,19 @@ In TriggerReactor, the codes are **read from left to right, and then top to bott
     #MESSAGE "hi"; #MESSAGE "hi2"
     #MESSAGE "hi3"
 
-This snippet will print hi, hi2, then hi3.
-
+This snippet will print `hi`, `hi2`, then `hi3`.
+ 
 ### Separating Statements
 
 A statement is a single complete command.  The example above has 3 statements.
 Each statement must be separated by either a semicolon or a new line.
 
-If the first line in the example were missing the semicolon:
+If the first line in the example were missing the semicolon, like this:
 
     #MESSAGE "hi" #MESSAGE "hi2"
 
-TriggerReactor will attempt to process them as one statement, and it will cause an error.
+TriggerReactor will attempt to process both commands as one statement, causing an error.
+Use one of the following techniques to properly separate statements:
 
     //This is when a semicolon is used correctly
     #MESSAGE "hi"; #MESSAGE "hi2"
@@ -25,19 +26,21 @@ TriggerReactor will attempt to process them as one statement, and it will cause 
     #MESSAGE "hi"
     #MESSAGE "hi2"
 
-
 ## Comments
 
-Even though I already used them in example, the comments are useful tool when you want to document your code.
+In the previous example, you’ll notice some text preceded by `//`.  This is called a comment.  Any text inside a comment is ignored and will not be run with the rest of the script.  They are useful for containing important information meant to be seen by anyone reading your code.
 
-    //#MESSAGE "this is a commnet"
-    #MESSAGE "this is not a comment"
-    /*#MESSAGE "this is also"
-      #MESSAGE "a comment"*/
+    #MESSAGE "&l&cYou do not have enough money" //red and in bold, so players will notice it
 
-The first comment is the **'double slash' comment**. The double slash comment can be used when you want TriggerReactor to ignore the entire line next to it before the next line. In example, the first code will be ignore as the double slash is commenting the code next to it. Next line will be not affected.
+The first line contains a single line comment.  Any text from the `//` symbol all the way until the end of the current line will be ignored, even if it contains code that could be executed.
 
-Another comment is **using '/\* \*/'.** Unline the double slash comment, this comment can be used when you want to specify the region of codes you want to ignore. In the example, the third line starts with /\* comment, and at the forth line, \*/ is closing the comment section. Therefore, the code between /\* and \*/ will be all treated as comment, and it will be ignored by interpreter.
+If you need a large comment, you can also use a multi-line comment:
+
+    /* Grief Protection v0.3
+    A script by John Smith
+    To see configuration options, run /gpconfig */
+
+The contents of multi-line comment are also ignored, even if it has executable code.
 
 ## Define Value's Type
 As you know, because Trigger Reactor is one of Minecraft Java Edition's plugins, Trigger Reactor is based on Java. There are some 'Types' we usually use in Java, String, Integer, Double, and Boolean.
