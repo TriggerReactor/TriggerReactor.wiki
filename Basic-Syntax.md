@@ -5,25 +5,25 @@ In TriggerReactor, the codes are **read from left to right, and then top to bott
     #MESSAGE "hi"; #MESSAGE "hi2"
     #MESSAGE "hi3"
 
-How is this code going to be interpreted by TriggerReactor? Just like I said, it reads from left to right, and then top to buttom.
+This snippet will print hi, hi2, then hi3.
 
-**In the code above, we have two lines of code; the first line has two #MESSAGE executors, separated by semicolon. We call these kind of language 'a statement.' A statement is just a code that contains one task at a time to be executed.**
+### Separating Statements
 
-### Separating Statement
+A statement is a single complete command.  The example above has 3 statements.
+Each statement must be separated by either a semicolon or a new line.
 
-**So how TriggerReactor knows which statement is separate from which statement? To notify that, you have to use either 'enter' or ';(semicolon)' at the end of your statement.**
-
-In the above code example, the first line terminate one statement with semicolon; therefore, TriggerReactor can cut ont statement, #MESSAGE "hi", so that the following code, #MESSAGE "hi2", can be separated by the prior statement. If you were missing the semicolon
+If the first line in the example were missing the semicolon:
 
     #MESSAGE "hi" #MESSAGE "hi2"
 
-Trigger reactor will process them as one statement, and it will cause error. Unlike we can simply distinguishing those two statements, TriggerReactor will simply process that the statement as whole, and as a result, instead of two separated statements, it becomes one #MESSAGE executor with three arguments passed. 
+TriggerReactor will attempt to process them as one statement, and it will cause an error.
 
-    //executor arg1 executor arg1 -- This is when semicolon or enter is used correctly
+    //This is when a semicolon is used correctly
     #MESSAGE "hi"; #MESSAGE "hi2"
     
-    //executor arg1 arg2 arg3 -- Notice that missing semicolon caused TriggerReactor to process executor as an argument.
-    #MESSAGE "hi" #MESSAGE "hi2"
+    //This is when a new line is used correctly
+    #MESSAGE "hi"
+    #MESSAGE "hi2"
 
 
 ## Comments
