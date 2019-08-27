@@ -1,4 +1,4 @@
-In-game Editor is one of the representative functions of TR. Many of the scripting plug-ins we've been using were not able to write the scripts in the game. This way was very cumbersome if all you have to do is to write few lines of codes or if you have a server running on a host, and do not want to write the script, upload it, and then reload. To overcome these drawbacks, a so-called "InGame Editor" is introduced so that users can freely create and delete phrases in-game chat. (If you have experience with 'vi' editor of Linux distro, it's the similar idea)
+In-game Editor is one of the representative functions of TR. Many of the scripting plug-ins we've been using were not able to write the scripts in the game. Writing in an external editor is very cumbersome if all you have to do is write few lines of codes or if you have a server running on a host, and do not want to write the script, upload it, and then reload. To overcome these drawbacks, TriggerReactor provides an in-game editor so that users can update code within chat. (If you have experience with the 'vi' editor of the Linux distro, it's a similar idea)
 
 ### Where can I find the In-game Editor?
 
@@ -9,17 +9,19 @@ The in-game editor appears whenever you create new Triggers without the quick co
 Most of the triggers that support in-game editor are:
 
 * Click Trigger
-* Work trigger
+* Walk trigger
 * Command trigger
 * Custom trigger
+* Inventory trigger
+* Area trigger
 
 ---
 
-In fact, all but Named Triggers can use the InGame Editor. However, in order to use the four triggers shown above, see the Wiki page dedicated to the Triggers their own for more details.
+All but Named Triggers can use the InGame Editor. However, in order to use the six triggers shown above, see the Wiki page dedicated to the Triggers their own for more details.
 
 # Using the In-game Editor
 
-Let us take a look at the Click Trigger, which is the most frequently used in-game editor, as an example.
+Let us take a look at the Click Trigger as an example.
 
 ---
 
@@ -70,10 +72,9 @@ save, exit Click Trigger
 u <lines>, d <lines>, il, dl
 ```
 
-It will be displayed as above. You are looking at InGame Editor. You can see that there are lots of spaces, and in here, you may add lines, enter scripts, and so on.
+The editor window will be displayed as above. You are looking at InGame Editor. You can see that there are lots of spaces, and in here, you may add lines, enter scripts, and so on.
 
-Try typing something in the chat.
-Type something in the chat (without the slash '/') and hit enter (enter ABC in the example)
+Try typing something in the chat (without the slash '/') and hit enter (enter ABC in the example)
 
 ```
 save, exit Click Trigger
