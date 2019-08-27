@@ -1,4 +1,4 @@
-In-game Editor is one of the representative functions of TR. Many of the scripting plug-ins we've been using were not able to write scripts in-game. Writing then in an external editor is cumbersome if all you have to do is write few lines of codes or if you have a server running on a host, and do not want to write the script, upload it, and then reload. To overcome these drawbacks, TriggerReactor provides an in-game editor so that users can update code within chat. (If you have experience with the 'vi' editor of the Linux distro, it's a similar idea)
+The In-game Editor is one of the representative functions of TR. Many of the scripting plug-ins we've been using were not able to write scripts in-game. Writing then in an external editor is cumbersome if all you have to do is write few lines of codes or if you have a server running on a host, and do not want to write the script, upload it, and then reload. To overcome these drawbacks, TriggerReactor provides an in-game editor so that users can update code within chat. (If you have experience with the 'vi' editor of the Linux distro, it's a similar idea)
 
 ### Where can I find the In-game Editor?
 
@@ -32,16 +32,16 @@ First, to start the editor, type:
 You will now see the In-game Editor appearing with something similar to this message:
 
 ```
-In edit mode, you cannot receive any message from the other users. 
-You can type save or exit anytime to escape from the edit mode. 
-If the code is more than one line, you can go up or down by typing u and d. 
-When you are doing so, you can provide number of lines to skip(for example, d 10 will move down 10 lines). 
+In edit mode, you cannot receive any messages from other users. 
+You can type ‘save’ or ‘exit’ at any time to escape from the edit mode. 
+If the code is more than one line, you can go up or down by typing ‘u’ or ‘d’. 
+When you are doing so, you can provide the number of lines to skip (for example, ‘d 10’ will move down 10 lines). 
 If you don't provide the number, the default value 1 will be used instead. 
-il to insert a new line and dl to delete current line. 
-Look for << sign to see where you are currently at. 
-You can also type anything and press Tab key to copy the code where the cursor is pointing. 
+Type ‘il’ to insert a new line and ‘dl’ to delete the current line. 
+Look for the << sign to see where you are currently at. 
+You can also type anything and press Tab key to copy the code where the cursor is pointing (this will not work if there is nothing in the chat line, due to client quirks)
 Because of how minecraft client is made, you need to specify space with ^ to insert spaces. 
-For example, you might can add four spaces before the code like this: ^^^^#MESSAGE "Hi"
+For example, you can add four spaces before the a line of code like this: ^^^^#MESSAGE "Hi"
 Now enter anything to continue.
 ```
 
@@ -126,11 +126,9 @@ save, exit Click Trigger
 u <lines>, d <lines>, il, dl
 ```
 
-That is, there is only CEF, which replaced ABC. This is the concept of "overwriting".
+That is, there is only CEF, which replaced ABC.
 
-Now we know how to enter a single line. However, we want to enter multiple lines for more exciting stuff!
-
-Let's look at how to enter multiple lines.
+Now, let’s look at how to enter multiple lines.
 
 enter `il` in chat
 
@@ -163,9 +161,9 @@ As shown above, you can see that 2. is added to the space that you were in. As m
 
 _il creates a line just below the line with the current cursor <<._
 
-However, adding a line does not move it to that line. How would you like to move to line 2 in this situation?
+However, adding a line does not move the cursor to that line.
 
-Type `d` in chat.
+To move one line down, type `d` in chat.
 
 If you type d in chat
 
