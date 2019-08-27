@@ -1,4 +1,4 @@
-In-game Editor is one of the representative functions of TR. Many of the scripting plug-ins we've been using were not able to write the scripts in the game. Writing in an external editor is very cumbersome if all you have to do is write few lines of codes or if you have a server running on a host, and do not want to write the script, upload it, and then reload. To overcome these drawbacks, TriggerReactor provides an in-game editor so that users can update code within chat. (If you have experience with the 'vi' editor of the Linux distro, it's a similar idea)
+In-game Editor is one of the representative functions of TR. Many of the scripting plug-ins we've been using were not able to write scripts in-game. Writing then in an external editor is cumbersome if all you have to do is write few lines of codes or if you have a server running on a host, and do not want to write the script, upload it, and then reload. To overcome these drawbacks, TriggerReactor provides an in-game editor so that users can update code within chat. (If you have experience with the 'vi' editor of the Linux distro, it's a similar idea)
 
 ### Where can I find the In-game Editor?
 
@@ -101,7 +101,7 @@ u <lines>, d <lines>, il, dl
 
 As you can see, in the editor state, everything you type in the chat is entered in the line you are editing.
 
-If you enter CEF again in Chat,
+Try entering something else (such as CEF)
 
 ```
 save, exit Click Trigger
