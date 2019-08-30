@@ -108,10 +108,10 @@ These placeholders are currently not usable!
 
 |Placeholder|Type|
 |:------|:------|
-|$server_name:{String}|boolean|
-|$server_motd:{String}|boolean|
-|$server_online_player:{String}|boolean|
-|$server_max_player:{String}|boolean|
+|$servername:{String}|boolean|
+|$servermotd:{String}|boolean|
+|$serveronlineplayer:{String}|boolean|
+|$servermaxplayer:{String}|boolean|
 
 -------------------------------
 ## PlaceholderAPI
