@@ -26,16 +26,16 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$ip|String||
 |$gamemode|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR|
 |$health|Number|The current player’s health, measured in half hearts|
-|$maxhealth|Number||
-|$food|Number||
-|$air|Number||
-|$exp|Number||
-|$explevel|Number||
-|$isop|Boolean||
-|$isflying|Boolean|If player's fly is enabled. _doesn't necessary flying above ground_|
-|$issprinting|Boolean||
-|$isburning|Boolean||
-|$issneaking|Boolean||
+|$maxhealth|Number|The current player’s maximum health|
+|$food|Number|The current player’s food level, measured in half-shanks|
+|$air|Number|The current player’s remaining air, in ticks|
+|$exp|Number|The current player’s experience points towards the next level as a percentage where 0 is no progress, and 1 is the next level|
+|$explevel|Number|The current player’s experience level|
+|$isop|Boolean|True if the current player is an operator|
+|$isflying|Boolean|If player's fly is enabled. _doesn't necessary mean they are flying above ground_|
+|$issprinting|Boolean|True if the current player is sprinting|
+|$isburning|Boolean|True if the current player is burning|
+|$issneaking|Boolean|True if the current player is sneaking|
 |$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/potion/PotionEffectTypes.html)|
 |$emptyslot|Number|Get first empty slot index of inventory. -1 if inventory is full.|
 |$emptyslots|Number|Get number of empty slots in inventory.|
