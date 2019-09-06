@@ -22,10 +22,10 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |Placeholder|Type|Remark|
 |:------|:------|:------|
 |$playername|String|current player name|
-|$playeruuid|String||
+|$playeruuid|String|The current player’s UUID.  A player’s uuid doesn’t change even if their username does|
 |$ip|String||
 |$gamemode|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR|
-|$health|Number||
+|$health|Number|The current player’s health, measured in half hearts|
 |$maxhealth|Number||
 |$food|Number||
 |$air|Number||
