@@ -23,7 +23,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |:------|:------|:------|
 |$playername|String|current player name|
 |$playeruuid|String|The current player’s UUID.  A player’s uuid doesn’t change even if their username does|
-|$ip|String||
+|$ip|String|The current player's numerical IP adress|
 |$gamemode|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR|
 |$health|Number|The current player’s health, measured in half hearts|
 |$maxhealth|Number|The current player’s maximum health|
@@ -36,32 +36,33 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$issprinting|Boolean|True if the current player is sprinting|
 |$isburning|Boolean|True if the current player is burning|
 |$issneaking|Boolean|True if the current player is sneaking|
-|$haseffect:{String}|Boolean|`IF $haseffect:"LUCK"` [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/potion/PotionEffectTypes.html)|
-|$emptyslot|Number|Get first empty slot index of inventory. -1 if inventory is full.|
-|$emptyslots|Number|Get number of empty slots in inventory.|
+|$haseffect:{String}|Boolean|True if the current player has this effect, for exampe: `IF $haseffect:"LUCK"` For the names of various status effects, see these links: [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/potion/PotionEffectTypes.html)|
+|$emptyslot|Number|Get the index of the first empty slot in the current player's inventory, with the first slot numbered at 0. -1 if the inventory is full.|
+|$emptyslots|Number|Get number of empty slots in th current player's inventory.|
 
 ### Location
 |Placeholder|Type|Remark|
 |:------|:------|:------|
 |$playerloc|String|example output) `someworld@100,10,100`|
 |$playerlocexact|String|example output) `someworld@100.5,10.34,233.55`|
-|$x|Number|block coordinate. _No decimal points_|
-|$y|Number|block coordinate. _No decimal points_|
-|$z|Number|block coordinate. _No decimal points_|
+|$x|Number|the x coordinate of the current player. _No decimal points_|
+|$y|Number|the y coordinate of the current player. _No decimal points_|
+|$z|Number|the z coordinate of the current player. _No decimal points_|
 |$biome|String||
 
 ### World
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-|$time|Number||
-|$worldname|String||
+|$time|Number|The in-game time of the world, measured in ticks.  Will always be between 0 and 23999, where 1000 ticks represents 1 hour|
+|$worldname|String|The name of the world that the current player is in|
 |$blockname:{World}:{x}:{y}:{z}|String:Number:Number:Number||
 
 ### Server
+
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-|$onlineplayers|Number||
-|$tps|Number|0 ~ 20.0|
+|$onlineplayers|Number|The number of online players|
+|$tps|Number|A number between 0 and 20 representing the average ticks per second of the server based on the last 5 seconds|
 
 ### Items
 |Placeholder|Type|Remark|
@@ -76,10 +77,12 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 * $helditemhasenchant with level less than 1 will be ignored.
 
 ### Vault
+The following placeholders will only work if you have Vault installed:
+
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-|$group|String|Permission group. **Vault is required**|
-|$haspermission:{String}|Boolean|`IF $haspermission:"some.per.mission"`|
+|$group|String|The current player's permission group.|
+|$haspermission:{String}|Boolean|True if the current player has the permission.  For example: `IF $haspermission:"some.per.mission"`|
 |$money|Number|`#MESSAGE "you have "+$money+" dollars!"`|
 |$prefix|String||
 |$suffix|String||
