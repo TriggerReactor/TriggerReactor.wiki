@@ -61,7 +61,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |Placeholder|타입|Remark|
 |:------|:------|:------|
 |$onlineplayers|숫자|현재 동시접속자의 수를 반환함|
-|$tps|숫자|현재 tps(Transaction Per Second) 를 반환함 **0 ~ 20.0 사잇값 반환**|
+|$tps|숫자|현재 tps(Tick Per Second) 를 반환함 **0 ~ 20.0 사잇값 반환**|
 
 ### 아이템(Items)
 |Placeholder|타입|참고|
