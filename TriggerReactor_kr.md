@@ -30,6 +30,7 @@ TR을 하시면서 도움이 필요할 때, 기능을 제안하고 싶을 때, "
 
 ### 유튜브
 * 강원기_ 님의 강좌: https://www.youtube.com/watch?v=SiKD2hA677Q
+* 화랑채널: https://www.youtube.com/watch?v=scqZwIKIwKw
 
 ## 위키를 보시기 전에
 
