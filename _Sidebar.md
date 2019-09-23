@@ -45,7 +45,7 @@
 - Setting Sync/Async Mode / 동기, 비동기 모드 전환하기
   - Custom Trigger
   - Area Trigger
-### 11. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor)
+### 11. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor) ([한](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor_kr)
 ### 12. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger_kr))
 - Check And Use / 플러그인 존재여부 확인하기
   - Get Third Party Plugin / 제 3자 플러그인 불러오기
