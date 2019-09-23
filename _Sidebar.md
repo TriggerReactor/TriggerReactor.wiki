@@ -5,6 +5,7 @@
 ### [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax) ([한](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax_kr))
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
 ### S.L. [In-game Editor](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor) ([한](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor_kr))
+### S.L. [Args](https://github.com/wysohn/TriggerReactor/wiki/Args) ([한](https://github.com/wysohn/TriggerReactor/wiki/Args_kr))
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
 - List and usage of Triggers / 트리거 목록과 사용하는 방법
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
@@ -55,7 +56,6 @@
 - Creating new instance / 새 인스턴스 생성하기
 - Accessing static method / 종속 메소드 불러오기
 - Accessing static field / 종속 Enum 불러오기 
-### 14. [args란 (only korean)](https://github.com/wysohn/TriggerReactor/wiki/args란%3F)
 ### 15. [IS Statement(new!)](https://github.com/wysohn/TriggerReactor/wiki/IS) ([한](https://github.com/wysohn/TriggerReactor/wiki/IS_kr))
 - Understanding / 이해하기
   - Understanding Instance / 인스턴스 이해하기
