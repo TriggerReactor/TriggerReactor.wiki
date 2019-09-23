@@ -94,12 +94,9 @@ args[3] 에는 집 3호
 
 즉 병합은 merge args는 Arguments 의 줄임말 이므로 작성하면 mergeArguments() 이고 저희가 병합 할려는 것은 args이므로 ()안에 args를 너어서 mergeArguments(args)가 만들어 집니다 
 
+이 만든거와 #MESSAGE (트리거를 실행한 사람에게 문자열로 출력)를 조합 하면 
 
-
-
-
-
-#MESSAGE mergeArguments(args) 를 사용하고 실행하면
+#MESSAGE mergeArguments(args)가 되고 이것을 이용하고 다시 예시처럼 실행하면
 
 아 그렇군요 로 출력 됩니다
 
