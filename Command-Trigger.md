@@ -33,7 +33,7 @@ This is a list of the internal variables you can use in your command triggers. Y
 |event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerCommandPreprocessEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/command/SendCommandEvent.html)|This event is called whenever a player runs a command.
 |player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|Player who triggered the event
 |command|String|The actual command string|
-|args|Array\<String>|The arguments that the player have entered. `args[0]` for first argument, `args[1]` for second, ...|
+|args|Array of strings|The arguments that the player have entered. `args[0]` for first argument, `args[1]` for second, ...  See [args](https://github.com/wysohn/TriggerReactor/wiki/Args) for more information|
 |argslength|Number|The number of arguments. Equivalent to `args.length`|
 
 To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
