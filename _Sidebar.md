@@ -56,7 +56,7 @@
 - Creating new instance / 새 인스턴스 생성하기
 - Accessing static method / 종속 메소드 불러오기
 - Accessing static field / 종속 Enum 불러오기 
-### 15. [IS Statement(new!)](https://github.com/wysohn/TriggerReactor/wiki/IS) ([한](https://github.com/wysohn/TriggerReactor/wiki/IS_kr))
+### 14. [IS Statement(new!)](https://github.com/wysohn/TriggerReactor/wiki/IS) ([한](https://github.com/wysohn/TriggerReactor/wiki/IS_kr))
 - Understanding / 이해하기
   - Understanding Instance / 인스턴스 이해하기
   - Understanding Superclass / 부모클래스 이해하기
