@@ -46,7 +46,9 @@ Cancel the event that has activated the trigger.
 * **Advanced Users:** This has no effect if your Trigger is running asynchronously. The event is already processed and out of your hand at the point if the Trigger is running asynchronously.
 
 ### #CLEARCHAT `#CLEARCHAT`
-Clear current player's chat. 
+Clear current player's chat.
+ 
+You can also specify a player wohse chat will be cleared: `#CLEARCHAT player("Pro_Snape")` _(Coming in 2.2.0)_
 
 ### #CLEARENTITY `#CLEARENTITY 5`
 Clear all entities around current player's radius.
@@ -133,6 +135,17 @@ If the player already has an inventory open, that inventory will close.
 Kill current player immediately.
 
 * Only applies to the player who has health (Survival or Adventure)
+
+### #KICK  `#KICK` _Coming in 2.2.0_
+
+Kick a player.
+
+|Kicked one|Argument Length|Usage|Description|
+|:------|:------|:------------|:--------|
+|sender|0 |`#KICK`       |kick the sender without saying any reason.|
+|sender|1 |`#KICK "Reason"`        |Kick the sender with provided reason.|
+|provided player|1 |`#KICK player`       |Kick a provided player without saying any reason.|
+|provided player|2 |`#KICK player "reason"`|Kick a provided player with provided reason.|
 
 ### #LEVEROFF
 
