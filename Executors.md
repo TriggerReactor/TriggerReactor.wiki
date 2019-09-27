@@ -140,12 +140,12 @@ Kill current player immediately.
 
 Kick a player.
 
-|Kicked one|Argument Length|Usage|Description|
-|:------|:------|:------------|:--------|
-|sender|0 |`#KICK`       |kick the sender without saying any reason.|
-|sender|1 |`#KICK "Reason"`        |Kick the sender with provided reason.|
-|provided player|1 |`#KICK player`       |Kick a provided player without saying any reason.|
-|provided player|2 |`#KICK player "reason"`|Kick a provided player with provided reason.|
+|Usage|Description|
+|:------------|:--------|
+|`#KICK`       |kick the sender with a generic reason.|
+|`#KICK "Reason"`        |Kick the sender with provided reason.|
+|`#KICK player`       |Kick a provided player without saying any reason.|
+|`#KICK player "reason"`|Kick a provided player with provided reason.|
 
 ### #LEVEROFF
 
