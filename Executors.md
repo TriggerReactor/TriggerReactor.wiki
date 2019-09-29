@@ -263,7 +263,7 @@ Sets the current player's xp until the next level, as a percentage value between
 Sets the current player's walking speed, as a number between -1.0 and 1.0.  0.2 is the normal walking speed. 0.1 is the normal sneaking speed.  A negative value will make the player walk backwards.
 
 ### #SETFLYSPEED `#SETFLYSPEED 0.1`
-Sets the current player's flying speed, as a number between -1.0 and 1.0.  0.1 is the normal flying speed.  A negative value will make the p[layer fly backwards (This will also reverse ascend/descend directions, so the player will have trouble getting off the ground)
+Sets the current player's flying speed, as a number between -1.0 and 1.0.  0.1 is the normal flying speed.  A negative value will make the player fly backwards. (This will also reverse ascend/descend directions, so the player will have trouble getting off the ground)
 
 ### #SETFLYMODE `#SETFLYMODE true`
 Sets whether or not the player is allowed to fly.  Setting it to true will allow them to freely switch in and out of flight and immediately switch them to flight mode.  Setting it to false will disable their flight permissions and they will immediately stop flying.
