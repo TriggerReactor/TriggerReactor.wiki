@@ -331,7 +331,7 @@ Pause the script for a time in seconds.
 ### #WEATHER `#WEATHER $worldname true`
 Set weather of the world. Set it true means the world will snow/rain.
 
-# Common Executors
+# Deprecated Executors
 
 These Executors are deprecated in the latest version and are no longer supported.  They may be removed in a future release.
 
