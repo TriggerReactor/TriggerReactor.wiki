@@ -320,14 +320,14 @@ Modify the current player.
 |MAXHEALTH|Number|Max health of player. Similar to HEALTH|
 
 #MODIFYPLAYER has been superseded by the following executors:
-#SETFOOD
-#SETHEALTH
-#SETSATURATION
-#SETXP
-#SETWALKSPEED
-#SETFLYSPEED
-#SETFLYMODE
-#SETGAMEMODE
-#SETMAXHEALTH
+* #SETFOOD
+* #SETHEALTH
+* #SETSATURATION
+* #SETXP
+* #SETWALKSPEED
+* #SETFLYSPEED
+* #SETFLYMODE
+* #SETGAMEMODE
+* #SETMAXHEALTH
 
 As you can see, each one in this list corresponds to an option in MODIFYPLAYER.  Changing your code to use the executors in this list will make it shorter, so please do so.  Please note that none of these are available before version 2.2.0.
