@@ -270,6 +270,7 @@ Sets whether or not the player is allowed to fly.  Setting it to true will allow
 
 ### #SETGAMEMODE `#SETGAMEMODE 1`
 Sets the current player's gamemode.  The following values are allowed:
+
 |    String   | Number |
 |:-----------:|:------:|
 |  "survival" |    0   |
