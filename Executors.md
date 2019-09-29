@@ -47,8 +47,9 @@ Cancel the event that has activated the trigger.
 
 ### #CLEARCHAT `#CLEARCHAT`
 Clear current player's chat.
- 
-You can also specify a player wohse chat will be cleared: `#CLEARCHAT player("Pro_Snape")` _(Coming in 2.2.0)_
+
+_Since 2.2.0_
+You can also specify a different player whose chat will be cleared: `#CLEARCHAT player("Pro_Snape")`
 
 ### #CLEARENTITY `#CLEARENTITY 5`
 Clear all entities around current player's radius.
@@ -136,7 +137,7 @@ Kill current player immediately.
 
 * Only applies to the player who has health (Survival or Adventure)
 
-### #KICK  `#KICK` _Coming in 2.2.0_
+### #KICK  `#KICK` _Since 2.2.0_
 
 Kick a player.
 
