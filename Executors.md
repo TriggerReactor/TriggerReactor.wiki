@@ -221,21 +221,6 @@ Rotate the block to the given direction
 
 Directions: [Bukkit](https://jd.bukkit.org/org/bukkit/block/BlockFace.html), [Sponge](https://jd.spongepowered.org/7.1.0/org/spongepowered/api/util/Direction.html)
 
-### #SETHEALTH `#SETHEALTH 19.5`
-Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
-
-### #SETSATURATION `#SETSATURATION 0`
-Sets the current player's saturation.  Must be a positive value.  For more information about saturation, look [here](https://minecraft.gamepedia.com/Hunger#Mechanics).
-
-### #SETXP `#SETXP 0.2`
-Sets the current player's xp until the next level, as a percentage value between 0.0 and 1.0, with 1.0 representing the next level and 0.0 representing no progress.
-
-#SETWALKSPEED
-#SETFLYSPEED
-#SETFLYMODE
-#SETGAMEMODE
-#SETMAXHEALTH
-
 ### #SCOREBOARD `#SCOREBOARD "OBJ" "someobjective:dummy" "SLOT" "SIDEBAR"`
 Modify the current player's scoreboard. This is individual to each players.
 
@@ -264,6 +249,36 @@ For bungeecord setups. Sends the player to specified server.
 
 ### #SETBLOCK `#SETBLOCK "STONE", -204, 82, 266`
 Set block at the specified coordinate
+
+### #SETHEALTH `#SETHEALTH 19.5`
+Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
+
+### #SETSATURATION `#SETSATURATION 0`
+Sets the current player's saturation.  Must be a positive value.  For more information about saturation, look [here](https://minecraft.gamepedia.com/Hunger#Mechanics).
+
+### #SETXP `#SETXP 0.2`
+Sets the current player's xp until the next level, as a percentage value between 0.0 and 1.0, with 1.0 representing the next level and 0.0 representing no progress.
+
+### #SETWALKSPEED `#SETWALKSPEED 0.2`
+Sets the current player's walking speed, as a number between -1.0 and 1.0.  0.2 is the normal walking speed. 0.1 is the normal sneaking speed.  A negative value will make the player walk backwards.
+
+### #SETFLYSPEED `#SETFLYSPEED 0.1`
+Sets the current player's flying speed, as a number between -1.0 and 1.0.  0.1 is the normal flying speed.  A negative value will make the p[layer fly backwards (This will also reverse ascend/descend directions, so the player will have trouble getting off the ground)
+
+### #SETFLYMODE `#SETFLYMODE true`
+Sets whether or not the player is allowed to fly.  Setting it to true will allow them to freely switch in and out of flight and immediately switch them to flight mode.  Setting it to false will disable their flight permissions and they will immediately stop flying.
+
+### #SETGAMEMODE `#SETGAMEMODE 1`
+Sets the current player's gamemode.  The following values are allowed:
+|    String   | Number |
+|:-----------:|:------:|
+|  "survival" |    0   |
+|  "creative" |    1   |
+| "adventure" |    2   |
+| "spectator" |    3   |
+
+### #SETMAXHEALTH `#SETMAXHEALTH 24`
+Sets the current player's max health, measured in half-hearts.  Must be at least 1
 
 _(Since Bukkit 1.13, only material name is allowed.)_
 
