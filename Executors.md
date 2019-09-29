@@ -134,8 +134,8 @@ If the player already has an inventory open, that inventory will close.
 
 ### #KILL`#KILL`
 Kill current player immediately.
-
-* Only applies to the player who has health (Survival or Adventure)
+* Only applies if the player is in Survival or Adventure mode
+_Since 2.0.0_ this will now work on any gamemode.
 
 ### #KICK  `#KICK` _Coming in 3.0.0_
 
