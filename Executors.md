@@ -137,7 +137,7 @@ Kill current player immediately.
 
 * Only applies to the player who has health (Survival or Adventure)
 
-### #KICK  `#KICK` _Since 2.2.0_
+### #KICK  `#KICK` _Coming in 3.0.0_
 
 Kick a player.
 
@@ -220,6 +220,15 @@ Rotate the block to the given direction
 * #ROTATEBLOCK {"Direction"} {x} {y} {z}
 
 Directions: [Bukkit](https://jd.bukkit.org/org/bukkit/block/BlockFace.html), [Sponge](https://jd.spongepowered.org/7.1.0/org/spongepowered/api/util/Direction.html)
+
+#SETHEALTH
+#SETSATURATION
+#SETXP
+#SETWALKSPEED
+#SETFLYSPEED
+#SETFLYMODE
+#SETGAMEMODE
+#SETMAXHEALTH
 
 ### #SCOREBOARD `#SCOREBOARD "OBJ" "someobjective:dummy" "SLOT" "SIDEBAR"`
 Modify the current player's scoreboard. This is individual to each players.
