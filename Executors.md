@@ -1,12 +1,12 @@
-Executors are the command you can use in the trigger. #MESSAGE is one of the executors provided, and if you are willing to, you can create your own Executor as well. 
+Executors are commands you can use in triggers.  TriggerReactor provides over 50 executors by default, but you can create your own Executors as well using JavaScript. 
 
 Try it yourself:
 
 `/trg run #POTION "LUCK", 100`
 
-# Common Executors
+# Built-in Executors
 
-This is a list of the executors you will use most often. Be careful when putting in arguments. 
+This is a list of the executors that come with TriggerReactor. Be careful when putting in arguments. 
 
 Things to note:
 * **Strings have double quotes, while numbers, variables, and boolean do not.**
