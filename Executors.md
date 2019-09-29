@@ -221,9 +221,15 @@ Rotate the block to the given direction
 
 Directions: [Bukkit](https://jd.bukkit.org/org/bukkit/block/BlockFace.html), [Sponge](https://jd.spongepowered.org/7.1.0/org/spongepowered/api/util/Direction.html)
 
-#SETHEALTH
-#SETSATURATION
-#SETXP
+### #SETHEALTH `#SETHEALTH 19.5`
+Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
+
+### #SETSATURATION `#SETSATURATION 0`
+Sets the current player's saturation.  Must be a positive value.  For more information about saturation, look [here](https://minecraft.gamepedia.com/Hunger#Mechanics).
+
+### #SETXP `#SETXP 0.2`
+Sets the current player's xp until the next level, as a percentage value between 0.0 and 1.0, with 1.0 representing the next level and 0.0 representing no progress.
+
 #SETWALKSPEED
 #SETFLYSPEED
 #SETFLYMODE
