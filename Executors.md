@@ -180,21 +180,6 @@ Modify the current item's information
     * using LORE SET with index out of the range will fill the lore with empty string until the specified index.
     * LORE DELETE silently fails if index is out of range.
 
-### #MODIFYPLAYER `#MODIFYPLAYER "HEALTH" 10`
-Modify the current player.
-
-|Type|Value|Desc|
-|:------|:------|:------|
-|HEALTH|Number|20 is MAX heart for vanilla|
-|FOOD|Number|20 is MAX food for vanilla|
-|SATURATION|Number|20 is MAX saturation for vanilla|
-|EXP|Number|0.0 to 1.0. 1.0 is full bar|
-|WALKSPEED|Number|0.2 is the default|
-|FLYSPEED|Number|0.1 is the default|
-|FLY|Boolean|true for enable; false for disable|
-|GAMEMODE|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(may not work for old versions)|
-|MAXHEALTH|Number|Max health of player. Similar to HEALTH|
-
 ### #MONEY `#MONEY 100`
 Give money to the current player.
 
@@ -314,3 +299,35 @@ Pause the script for a time in seconds.
 
 ### #WEATHER `#WEATHER $worldname true`
 Set weather of the world. Set it true means the world will snow/rain.
+
+# Common Executors
+
+These Executors are deprecated in the latest version and are no longer supported.  They may be removed in a future release.
+
+### #MODIFYPLAYER `#MODIFYPLAYER "HEALTH" 10` _Deprecated since 2.2.0_
+Modify the current player.
+
+|Type|Value|Desc|
+|:------|:------|:------|
+|HEALTH|Number|20 is MAX heart for vanilla|
+|FOOD|Number|20 is MAX food for vanilla|
+|SATURATION|Number|20 is MAX saturation for vanilla|
+|EXP|Number|0.0 to 1.0. 1.0 is full bar|
+|WALKSPEED|Number|0.2 is the default|
+|FLYSPEED|Number|0.1 is the default|
+|FLY|Boolean|true for enable; false for disable|
+|GAMEMODE|String|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(may not work for old versions)|
+|MAXHEALTH|Number|Max health of player. Similar to HEALTH|
+
+#MODIFYPLAYER has been superseded by the following executors:
+#SETFOOD
+#SETHEALTH
+#SETSATURATION
+#SETXP
+#SETWALKSPEED
+#SETFLYSPEED
+#SETFLYMODE
+#SETGAMEMODE
+#SETMAXHEALTH
+
+As you can see, each one in this list corresponds to an option in MODIFYPLAYER.  Changing your code to use the executors in this list will make it shorter, so please do so.  Please note that none of these are available before version 2.2.0.
