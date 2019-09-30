@@ -8,6 +8,13 @@
 ### S.L. [Args](https://github.com/wysohn/TriggerReactor/wiki/Args) ([한](https://github.com/wysohn/TriggerReactor/wiki/Args_kr))
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
 - List and usage of Triggers / 트리거 목록과 사용하는 방법
+- [Click/Walk Trigger](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers)
+- [Command Trigger](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger)
+- [Area Trigger](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)
+- [Named Trigger](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
+- [Custom Trigger](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
+- [Inventory Trigger](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger)
+- [Repeating Trigger](https://github.com/wysohn/TriggerReactor/wiki/RepeatTrigger)
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
 - List of Executors / 실행자(Executor) 목록
 ### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders) ([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr))
