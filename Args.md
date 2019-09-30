@@ -19,13 +19,19 @@ For example, command `/try your best` will have args with two strings, 'your' an
 **to avoid errors, always check the length of args before trying to access any of its data.** For example, to access args[0], args.length should be at least 1.
 
 ### What if you want to merge all of parameters after a command?
-What we want to do is merging all arguments, so you could guess that args[0] + args[1] +....args[N] is the solution, but it’s not. If you want to do like that way, you should check the length of args, **a collection of strings**.
-But there's an easier way, which uses one of [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html),
+What if you wanted to create your own broadcast command, which has a usage like:
+`/broadcast Shutting down in 5 seconds...`
+Unfortunately, it would be difficult to treat the message as a single string, since each word is treated as a separate argument.  Using args[0] + args[1] +....args[N] is one way to combine it into a single string, but there's an easier way, which uses one of [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html),
 
     mergeArguments(String[])
 
-So, in conclusion, you can use it like:
+mergeArguments will turn an array of strings into one larger string, separating them with a space.
+To combine all the args use it like this:
 
     mergeArguments(args)
 
-**Make sure [] is used only when we should initialize index of it. [] isn't used when we use the array instance itself.**
+Using mergeArguments, the full code of the broadcast command would be:
+
+    #BROADCAST mergeArguments(args)
+
+**Make sure [] is used only when accessing an index of it. [] isn't used when we use the array itself.**
