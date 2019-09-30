@@ -5,11 +5,11 @@
 ### [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax) ([한](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax_kr))
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
 ### S.L. [In-game Editor](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor) ([한](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor_kr))
-### S.L. [Args](https://github.com/wysohn/TriggerReactor/wiki/Args) ([한](https://github.com/wysohn/TriggerReactor/wiki/Args_kr))
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
 - List and usage of Triggers / 트리거 목록과 사용하는 방법
 - [Click/Walk Trigger](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers)
 - [Command Trigger](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger)
+  - [Args](https://github.com/wysohn/TriggerReactor/wiki/Args) ([한](https://github.com/wysohn/TriggerReactor/wiki/Args_kr))
 - [Area Trigger](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger)
 - [Named Trigger](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger)
 - [Custom Trigger](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger)
