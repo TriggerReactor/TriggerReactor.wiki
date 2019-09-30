@@ -1,6 +1,6 @@
 # What is args?
 ## Definition of args
-args is **an array of strings, which contains the arguments of a command.**  When a command trigger is activated, args will be created as a local variable for your script to use.
+args is **an [array](https://github.com/wysohn/TriggerReactor/wiki/Array) of strings, which contains the arguments of a command.**  When a command trigger is activated, args will be created as a local variable for your script to use.
 For instance, if you type `/hello apple banana gerzytet` , args will contain "apple", "banana", and "gerzytet".
 __args will not contain the command name itself__
 
