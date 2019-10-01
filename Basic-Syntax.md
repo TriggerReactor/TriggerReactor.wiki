@@ -80,22 +80,6 @@ This will print `Hi! My age is: 22` indeed.
 
 It's because when Trigger Reactor's **+ (plus symbol)** is encountered and either left or right hand operand is String, the non-String type will be **automatically converted to String type** and then **concatenated together**.
 
----
-
-If you are Java enthusiast and want to do this manually:
-
-First, you have to add  `IMPORT java.lang.String` on the top of your code. Then, use `String.valueOf(int)`.
-This might be complex java code for you, but it's simple. Think this way, **"valueOf() method switches Type of value."` For example:
-
-    IMPORT java.lang.String
-    A = 22
-    str = "Hi! My age is: "
-    strA = String.valueOf(A)
-    #MESSAGE str + strA
-
-
-This code will work, and perfectly prints "Hi! My Age is: 22". 
-
 ### Defining Boolean
 
 Boolean is **'0 or 1', or 'True or False'.** This type of value has only both true or false.
