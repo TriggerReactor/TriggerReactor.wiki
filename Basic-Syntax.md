@@ -34,7 +34,9 @@ In the previous example, you’ll notice some text preceded by `//`.  This is ca
 
 The first line contains a single line comment.  Any text from the `//` symbol all the way until the end of the current line will be ignored, even if it contains code that could be executed.
 
-If you need a large comment, you can also use a multi-line comment:
+If you need a large comment, you can also use a multi-line comment.
+Multi-line comments begin with `/*` and end with `*/`
+For example:
 
     /* Grief Protection v0.3
     A script by John Smith
@@ -52,19 +54,18 @@ To put a String value inside of your script, the text must be surrounded by a do
 
 For example, if you want this sentence to be defined as a String: `HI I'm Mr.John!  Nice To meet you!`
 
-You just attach **"**  on start and end of the sentence:`"HI I'm Mr.John!  Nice To meet you!"`
+You just attach **"**  onto the start and end of the sentence: `"HI I'm Mr.John!  Nice To meet you!"`
 
 
-&nbsp;
+#### Adding String
 
-#### **BUT** then, **how can we add variable that has String value?**
+As you know, the + symbol means to add.  This operator is also used to put two String together.
 
-As you know, **'+ (plus symbol)'** means "ADD". And this symbol is also used to put two String together.
+For Example, `"HI! MY NAME IS JEFF!"` is the same as `"HI!" + " MY NAME IS " + "JEFF" + "!"`
 
-For Example, `"HI! MY NAME IS JEFF!"` is also can be `"HI!" + "MY NAME IS" + "JAFF" + "!"`
+You can also add strings to any other type of value, such as: String value like, `"HI! MY NAME IS "+$playername+"!"`
 
-If you use this way, you can also use variable with String value like, `"HI! MY NAME IS "+$playername+"!"` 
-(By the way, $playername returns name of a player(who executed a trigger))
+(For more information about $playername and other placeholders, see [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders))
 
 ### Defining Integer
 
