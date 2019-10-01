@@ -1,6 +1,6 @@
 ## Left to Right and Top to Bottom
 
-In TriggerReactor, the codes are **read from left to right, and then top to bottom**.
+In TriggerReactor, commands are read **from left to right, and then top to bottom**.
 
     #MESSAGE "hi"; #MESSAGE "hi2"
     #MESSAGE "hi3"
@@ -40,19 +40,17 @@ If you need a large comment, you can also use a multi-line comment:
     A script by John Smith
     To see configuration options, run /gpconfig */
 
-The contents of multi-line comment are also ignored, even if it has executable code.
+The contents of a multi-line comment are also ignored, even if it contains executable code.
 
 ## Define Value's Type
-As you know, because Trigger Reactor is one of Minecraft Java Edition's plugins, Trigger Reactor is based on Java. There are some 'Types' we usually use in Java, String, Integer, Double, and Boolean.
+TriggerReactor scripts can interact with many different types of data.  This section defines the most common types: String, Integer, and Boolean.
 
 ### Defining String
-String is a type that have a stream of characters, like **"ABCD"** having a stream of 4 characters A, B, C, and D. So if you want to send a message of a sentence to user, you have to use String value mostly.
+String is a type that represents a piece of text.  Strings are used when interfacing with data such as item names, chat messages, and usernames.
 
-Then, **how can we make our message defined as String?** It's simple.
-If you attach **" (Double Quote)** on start and end of the sentence, then you defined the sentence between those two Double Quotes as **String**.
+To put a String value inside of your script, the text must be surrounded by a double quotes `"` so that TriggerReactor knows that the text should be treated as a String value and not executable code.
 
-
-For example, if you want  this sentence to be defined as **String** on TR: `HI I'm Mr.John!  Nice To meet you!`
+For example, if you want this sentence to be defined as a String: `HI I'm Mr.John!  Nice To meet you!`
 
 You just attach **"**  on start and end of the sentence:`"HI I'm Mr.John!  Nice To meet you!"`
 
