@@ -1,12 +1,12 @@
-Executors는 트리거에서 사용할 수 있는 명령입니다. #MESSAGE는 제공되는 Executor 중 한 명이며, 원한다면 자신만의 Executor를 만들 수 있습니다.
+Executors는 트리거에서 사용할 수 있는 명령입니다. TriggerReactor는 기본적으로 50개 이상의 실행자를 제공하지만 JavaScript를 잘 쓰신다면 사용하여 직접 실행자를 만들 수 있습니다.
 
 실습 해보기:
 
 `/trg run #POTION "LUCK", 100`
 
-# 일반 Executors
+# 기본 Executors
 
-이것들은 주로 사용되는 Executor들입니다. 인수를 사용할 때 주의하십시오.
+이것들은 TriggerReactor와 함께 제공된 Executor들입니다. 인수를 사용할 때 주의하십시오.
 
 주의사항:
 * **문자열에는 쌍따옴표("")가 붙고, 숫자와 변수, 불리언 값은 붙지 않습니다.**
@@ -41,6 +41,8 @@ named trigger를 실행합니다.
 
 ### #CLEARCHAT `#CLEARCHAT`
 플레이어의 채팅을 깔-끔하게 정리합니다.
+
+`2.2.0 이후로 지원되는 기능입니다`
 이제 채팅을 청소해줄 플레이어를 정의할 수 있습니다: `#CLEARCHAT player("Pro_Snape")`
 
 ### #CLEARENTITY `#CLEARENTITY 5`
@@ -127,9 +129,10 @@ inventory trigger를 엽니다
 ### #KILL`#KILL`
 플레이어 죽이기. 😖
 
-* 오로지 어드벤쳐모드나 서바이벌모드만 죽일 수 있습니다.
+* 오로지 플레이어가 서바이벌 또는 어드벤처 모드인 경우에만 적용됩니다
+2.0.0버전 이후로 작동하며 이것은 이제 어떤 게임모드에서도 작동될 것입니다.
 
-### #KICK  `#KICK`
+### #KICK  `#KICK` 3.0.0에 나올 기능입니
 
 플레이어를 서버에서 강제로 퇴장(킥) 시킵니다.
 
@@ -171,21 +174,6 @@ inventory trigger를 엽니다
     * 범위 밖의 인덱스를 가진 LORE ADD를 사용하면 어쨌든 아이템 전설의 끝에 라인이 추가됩니다.
     * 범위를 벗어난 인덱스를 가진 LORE SET를 사용하면 지정된 색인까지 빈 문자열로 정보가 채워집니다.
     * 인덱스가 범위를 벗어나면 LORE DELETE가 자동으로 실패합니다.
-
-### #MODIFYPLAYER `#MODIFYPLAYER "HEALTH" 10`
-플레이어의 상태를 수정합니다.
-
-|타입|들어갈 값|설명|
-|:------|:------|:------|
-|HEALTH|숫자|20은 ♡10개입니다.|
-|FOOD|숫자|20은 🍗10개입니다.|
-|SATURATION|숫자|20은 최대 포만감입니다.|
-|EXP|숫자|0.0에서 1.0 설정가능. 1.0은 최대|
-|WALKSPEED|숫자|0.2는 기본 속도입니다.|
-|FLYSPEED|숫자|0.1는 기본 플라잉속도입니다.|
-|FLY|불리언(Boolean)|true는 활성화; false는 비활성화|
-|GAMEMODE|문자열|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(관전은 이전 버전에서 작동하지 않을 수 있음)|
-|MAXHEALTH|숫자|플레이어의 최대체력을 설정합니다.|
 
 ### #MONEY `#MONEY 100`
 돈! 돈! 플레이어에게 돈을 지급합니다
@@ -263,6 +251,41 @@ _(1.13 부터는 블록 타입으로 숫자를 사용 할 수 없습니다.)_
 * #SETBLOCK {block id} {Location instance}
 * #SETBLOCK {block id} {block data} {Location instance}
 
+### #SETHEALTH `#SETHEALTH 19.5`
+하트수로 측정한 현재 플레이어의 체력을 설정합니다. 최대 체력보다 크거나 0보다 작으면 안됩니다 이 실행자는 체력 바가 보이지 않는 경우에도 작동합니다(크리에이티브(creative)/관전(spectator) 모드)
+
+### #SETSATURATION `#SETSATURATION 0`
+현재 플레이어의 포화를 설정한다. 양수 값이어야 합니다. 포화 상태에 대한 자세한 내용은 [here](https://minecraft.gamepedia.com/Hunger#Mechanics).을 참조하십시오.
+
+### #SETXP `#SETXP 0.2`
+현재 플레이어의 경험치(xp)를 0.0과 1.0 사이의 백분율 값으로 설정하며, 
+1.0은 다음 레벨을 나타내고 0.0은 변하지 않음을 나타낸다.
+
+### #SETWALKSPEED `#SETWALKSPEED 0.2`
+플레이어의 보행 속도를 -1.0에서 1.0 사이의 숫자로 설정합니다. 
+0.2는 정상 보행 속도, 0.1은 정상 관전자 속도입니다.
+음수의 값은 플레이어를 뒤로 걷게 할 것입니다.
+
+### #SETFLYSPEED `#SETFLYSPEED 0.1`
+-1.0에서 1.0 사이의 숫자로 현재 플레이어의 비행 속도를 설정합니다. 0.1은 정상 비행 속도입니다.
+음수의 값은 플레이어를 뒤로 날게 한다. (또한 상승/하강 방향을 반대로 하여 플레이어가 땅에서 뜨는데에 어려움을 겪을 것입니다.)
+
+### #SETFLYMODE `#SETFLYMODE true`
+플레이어의 비행 허용 여부를 설정한다. 이것을 true으로 설정하면 플레이어들은 자유롭게 비행을 할 수 있고 즉시 비행 모드로 전환할 수 있을것입니다. 
+하지만 그것을 false으로 설정하면 그들의 비행 권한이 비활성화되고, 플레이어들은 비행중이면 땅으로 곤두박칠 칠것입니다
+
+### #SETGAMEMODE `#SETGAMEMODE 1`
+현재 플레이어의 게임모드(gamemode)를 설정합니다. 다음 값이 허용된다.
+|      인수      |  번호   |
+|:--------------:|:------:|
+|  "서바이벌"     |    0   |
+|  "크리에이티브" |    1   |
+|     "모험"     |    2    |
+|    "관전자"    |    3    |
+
+### #SETMAXHEALTH `#SETMAXHEALTH 24`
+하트 단위로 측정하여 현재 플레이어의 최대 체력를 설정한다. 적어도 1은 되어야 한다.
+
 ### #SIGNEDIT `#SIGNEDIT 0, "test", -205, 79, 266`
 해당 표지판에 선택한 라인의 텍스트를 변경합니다.
 
@@ -303,5 +326,36 @@ _(1.13 부터는 블록 타입으로 숫자를 사용 할 수 없습니다.)_
 ### #WAIT `#WAIT 5`
 구문을 입력한 수의 초만큼 중단합니다. 단위는 초 입니다.
 
+
 ### #WEATHER `#WEATHER $worldname true`
 월드의 날씨를 설정합니다. true는 비 혹은 눈이 오게 하는것입니다.
+# 사용되지 않는 실행자
+이 실행자들은 최신 버전에서 더 이상 지원되지 않습니다. 그것들은 향후 릴리즈에서 제거될 것입니다.
+
+### #MODIFYPLAYER `#MODIFYPLAYER "HEALTH" 10` _2.2.0 이후로 사용되지 않습니다_
+플레이어의 상태를 수정합니다.
+
+|타입|들어갈 값|설명|
+|:------|:------|:------|
+|HEALTH|숫자|20은 ♡10개입니다.|
+|FOOD|숫자|20은 🍗10개입니다.|
+|SATURATION|숫자|20은 최대 포만감입니다.|
+|EXP|숫자|0.0에서 1.0 설정가능. 1.0은 최대|
+|WALKSPEED|숫자|0.2는 기본 속도입니다.|
+|FLYSPEED|숫자|0.1는 기본 플라잉속도입니다.|
+|FLY|불리언(Boolean)|true는 활성화; false는 비활성화|
+|GAMEMODE|문자열|SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR(관전은 이전 버전에서 작동하지 않을 수 있음)|
+|MAXHEALTH|숫자|플레이어의 최대체력을 설정합니다.|
+
+#MODIFYPLAYER는 다음 실행자로 대체되었습니다
+* #SETFOOD
+* #SETHEALTH
+* #SETSATURATION
+* #SETXP
+* #SETWALKSPEED
+* #SETFLYSPEED
+* #SETFLYMODE
+* #SETGAMEMODE
+* #SETMAXHEALTH
+
+보시다시피, 이 목록의 각 항목은 MODIFYPLAYER으,에 해당한다. 이 목록에 있는 실행자를 사용하도록 코드를 변경하면 더 짧아지므로 그렇게 하십시오. 버전 2.2.0 이전에는 이 중 어떤 것도 사용할 수 없다는 점에 유의하십시오.
