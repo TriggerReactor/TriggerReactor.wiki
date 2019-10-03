@@ -137,7 +137,7 @@ Kill current player immediately.
 * Only applies if the player is in Survival or Adventure mode
 _Since 2.0.0_ this will now work on any gamemode.
 
-### #KICK  `#KICK` _Coming in 3.0.0_
+### #KICK  `#KICK` _Since 2.2.1_
 
 Kick a player.
 
