@@ -69,24 +69,12 @@ You can also add strings to any other type of value, such as a placeholder that 
 
 ### Defining Integer
 
-An Integer is a positive or negative whole number, including 0.  (In TriggerReactor, Integers are limited to the range -2,147,483,648 to 2,147,438,647) Integers can accept arithmetic operations, such as -4 - 6.
+An Integer (often abbreviated as `int`) is a positive or negative whole number, including 0.  (In TriggerReactor, Integers are limited to the range -2,147,483,648 to 2,147,438,647) Integers can accept arithmetic operations, such as -4 - 6.
 
     #MESSAGE 3 * 9
     #MESSAGE 1 - 900
 
-It's because when Trigger Reactor's **+ (plus symbol)** is encountered and either left or right hand operand is String, the non-String type will be **automatically converted to String type** and then **concatenated together**.
+If you attempt to add an Integer and a String together, the Integer will automatically be converted to a String.
 
-### Defining Boolean
-
-Boolean is **'0 or 1', or 'True or False'.** This type of value has only both true or false.
-#### As a result, you can define Boolean value with `true` or `false`
-For Example:
-
-    bool = false
-    IF bool == false
-        #MESSAGE "Hi"
-    ELSE
-        #MESSAGE "Bye"
-    ENDIF
-
-This code will print `Hi`, because bool has **false** value.
+    #MESSAGE "Triangle sides: " + 3 // "Triangle sides: 3"
+    #MESSAGE 10 + " ways to die in Minecraft"
