@@ -63,15 +63,13 @@ As you know, the + symbol means to add.  This operator is also used to put two S
 
 For Example, `"HI! MY NAME IS JEFF!"` is the same as `"HI!" + " MY NAME IS " + "JEFF" + "!"`
 
-You can also add strings to any other type of value, such as: String value like, `"HI! MY NAME IS "+$playername+"!"`
+You can also add strings to any other type of value, such as a placeholder that evaluates to a String: `"HI! MY NAME IS "+$playername+"!"`
 
 (For more information about $playername and other placeholders, see [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders))
 
 ### Defining Integer
 
-**What is Integer? It's just number**, actually netural number, negative number or 0 (from -2,147,483,648 to 2,147,438,647). We can **calculate** with this value, like `1 + 1 = 2`, and defining it is really simple. 
-
-**Try it yourself!**
+An Integer is a positive or negative whole number, including 0.  (In TriggerReactor, Integers are limited to the range -2,147,483,648 to 2,147,438,647) Integers can accept arithmetic operations, such as -4 - 6.
 
     A = 22
     str = "Hi! My age is: "
