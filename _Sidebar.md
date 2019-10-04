@@ -14,7 +14,7 @@
 - [Named Trigger](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger_kr))
 - [Custom Trigger](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger_kr))
 - [Inventory Trigger](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger_kr))
-- [Repeating Trigger](https://github.com/wysohn/TriggerReactor/wiki/Repeating-Trigger)
+- [Repeating Trigger](https://github.com/wysohn/TriggerReactor/wiki/Repeating-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Repeating-Trigger_kr))
 ### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr))
 - List of Executors / 실행자(Executor) 목록
 ### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders) ([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr))
