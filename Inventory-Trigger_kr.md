@@ -288,7 +288,7 @@ UTF-8 기호들 중에서 몇몇은 텍스트 에디터에서 작동하지 않�
         inventory.setItem(index, item)
     ENDIF
 
-**color()에 관련하여 궁금하시다면 [CommandFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommandFunctions.html#color-java.lang.String-) 를 참조하세요.**
+
 ## 내부 변수 목록
 
 다음 목록은 인벤토리 트리거에서 사용할 수 있는 내부 변수입니다. 또한  You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables) 페이지에 있는 변수도 모두 사용할 수 있습니다.
