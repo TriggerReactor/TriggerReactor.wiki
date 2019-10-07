@@ -128,6 +128,7 @@ You can do almost any mathematical operation on numbers, using order of operatio
 |-|Subtraction|10 - 2|8|
 |*|Multiplication|10 * 2|20|
 |/|Division|10 / 2|5|
+|%|Modulus|11 % 2|1|
 |()|Brackets|10 * (3 - 2)|10|
 
 #### Strings (Text)
