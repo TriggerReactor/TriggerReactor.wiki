@@ -71,6 +71,8 @@
 - Using IS Statement / IS조건연산자 사용하기
 # Misc
 
+### [Wiki to-do list](https://github.com/wysohn/TriggerReactor/wiki/Wiki-to-do-list)
+
 ### [CustomEvents](https://github.com/wysohn/TriggerReactor/wiki/Custom-Event)
 - List of Custom Events
 
