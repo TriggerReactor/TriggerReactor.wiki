@@ -74,6 +74,13 @@ For example, if you want to print `you can "do" that`,
 
     #MESSAGE "you can \"do\" this"
 
+You can also use line breaks inside of a String with \n.
+
+    #MESSAGE "This is on one line\nThis is on another"
+
+You also need to put \\ before a backslash inside of a String so that tr won’t look for a quote or an n after it.
+
+    #MESSAGE "C:\\users"
 
 ### Defining Integer
 
