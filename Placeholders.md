@@ -106,7 +106,7 @@ _*Evaluated value type can different depends on what value you put using [#MYSQL
 |$currenttimeseconds|Number|Get epoch time(time passed since Jan 1st, 1970) in seconds.|
 |$round:{Number}:{digit}|Number|round the number provided in {Number} to {digit} after the decimal point. {digit} can be null. default is 0. **e.g.** `$round:1.3449:2` = 1.35|
 |$packlist:{type of value}:{value1}:{value2}:.....:{valueN}|List| **Advanced** Create a List that has values provided. {type of value} cannot be null, but value can be null. In this situation, the placeholder will return empty list. **Make sure provide value according to type that provided in {type of value}.**|
-|$isnumber:{String}|Boolean| true if the String contains only Number, which checks if the String can be parsed to Number.| 
+|$isnumber:{String}|Boolean|[ _**Coming in 3.0.0**_ ] true if the String contains only Number, which checks if the String can be parsed to Number.| 
 -----------------------------------
 
 ## Planned
