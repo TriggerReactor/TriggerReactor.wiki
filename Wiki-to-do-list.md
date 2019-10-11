@@ -3,7 +3,6 @@ If you address one of these problems, please update this page.
 
 ## Both
 - Add String escaping info.
-- Add a notice about unescaped $.
 - Document the % operator.
 - Add the commands from [#187](https://github.com/wysohn/TriggerReactor/pull/187)
 - Add the /trg timings command and the timing system
