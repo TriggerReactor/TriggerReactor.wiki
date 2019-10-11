@@ -67,6 +67,14 @@ You can also add strings to any other type of value, such as a placeholder that 
 
 (For more information about $playername and other placeholders, see [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders))
 
+#### Escaping with double quotes
+If you want to use double quotes(") in your String, you can simply put \\ right back of the symbol.
+
+For example, if you want to print `you can "do" that`,
+
+    #MESSAGE "you can \"do\" this"
+
+
 ### Defining Integer
 
 An Integer (often abbreviated as `int`) is a positive or negative whole number, including 0.  (In TriggerReactor, Integers are limited to the range -2,147,483,648 to 2,147,438,647) Integers can accept arithmetic operations, such as -4 - 6.
@@ -78,3 +86,35 @@ If you attempt to add an Integer and a String together, the Integer will automat
 
     #MESSAGE "Triangle sides: " + 3 // "Triangle sides: 3"
     #MESSAGE 10 + " ways to die in Minecraft"
+
+---
+
+#### If you are learning java, and want to convert it in manually 
+First of all, you should import String class through'IMPORT java.lang.String' and then you can convert Integer value to String using 'String.valueOf(int)'
+
+The code given below looks pretty complicated, but it's easy if you understand how it works.
+
+    IMPORT java.lang.String
+    A = 22
+    str = "My Age is: "
+    strA = String.valueOf(A)
+    #MESSAGE str + strA
+
+The code above will print `"My Age is: 22"` when it executed. In conclusion, valueOf()  method is a static method in String class, which converts the value that provided as parameter.
+
+### Defining Boolean
+
+Boolean is binary, 0 and 1, true and false.
+
+#### You can just define it with true and false.
+
+Example:
+
+    bool = false
+    IF bool == false
+        #MESSAGE "hi"
+    ELSE
+        #MESSAGE "bye"
+    ENDIF
+
+Because the local variable named 'bool' has **false** value, It will print "hi".
