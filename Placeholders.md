@@ -81,7 +81,8 @@ The following placeholders will only work if you have Vault installed:
 
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-|$group|String|The current player's permission group.|
+|$group|String[]|Returns The current player's permission groups as Array of String.|
+|$firstgroup|String|The current player's permission group.|
 |$haspermission:{String}|Boolean|True if the current player has the permission.  For example: `IF $haspermission:"some.per.mission"`|
 |$money|Number|`#MESSAGE "you have "+$money+" dollars!"`|
 |$prefix|String||
@@ -90,7 +91,7 @@ The following placeholders will only work if you have Vault installed:
 ### Mysql
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-|$mysql:{String}|*Depends|Get value from mysql associated with provided key.|
+|$mysql:{String}|*Depends| **Advanced** Get value from mysql associated with provided key.|
 
 _*Evaluated value type can different depends on what value you put using [#MYSQL](https://github.com/wysohn/TriggerReactor/wiki/Executors#mysql-mysql-myvalue-hoho) Executor._
 
@@ -103,6 +104,9 @@ _*Evaluated value type can different depends on what value you put using [#MYSQL
 |$random:{Number}|Number|`#MESSAGE "From 0 to 5: "+$random:6`|
 |$random:{Number}:{Number}|Number|`#MESSAGE "From 1 to 6: "+$random:1:7`|
 |$currenttimeseconds|Number|Get epoch time(time passed since Jan 1st, 1970) in seconds.|
+|$round:{Number}:{digit}|Number|round the number provided in {Number} to {digit} after the decimal point. {digit} can be null. default is 0. **e.g.** `$round:1.3449:2` = 1.35|
+|$packlist:{type of value}:{value1}:{value2}:.....:{valueN}|List| **Advanced** Create a List that has values provided. {type of value} cannot be null, but value can be null. In this situation, the placeholder will return empty list. **Make sure provide value according to type that provided in {type of value}.**|
+|$isnumber:{String}|Boolean| true if the String contains only Number, which checks if the String can be parsed to Number.| 
 -----------------------------------
 
 ## Planned
