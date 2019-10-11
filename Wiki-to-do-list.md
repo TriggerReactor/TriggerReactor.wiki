@@ -8,5 +8,6 @@ If you address one of these problems, please update this page.
 
 ## Korean Wiki
 - [Create Repeating Trigger_kr](https://github.com/wysohn/TriggerReactor/issues/211)
+- add \\\\ and \n to basic syntax
 
 ## English Wiki
