@@ -18,6 +18,7 @@ But from 3.0.0 which is now tested as Beta, handles it.
 Rules
 * starts with $ and end when reaches end of string or a white space
   * `"my name is $playername"` `"hey $playername !"`
+  * `"no way to escape, $playername"
 * starts with ${ and ends with }
   * `"hey ${playername}!"`
   * Exception if not closed with }
