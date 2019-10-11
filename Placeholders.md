@@ -9,6 +9,23 @@ Try it yourself:
 
 If my IGN was MidnightSugar, this would output "Hello MidnightSugar.".
 
+---
+## [Announcement] TR now handles placeholders written in String. (Coming in 3.0.0)
+
+Previously, If $placeholder is located between double quotes, like "hi $playername", it's not handled as placeholder, but just a part of string.
+But from 3.0.0 which is now tested as Beta, handles it.
+ 
+Rules
+* starts with $ and end when reaches end of string or a white space
+  * `"my name is $playername"` `"hey $playername !"`
+* starts with ${ and ends with }
+  * `"hey ${playername}!"`
+  * Exception if not closed with }
+
+**WARNING: You should escape all $ symbol if you use it as String, not as PlaceHolder.**
+e.g. "Your currency: "+$money+" \\$" (As you know, '\\' is escape symbol.
+
+---
 ## List of Placeholders
 
 This is the complete list of placeholders currently available in Trigger Reactor. If your placeholder isn't listed here,
