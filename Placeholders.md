@@ -87,7 +87,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |:------|:------|:------|
 |$helditemname|String|held item material name|
 |$helditemdisplayname|String|held item display name if exists|
-|$helditemid|Number|held item id|
+|$helditemid|Number|held item id (**@Deprecated in latest version(1.13+), due to bukkit behavior.**)|
 |$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
 |$helditemhasenchant:{String}|Boolean|`IF $helditemhasenchant:"LUCK"`|
 |$helditemhasenchant:{String}:{Number}|Boolean|`IF $helditemhasenchant:"LUCK":1`|
