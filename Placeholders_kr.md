@@ -88,7 +88,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |:------|:------|:------|
 |$helditemname|문자열|들고 있는 아이템의 타입 이름을 반환 **예:**(`"IRON_INGOT"`)|
 |$helditemdisplayname|문자열|들고 있는 아이템의 표시된 이름을 반환 (있을 경우)|
-|$helditemid|정수| **@Deprecated** 들고 있는 아이템의 아이디를 반환|
+|$helditemid|정수| 들고 있는 아이템의 아이디를 반환 (**상위 버전(1.13+) 에서는 @Deprecated 되었습니다.**)|
 |$helditemlore:{정수}|문자열|아이템의 {정수} 번째의 lore에 적힌 내용을 반환. **index 기준**`IF $helditemlore:0 == "+100 damage"`|
 |$helditemhasenchant:{문자열}|불 대수(Boolean)|{문자열}에 적힌 인첸트가 들고있는 아이템에 적용되어 있는지의 여부를 반환함 `IF $helditemhasenchant:"LUCK"`|
 |$helditemhasenchant:{문자열}:{정수}|불 대수(Boolean)|{문자열}에 적힌 인첸트의 {정수} 레벨의 인첸트가 들고있는 아이템에 적용되어 있는지의 여부를 반환함`IF $helditemhasenchant:"LUCK":1`|
