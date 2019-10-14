@@ -6,6 +6,6 @@ If you address one of these problems, please update this page.
 - Add the /trg timings command and the timing system
 
 ## Korean Wiki
-- [Create Repeating Trigger_kr](https://github.com/wysohn/TriggerReactor/issues/211)
+- Korean Custom Executor page need lots of correction.
 
 ## English Wiki
