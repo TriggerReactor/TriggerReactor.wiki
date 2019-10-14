@@ -5,7 +5,7 @@ _**구문이 설정된 일정한 간격(interval) 을 가지고 반복적으로 
 
 Repeat Trigger는 정해진 간격(interval) 을 가지고 어떠한 구문을 실행하는 트리거입니다. 이 트리거는 인게임에서 시작, 종료할 수 있으며, 일시정지, 재개 역시 인게임에서 조작할 수 있습니다.
 
-## 새로운 Repeat Trigger 생성하기
+## 새로운 Repeat Trigger 생성
 
 기본적인 명령어는 아래와 같습니다:
 
@@ -46,7 +46,7 @@ Repeat Trigger는 정해진 간격(interval) 을 가지고 어떠한 구문을 �
     ENDIF
 
 
-## 실행 간격 설정하기 
+## 실행 간격 설정
 
 Repeat Trigger을 처음 생성했을 때, 여러 설정은 기본값을 가지고 있습니다. 
 
@@ -63,64 +63,73 @@ Repeat Trigger을 처음 생성했을 때, 여러 설정은 기본값을 가지�
 
 시간 설정 포맷은 시간(hour), 분(minute), 그리고 초(second) 값을 모두 한 번에 나타내는 포맷으로, 특정 량의 시간을 나타내는 데에 사용합니다. CoreProtect 플러그인을 사용해봤다면 비슷함을 알 수 있지만, 사용해보지 않았다면 사용 방법을 아래에서 기술하도록 하겠습니다. 
 
-In the Time Format string, you first have a number and a character right next to it. The number represents the value, and the character represents unit. For example, 1h represents one hour, 30m represents 30 minutes, and so on.
+시간 설정 포맷을 설정할 때에는 무조건 숫자 뒤에 바로 문자가 와야 합니다. 이때 숫자는 해당  단위의 값을 나타내며, 문자는 단위를 나타냅니다. 예를 들어, 1h는 한 시간을 나타내며, 30m는 30분을 나타냅니다.
 
-For example,
+예를 들어,
 
     /trg r MyRepeat interval 100h30m20s
 
-This will set the MyRepeat to execute every 100 hours, 30 minutes, and 20 seconds. 
+위 명령어는 MyRepeat 트리거의 실행 간격을 100시간 30분 20초로 설정합니다.
 
-However, if you have two values with same unit, they will add up to one value. For example,
+그러나, 만약 같은 단위의 값이 여러 개 포함되어 있을 경우, 합산되어 적용됩니다.
+이를테면,
 
     /trg r MyRepeat interval 80s90s
 
-This will be add up to 170 seconds.
+위 명령어는 MyRepeat 트리거의 실행 간격을 170초로 설정합니다.
 
-## Editing Repeat Trigger
+## Repeat Trigger 수정
 
-Simply use the command you used for creating repeating trigger.
+특정 Repeat Trigger을 수정하려면, 해당 트리거를 생성했을 때 입력했던 커맨드를 똑같이 입력하면 됩니다.
 
-For example
+예를 들어,
 
     /trg r MyRepeat
 
-## Start Automatically
+위 명령어는 MyRepeat 트리거를 수정하기 위해 In-Game Editor모드로 진입합니다.
 
-Usually, people who make the repetition want them to start automatically on server start up, and doing so is not too hard. Just use the following command:
+## 자동 시작 설정
+
+보통, Repeat Trigger을 통해 반복을 생성하는 사용자는 서버 로드 시 자동적으로 반복이 시작되는 걸 원하는 경우가 많습니다. Repeat Trigger에서 이를 설정하기는 그리 어렵지 않습니다.
+
+예를 들어,
 
     /trg r MyRepeat autostart
 
-This will let the trigger to automatically start itself whenever the plugin load and /trg reload command has used. For /trg reload command, it will first terminate the previous repetition, and create new repetition again.
+위 명령어는 MyRepeat 트리거를 서버 로드 시에 자동적으로 반복을 시작하도록 시작합니다. 이때, 서버 로드 시가 아니라도 /trg reload 명령어를 통한 트리거 리로드시에는 서버 로드로 간주하여 기존 반복을 종료 후에 자동 재시작됩니다.
 
-## Manually Start/Stop Repeat Trigger
+## 수동으로 특정 Repeat Trigger의 반복을 시작/종료
 
-Using following command can toggle between Start/Stop status
+예를 들어,
 
     /trg r MyRepeat toggle
 
-This will completely shutting down or fresh start the repetition task; this means "init" and "stop" will be used alongside the "repeat"
+위 명령어는 MyRepeat 트리거의 반복을 시작 또는 종료합니다. 반복이 진행 중인 경우에는 반복을 멈추고, 반복이 진행 중이지 않은 경우에는 반복을 시작합니다. 이때, 트리거의 "init" 부분과 "stop"부분이 "repeat" 부분과 나란히 실행됩니다.
 
-## Pause/Un-pause Repeat Trigger
+## 특정 Repeat Trigger 일시정지/재개
 
-Sometimes, you want to just pause the repetition for some reason, not completely shutting down the task. To do so, you can simply pause the Repeat Trigger.
+가끔, 해당 반복을 종료시키지 않고 단지 일시적인 정지를 하고 싶은 경우가 있습니다. 이런 경우에는 다음 기능을 사용할 수 있습니다.
+
+예를 들어,
 
     /trg r MyRepeat pause
 
-Unlike Start/Stop, it doesn't terminate the repetition, but it just pauses it until you use the same command again to restart the Repeating Trigger from where it was paused.
+위 명령어는 MyRepeat 트리거를 일시 정지 시킵니다. 또한 정지시킨 상태에서 위 명령어를 입력하면 재개됩니다.
+`/trg MyRepeat toggle` 명령어와는 다르게, 해당 반복을 종료시키지 `/trg MyRepeat pause` 명령어를 통한 사용자의 재개 요청이 있을 때까지 반복을 일시 정지합니다.
+## Repeat Trigger 삭제
 
-## Deleting Repeat Trigger
-
-Simply use following command:
+에를 들어, 
 
     /trg r MyRepeat delete
 
-## Internal Variables
+위 명령어는 MyRepeat 트리거를 삭제합니다.
+ 
+## 내부 변수 목록
 
-This is a list of the internal variables you can use in your repeat triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
+아래에 기술된 것은 Repeat Trigger 내에서 에약되어 있는 내부 변수 목록입니다. 또한 [트리거 연동 플러그인 내부변수 목록](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables)  에서 기술된 변수 역시 사용 가능합니다.
 
-|Variable|Data Type|Description|
+|변수명|값 타입|설명|
 |:------|:------|:------:|
-|trigger|String|Indicates what event activated this trigger. (init, repeat, and stop)|
+|trigger|문자열|해당 실행이 어떠한 환경(반복 시작, 반복 중, 반복 종료)에서 실행되었는지 문자열로 반환합니다.(init, repeat, 그리고 stop 등을 반환합니다.)|
 
-To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+변수에 대한 더 많은 정보는 [Variables_kr](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr) 을 참조하시기 바랍니다.
