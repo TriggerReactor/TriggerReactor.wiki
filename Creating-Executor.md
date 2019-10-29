@@ -20,6 +20,45 @@ Lets see what's inside the Exeucuor.
 
 Obviously, the 'args' variable contains an array of the arguments that are passed from Trigger. For example, if #MESSAGE "Hi" "Hello" has executed, the MESSAGE Executor will receive "HI" in args[0] and "Hello" in args[1].
 
+### Argument Validator (since 3.0.0)
+
+Because of the previous implementation, the Executor and Placeholder had to validate the 'args' manually in order to provide robust functionality, yet because of the hard work of _geryztet_, we now don't have to do such tedious work.
+
+    validation={
+        "overloads" : [
+            [{"type":"string","name":"world"},
+                {"type":"int", "minimum":-999999},
+                {"type":"int"},
+                {"type":"int"}],
+            [{}]
+        ]
+    }
+    function TP(args){
+        if(overload == 0){
+        } else if(overload == 1){
+        }
+    }
+
+the "overloads" must be a 2D array: The outer array containing arrays, and the inner array containing the javascript objects.
+
+#### javascript object
+|"type"|Predicate|
+|:------|:------|
+|"string"||
+|"int"|"minimum",""maximum"|
+
+Also, as you can see, there are mainly two variables that are most important: **validation** and **overload**.
+
+#### validation
+
+It's quite obvious what it does. Once you create a javascript object with the appropriate format, it will be read by TR runtime, and the 'args' will be checked accordingly right before the Executor will be invoked. Then, according to the order of arguments, it will set the 'overload' variable with the same index as to where you put your argument definition for the 'validation' variable. Of course, we do not have to worry about the arguments that are not matching the length or invalid type being passed to it since it will be all handled by the validator itself! How convenient.
+
+Above code, for example, the overload will be 0 if the input argument is in form of [String, int, int, int] and will be 1 if the input argument is in form of [Anything]. For the second argument validator, because the "type" is not specified for the second argument validator, it only checks the size of the argument (which is equivalent to args.length == 1), not the type.
+
+#### overload
+
+As already mentioned, overload is just a variable containing an integer which corresponds to the argument definition you have provided for the 'validation' variable.
+
 ## Return value
 
 You usually just return null and everything will work 99% of the time. But there are some return values if you want to specifically control the Trigger's execution steps. If you return Executor.STOP instead of null, any codes under this Executor will be ignored, and the Trigger will terminate immediately. This is exactly how the #STOP executor stops the Trigger. But as I said, you will return null most of the time anyway, which will indicate normal operation.  Returning anything other than Executor.STOP or null will cause undefined behavior and is never useful.  If you want to return any information to the trigger, create a custom placeholder instead.
