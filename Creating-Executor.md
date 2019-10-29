@@ -51,13 +51,13 @@ Also, as you can see, there are mainly two variables that are most important: **
 
 #### validation
 
-It's quite obvious what it does. Once you create a javascript object with the appropriate format, it will be read by TR runtime, and the 'args' will be checked accordingly right before the Executor will be invoked. Then, according to the order of arguments, it will set the 'overload' variable with the same index as to where you put your argument definition for the 'validation' variable. Of course, we do not have to worry about the arguments that are not matching the length or invalid type being passed to it since it will be all handled by the validator itself! How convenient.
+It's quite obvious what it does. Once you create a javascript object with the appropriate format, it will be read by TR runtime, and the `args` will be checked accordingly right before the Executor will be invoked. Then, according to the order of arguments, it will set the `overload` variable with the same index as to where you put your argument definition for the `validation` variable. Of course, we do not have to worry about the arguments that are not matching the length or invalid type being passed to it since it will be all handled by the validator itself! How convenient.
 
-Above code, for example, the overload will be 0 if the input argument is in form of [String, int, int, int] and will be 1 if the input argument is in form of [Anything]. For the second argument validator, because the "type" is not specified for the second argument validator, it only checks the size of the argument (which is equivalent to args.length == 1), not the type.
+Above code, for example, the `overload` will be 0 if the input argument is in form of [String, int, int, int] and will be 1 if the input argument is in form of [Anything]. For the second argument validator, because the "type" is not specified for the second argument validator, it only checks the size of the argument (which is equivalent to args.length == 1), not the type.
 
 #### overload
 
-As already mentioned, overload is just a variable containing an integer which corresponds to the argument definition you have provided for the 'validation' variable.
+As already mentioned, overload is just a variable containing an integer which corresponds to the index of argument-validation definition you have provided for the 'validation' variable.
 
 ## Return value
 
