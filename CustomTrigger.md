@@ -73,7 +73,11 @@ If you look for Zrips' Jobs Reborn plugin's [JobsJoinEvent](https://github.com/Z
 
     /trg custom com.gamingmesh.jobs.api.JobsJoinEvent JobsJoinHandle #MESSAGE player.getUserName()+" has joined the job "+job.getName()
 
-_It's very unfortunate that the variable name 'player' over-wraps with the JobsJoinEvent's 'player' variable. In this case, 'player' is JobsPlayer, not Player._
+_It's very unfortunate that the variable name 'player' over-wraps with the JobsJoinEvent's 'player' variable. In this case, 'player' is JobsPlayer, not Player.
+
+The solution to this is to re-assign the 'player' variable back to Player. In Jobs, this can be done as follows:
+player = event.getPlayer().getPlayer()
+_
 
 as you can see from the above example, you have the variables already extracted from the event's field. Even more, you can access the event itself by using 'event' variable. 'event' variable is the exact same event that was fired by Bukkit.
 
