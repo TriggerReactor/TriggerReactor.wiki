@@ -4,7 +4,7 @@
 
 ### Bukkit
 
-These variables require third-party plugins in order to work. They are used in format `vault.balance(player)`.
+These variables require third-party plugins in order to work. They are used in format `vault.balance(player)`. This method will return balance of player.
 
 |Variable|Data Type|Plugin Required|
 |:------|:------|:------:|
