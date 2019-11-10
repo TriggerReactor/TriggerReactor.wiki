@@ -28,6 +28,8 @@ TR을 하시면서 도움이 필요할 때, 기능을 제안하고 싶을 때, "
 * TR 개발버전: https://github.com/wysohn/TriggerReactor/releases
 * TR 웹사이트: http://trg-reactor.co.kr
 
+### 강좌 글
+* 관리자 Pro_Snape의 강좌: [링크](https://www.koreaminecraft.net/index.php?mid=review&search_target=nick_name&search_keyword=Pro_Snape)
 ### 유튜브
 * 강원기_ 님의 강좌: https://www.youtube.com/watch?v=SiKD2hA677Q
 * 화랑채널: https://www.youtube.com/watch?v=scqZwIKIwKw
