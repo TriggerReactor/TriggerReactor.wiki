@@ -9,24 +9,19 @@ Try it yourself:
 
 If my IGN was MidnightSugar, this would output "Hello MidnightSugar.".
 
----
-## [Announcement] TR now handles placeholders written in String. (Coming in 3.0.0)
+Before 3.0.0, If $placeholder is located between double quotes, like "hi $playername", it's not handled as placeholder, but just a part of string.
+But after 3.0.0, it will be interpreted as a placeholder and its result is embedded in the string
 
-Previously, If $placeholder is located between double quotes, like "hi $playername", it's not handled as placeholder, but just a part of string.
-But from 3.0.0 which is now tested as Beta, handles it.
- 
-Rules
-* starts with $ and end when reaches end of string or a white space
+There are 2 ways to write placeholders inside of strings:
+* start with $ and end with the end of the string or a white space
   * `"my name is $playername"` `"hey $playername !"`
   * `"no way to escape, $playername"
-* starts with ${ and ends with }
+* start with ${ and end with }
   * `"hey ${playername}!"`
-  * Exception if not closed with }
 
 **WARNING: You should escape all $ symbol if you use it as String, not as PlaceHolder.**
 e.g. "Your currency: "+$money+" \\$" (As you know, '\\' is escape symbol.
 
----
 ## List of Placeholders
 
 This is the complete list of placeholders currently available in Trigger Reactor. If your placeholder isn't listed here,
@@ -87,7 +82,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |:------|:------|:------|
 |$helditemname|String|held item material name|
 |$helditemdisplayname|String|held item display name if exists|
-|$helditemid|Number|held item id (**@Deprecated in latest version(1.13+), due to bukkit behavior.**)|
+|$helditemid|Number|held item id (**@Deprecated in latest version(1.13+), due to new item id system.**)|
 |$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
 |$helditemhasenchant:{String}|Boolean|`IF $helditemhasenchant:"LUCK"`|
 |$helditemhasenchant:{String}:{Number}|Boolean|`IF $helditemhasenchant:"LUCK":1`|
@@ -126,6 +121,11 @@ _*Evaluated value type can different depends on what value you put using [#MYSQL
 |$packlist:{type of value}:{value1}:{value2}:.....:{valueN}|List| **Advanced** Create a List that has values provided. {type of value} cannot be null, but value can be null. In this situation, the placeholder will return empty list. **Make sure provide value according to type that provided in {type of value}.**|
 |$isnumber:{String}|Boolean|[ _**Coming in 3.0.0**_ ] true if the String contains only Number, which checks if the String can be parsed to Number.| 
 -----------------------------------
+## Upcoming in trg 3.0.0
+
+|:------|:------|:------|
+|$helditem|ItemStack|the item that the current player is holding.  If the player is not holding any item, the result of helditem is an AIR item.|
+|$id:{ItemStack}|Number|The numerical id of this item (**@Deprecated in latest version(1.13+), due to new item id system.**)|
 
 ## Planned
 
