@@ -42,7 +42,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |Placeholder|반출 타입|참고|
 |:------|:------|:------|
 |$playername|문자열|현재 플레이어 이름|
-|$playeruuid|문자열|현재 플레이어 UUID|
+|$playeruuid|문자열|현재 플레이어 UUID. 플레이어가 이름을 바꿔도 UUID는 유지됩니다.|
 |$ip|문자열|현재 플레이어의 IP|
 |$gamemode|문자열|반출내용 : SURVIVAL, CREATIVE, ADVENTURE, SPECTATOR|
 |$health|실수|현재 플레이어의 체력|
