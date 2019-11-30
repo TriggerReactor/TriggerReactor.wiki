@@ -126,6 +126,7 @@ _*Evaluated value type can different depends on what value you put using [#MYSQL
 |:------|:------|:------|
 |$helditem|ItemStack|the item that the current player is holding.  If the player is not holding any item, the result of helditem is an AIR item.|
 |$id:{ItemStack}|Number|The numerical id of this item (**@Deprecated in latest version(1.13+), due to new item id system.**)|
+|$cmdline:{from}:{to}|String|get command line as a String. (**Works in Command Trigger or onCommand Custom Trigger only**).|
 
 ## Planned
 
