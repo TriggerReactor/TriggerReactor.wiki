@@ -125,6 +125,14 @@ _*반환되는 값은 [#MYSQL](https://github.com/wysohn/TriggerReactor/wiki/Exe
 |$packlist:{값 형식}:{값}:{값}:.....:{값}|List|{값 형식}을 따르는 List를 생성하여 index 0부터 {값}을 차례대로 넣어 List 자체를 반환함. {값}에 아무것도 적지 않으면 빈 배열이 생성됨. **주의: 값 형식과 맞는 값을 입력해야 함**|
 |$isnumber:{문자열}|불 대수(Boolean)|[ _**Coming in 3.0.0**_ ]해당 문자열이 Number로써 파싱될 수 있는지 여부, 즉 숫자로만 구성되어 있는지 반환.| 
 -----------------------------------
+## TRG 3.0.0 에서 추가 예정
+
+|Placeholder|타입|참고|
+|:------|:------|:------|
+|$helditem|ItemStack|현재 플레이어가 들고있는 아이템. 아무것도 들고있지않다면 AIR 형 아이템이 반환됩니다.|
+|$id:{ItemStack}|Number|아이템의 정수형 값을 가져옵니다 (**@최신버전(1.13+) 에서는 마인크래프트 자체적인 시스템 변화로 지원되지 않습니다.**)|
+|$cmdline:{from}:{to}|String|명령어를 문자열로써 가져옵니다. (**Command 트리거나 onCommand Custom 트리거에서만 사용 가능**).|
+|$entityname|String|현재 엔티티의 표시명을 가져옵니다.|
 
 ## 추가예정(Planned)
 
