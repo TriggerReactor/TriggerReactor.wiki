@@ -40,20 +40,21 @@ use the following command will delete the custom trigger
 
 Trigger Reactor provides some of the pre-defined abbreviations for event name.
 
-|Abbreviation|Description|
-|:----:|:----:|
-|onJoin|Triggers when a **player** joins server.|
-|onQuit|Triggers when a **player** quits server.|
-|onPlayerDeath|Triggers when a **player** dies.|
-|onInteract|Triggers when a **player** interact with blocks.|
-|onInteractEntity|Triggers when a **player** interact with entity.|
-|onChat|Triggers when a **player** chats.|
-|onEntitySpawn|Triggers when an **entity** spawns.|
-|onEntityDeath|Triggers when an **entity** dies.|
-|onBlockPlace|Triggers when a **player** placed a **block**.|
-|onBlockBreak|Triggers when a **player** breaks a **block**.|
-|onStart|Triggers when this plugin first starts.|
-|onStop|Triggers when this plugin stops.|
+|Abbreviation|Description|Availablity|
+|:----:|:----:|:----:|
+|onJoin|Triggers when a **player** joins server.||
+|onQuit|Triggers when a **player** quits server.||
+|onPlayerDeath|Triggers when a **player** dies.||
+|onInteract|Triggers when a **player** interact with blocks.||
+|onInteractEntity|Triggers when a **player** interact with entity.||
+|onChat|Triggers when a **player** chats.||
+|onCommand|Triggers before the command used by **player** being processed.|3.0.0|
+|onEntityDeath|Triggers when an **entity** dies.||
+|onBlockPlace|Triggers when a **player** placed a **block**.||
+|onBlockMultiPlace|Triggers when a **player** placed a double **block** (bed, etc).|3.0.0|
+|onBlockBreak|Triggers when a **player** breaks a **block**.||
+|onStart|Triggers when this plugin first starts.||
+|onStop|Triggers when this plugin stops.||
 
 * I bold-ed the mostly used internal variables for your ease.
 
