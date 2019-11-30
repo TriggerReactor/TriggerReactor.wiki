@@ -48,7 +48,7 @@ Trigger Reactor provides some of the pre-defined abbreviations for event name.
 |onInteract|Triggers when a **player** interact with blocks.||
 |onInteractEntity|Triggers when a **player** interact with entity.||
 |onChat|Triggers when a **player** chats.||
-|onCommand|Triggers before the command used by **player** being processed.|3.0.0|
+|onCommand|Triggers before the command used by a **player** being processed.|3.0.0|
 |onEntityDeath|Triggers when an **entity** dies.||
 |onBlockPlace|Triggers when a **player** placed a **block**.||
 |onBlockMultiPlace|Triggers when a **player** placed a double **block** (bed, etc).|3.0.0|
