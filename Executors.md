@@ -250,6 +250,13 @@ For bungeecord setups. Sends the player to specified server.
 ### #SETBLOCK `#SETBLOCK "STONE", -204, 82, 266`
 Set block at the specified coordinate
 
+_(Since Bukkit 1.13, only material name is allowed.)_
+
+* #SETBLOCK {block id} {x} {y} {z}
+* #SETBLOCK {block id} {block data} {x} {y} {z}
+* #SETBLOCK {block id} {Location instance}
+* #SETBLOCK {block id} {block data} {Location instance}
+
 ### #SETHEALTH `#SETHEALTH 19.5`
 Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
 
@@ -278,15 +285,17 @@ Sets the current player's gamemode.  The following values are allowed:
 | "adventure" |    2   |
 | "spectator" |    3   |
 
+### #SETITEMLORE {lore} {item}`#SETITEMLORE "This sword protects you...\nIf you use it well", $helditem`
+*Coming in 3.0*
+Set the lore of the specified item.  Color codes using & are supported.
+To create a lore with multiple lines, separate the lines with `\n`
+
+### #SETITEMNAME `#SETITEMNAME "Weed Whacker", $helditem`
+*Coming in 3.0*
+Set the name of the specified item.  Color codes using & are supported.
+
 ### #SETMAXHEALTH `#SETMAXHEALTH 24`
 Sets the current player's max health, measured in half-hearts.  Must be at least 1
-
-_(Since Bukkit 1.13, only material name is allowed.)_
-
-* #SETBLOCK {block id} {x} {y} {z}
-* #SETBLOCK {block id} {block data} {x} {y} {z}
-* #SETBLOCK {block id} {Location instance}
-* #SETBLOCK {block id} {block data} {Location instance}
 
 ### #SIGNEDIT `#SIGNEDIT 0, "test", -205, 79, 266`
 Change the line of the sign post
