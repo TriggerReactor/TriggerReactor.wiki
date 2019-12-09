@@ -8,6 +8,7 @@ If you address one of these problems, please update this page.
 - Custom Executor page should have validation system for future update of [#198](https://github.com/wysohn/TriggerReactor/pull/198)
 
 ## Korean Wiki
+- Add executors and placeholders from #224
 - Korean Custom Executor page need lots of correction.
 
 ## English Wiki
