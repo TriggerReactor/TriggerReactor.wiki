@@ -232,6 +232,15 @@ Additionally, UTF-8 symbols donâ€™t work with some text editors, and minecraftâ€
         inventory.setItem(index, item) // you put item back the inventory
     ENDIF
 
+## Executors and Placeholders for inventory triggers
+
+### #SETSLOT *Coming in 3.0*
+* SETSLOT {slot} {item}
+Set the slot number of the inventory trigger to the item.  This is not a permanent change, it will only apply to the current player and only last until the inventory trigger stops.
+
+### $slot `$slot:0` *Coming in 3.0*
+Gets the item in slot number specified.
+
 ## Internal Variables
 
 This is a list of the internal variables you can use in your inventory triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
