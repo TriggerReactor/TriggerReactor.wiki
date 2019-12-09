@@ -260,14 +260,13 @@ _(Since Bukkit 1.13, only material name is allowed.)_
 ### #SETHEALTH `#SETHEALTH 19.5`
 Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
 
-### #SETHELDITEM `#SETHELDITEM item("APPLE", 1)`
+### #SETHELDITEM `#SETHELDITEM item("APPLE", 1)` *Coming in 3.0*
 Set the held item.  The old item will be lost.
 
-### #SETOFFHAND `#SETOFFHAND item("SHIELD", 1)`
+### #SETOFFHAND `#SETOFFHAND item("SHIELD", 1)` *Coming in 3.0*
 Set the item in the offhand slot.  The old item will be lost.
 
-### #SETPLAYERINV `#SETPLAYERINV 0, item("AIR", 1)`
-
+### #SETPLAYERINV `#SETPLAYERINV 0, item("AIR", 1)` *Coming in 3.0*
 * SETPLAYERINV {slot} {item}
 Set an item in the player’s inventory.  Inventory slot numbers start at 0.  The old item will be lost.
 
@@ -296,12 +295,12 @@ Sets the current player's gamemode.  The following values are allowed:
 | "adventure" |    2   |
 | "spectator" |    3   |
 
-### #SETITEMLORE {lore} {item}`#SETITEMLORE "This sword protects you...\nIf you use it well", $helditem`
+### #SETITEMLORE {lore} {item}`#SETITEMLORE "This sword protects you...\nIf you use it well", $helditem` *Coming in 3.0*
 *Coming in 3.0*
 Set the lore of the specified item.  Color codes using & are supported.
 To create a lore with multiple lines, separate the lines with `\n`
 
-### #SETITEMNAME `#SETITEMNAME "Weed Whacker", $helditem`
+### #SETITEMNAME `#SETITEMNAME "Weed Whacker", $helditem` *Coming in 3.0*
 *Coming in 3.0*
 Set the name of the specified item.  Color codes using & are supported.
 
