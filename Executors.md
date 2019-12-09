@@ -260,6 +260,17 @@ _(Since Bukkit 1.13, only material name is allowed.)_
 ### #SETHEALTH `#SETHEALTH 19.5`
 Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
 
+### #SETHELDITEM `#SETHELDITEM item("APPLE", 1)`
+Set the held item.  The old item will be lost.
+
+### #SETOFFHAND `#SETOFFHAND item("SHIELD", 1)`
+Set the item in the offhand slot.  The old item will be lost.
+
+### #SETPLAYERINV `#SETPLAYERINV 0, item("AIR", 1)`
+
+* SETPLAYERINV {slot} {item}
+Set an item in the player’s inventory.  Inventory slot numbers start at 0.  The old item will be lost.
+
 ### #SETSATURATION `#SETSATURATION 0`
 Sets the current player's saturation.  Must be a positive value.  For more information about saturation, look [here](https://minecraft.gamepedia.com/Hunger#Mechanics).
 
