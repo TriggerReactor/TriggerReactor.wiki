@@ -126,9 +126,14 @@ _*Evaluated value type can different depends on what value you put using [#MYSQL
 |Placeholder|Type|Remark|
 |:------|:------|:------|
 |$helditem|ItemStack|the item that the current player is holding.  If the player is not holding any item, the result of helditem is an AIR item.|
+|$offhanditem|ItemStack|the item that the player is holding in their offhand. If the player is not holding any item, the result of helditem is an AIR item.|
+|$idname:{ItemStack}|String|the name of the item’s id.  For example: REDSTONE_BLOCK, STONE_PICKAXE|
 |$id:{ItemStack}|Number|The numerical id of this item (**@Deprecated in latest version(1.13+), due to new item id system.**)|
+|$lore:{ItemStack}|String|The lore of the item|
+
 |$cmdline:{from}:{to}|String|get command line as a String. (**Works in Command Trigger or onCommand Custom Trigger only**).|
 |$entityname|String|get display name of the entity.|
+
 
 ## Planned
 
