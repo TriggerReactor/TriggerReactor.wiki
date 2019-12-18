@@ -76,6 +76,8 @@
 ### [CustomEvents](https://github.com/wysohn/TriggerReactor/wiki/Custom-Event)
 - List of Custom Events
 
+### [PAPI Expansion](https://github.com/wysohn/TriggerReactor/wiki/Papi-Expansion)
+
 ### [JavaDoc](https://wysohn.github.io/)
 
 # Examples
