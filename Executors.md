@@ -132,11 +132,6 @@ If the player already has an inventory open, that inventory will close.
 
 ### #ITEMFRAMESET
 
-### #KILL`#KILL`
-Kill current player immediately.
-* Only applies if the player is in Survival or Adventure mode
-_Since 2.0.0_ this will now work on any gamemode.
-
 ### #KICK  `#KICK` _Since 2.2.1_
 
 Kick a player.
@@ -148,11 +143,23 @@ Kick a player.
 |`#KICK player`       |Kick a provided player without saying any reason.|
 |`#KICK player "reason"`|Kick a provided player with provided reason.|
 
+
+### #KILL`#KILL`
+Kill current player immediately.
+* Only applies if the player is in Survival or Adventure mode
+_Since 2.0.0_ this will now work on any gamemode.
+
 ### #LEVEROFF
+
+Make the lever powered-off at the specified coordinate.
 
 ### #LEVERON
 
+Make the lever powered-on at the specified coordinate.
+
 ### #LEVERTOGGLE
+
+Power on/off the lever at the specified coordinate.
 
 ### #LIGHTNING `#LIGHTNING $worldname, 100, 70, 100`
 Strikes lightning at location
@@ -212,6 +219,10 @@ Gives player a potion effect.
 * You may specify the potion level
     * #POTION "LUCK" 100 1
 
+### #PUSH `#PUSH player, 1, 2, 5`
+
+Pushes an entity in specific direction.
+
 ### #ROTATEBLOCK `#ROTATEBLOCK "EAST", -204, 82, 266`
 Rotate the block to the given direction
 
@@ -257,6 +268,11 @@ _(Since Bukkit 1.13, only material name is allowed.)_
 * #SETBLOCK {block id} {Location instance}
 * #SETBLOCK {block id} {block data} {Location instance}
 
+### #SETCOUNT `#SETCOUNT 3, $helditem` _*(Coming in 3.1)*_
+
+Sets quantity of provided item.
+
+
 ### #SETHEALTH `#SETHEALTH 19.5`
 Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
 
@@ -287,6 +303,10 @@ Sets the current player's flying speed, as a number between -1.0 and 1.0.  0.1 i
 
 ### #SETFLYMODE `#SETFLYMODE true`
 Sets whether or not the player is allowed to fly.  Setting it to true will allow them to freely switch in and out of flight and immediately switch them to flight mode.  Setting it to false will disable their flight permissions and they will immediately stop flying.
+
+### #SETFOOD `#SETFOOD 18`
+
+Sets the current player's food level, measured in half-meats.  Must not be more than the max food level or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode).
 
 ### #SETGAMEMODE `#SETGAMEMODE 1`
 Sets the current player's gamemode.  The following values are allowed:
