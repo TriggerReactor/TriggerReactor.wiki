@@ -63,6 +63,12 @@ For example,
 
 This will set the MyRepeat to execute every 100 hours, 30 minutes, and 20 seconds. 
 
+
+***
+### _**Coming in 3.1.0**_
+from 3.1.0, Time Format also supports 'tick(s)' unit. 1 second is 20 ticks, and 1 tick is 1/20 second.
+you can use it just exactly same way as you used in other units, like `10h30m4s17t`
+***
 However, if you have two values with same unit, they will add up to one value. For example,
 
     /trg r MyRepeat interval 80s90s
