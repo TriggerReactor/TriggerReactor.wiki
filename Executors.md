@@ -266,6 +266,9 @@ Set the held item.  The old item will be lost.
 ### #SETOFFHAND `#SETOFFHAND item("SHIELD", 1)` *Coming in 3.0*
 Set the item in the offhand slot.  The old item will be lost.
 
+### #SETSLOT `#SETSLOT 8, item("STONE", 1)`
+Set the player's current inventory slot. The old item will be lost.
+
 ### #SETPLAYERINV `#SETPLAYERINV 0, item("AIR", 1)` *Coming in 3.0*
 * SETPLAYERINV {slot} {item}
 Set an item in the player’s inventory.  Inventory slot numbers start at 0.  The old item will be lost.
