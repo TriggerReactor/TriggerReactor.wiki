@@ -5,23 +5,23 @@ _**구문이 설정된 일정한 간격(interval) 을 가지고 반복적으로 
 
 Repeat Trigger는 정해진 간격(interval) 을 가지고 어떠한 구문을 실행하는 트리거입니다. 이 트리거는 인게임에서 시작, 종료할 수 있으며, 일시정지, 재개 역시 인게임에서 조작할 수 있습니다.
 
-## 새로운 Repeat Trigger 생성
+## 새로운 Repeating Trigger 생성
 
 기본적인 명령어는 아래와 같습니다:
 
     /trg r <이름>
 
-다른 종류의 트리거와 다르게, Repeat 트리거에서는 one-line command, 즉, 인게임 에디터로 진입하지 않고 커맨드에서 한 줄로 구문을 입력하는 방식이 작동하지 않습니다. 
+다른 종류의 트리거와 다르게, Repeating 트리거에서는 one-line command, 즉, 인게임 에디터로 진입하지 않고 커맨드에서 한 줄로 구문을 입력하는 방식이 작동하지 않습니다. 
 
 예를 들어,
 
     /trg r MyRepeat
 
-위 명령어는 MyRepeat이라는 이름을 가진 Repeat Trigger을 생성하기 위해 In-Game Editor로 진입합니다.
+위 명령어는 MyRepeat이라는 이름을 가진 Repeating Trigger을 생성하기 위해 In-Game Editor로 진입합니다.
 
 ### 트리거 가동 형태
 
-인벤토리 트리거와 같이, Repeat Trigger에는 'trigger' 라는 내부 변수가 존재합니다. 이 변수는 현재 해당 Repeat Trigger 실행이 어떠한 환경에서 실행되었는지에 개한 정보를 담고 있습니다.
+인벤토리 트리거와 같이, Repeating Trigger에는 'trigger' 라는 내부 변수가 존재합니다. 이 변수는 현재 해당 Repeating Trigger 실행이 어떠한 환경에서 실행되었는지에 개한 정보를 담고 있습니다.
 
 예를 들어,
 
@@ -29,9 +29,9 @@ Repeat Trigger는 정해진 간격(interval) 을 가지고 어떠한 구문을 �
         mymessage = "이건 메시지 입니다."
     ENDIF
 
-위 mymessage 변수는 해당 Repeat Trigger가 맨 처음 실행될 때, 즉 /trg r <name> toggle 로 해당 트리거의 반복을 시작했을 때나 서버레서 플러그인이 로드될 때, 그리고 또/trg reload를 통한 리로드가 시행됐을 때 시행됩니다.
+위 mymessage 변수는 해당 Repeating Trigger가 맨 처음 실행될 때, 즉 /trg r <name> toggle 로 해당 트리거의 반복을 시작했을 때나 서버레서 플러그인이 로드될 때, 그리고 또/trg reload를 통한 리로드가 시행됐을 때 시행됩니다.
 
-아무튼, Repeat Trigger 내 에서는 반복이 실행되는 동안은 지역 변수가 유지되고 공유되기 때문에, init에서 필요한 변수를 초기화하는 것을 추천합니다.
+아무튼, Repeating Trigger 내 에서는 반복이 실행되는 동안은 지역 변수가 유지되고 공유되기 때문에, init에서 필요한 변수를 초기화하는 것을 추천합니다.
 
 또한, 처음 실행 이후에 반복되면서 실행되는 구문은 'trigger' 내부변수에 "repeat" 가 저장되어 실행되며, 반복을 종료할 때 실행되는 구문에서는 'trigger' 내부 변수에 "stop" 이 저장되어 실행됩니다:
 
@@ -48,7 +48,7 @@ Repeat Trigger는 정해진 간격(interval) 을 가지고 어떠한 구문을 �
 
 ## 실행 간격 설정
 
-Repeat Trigger을 처음 생성했을 때, 여러 설정은 기본값을 가지고 있습니다. 
+Repeating Trigger을 처음 생성했을 때, 여러 설정은 기본값을 가지고 있습니다. 
 
 다음 명령어를 통해 트리거의 설정및 반복 상태 등을 확인할 수 있습니다:
 
@@ -70,6 +70,12 @@ Repeat Trigger을 처음 생성했을 때, 여러 설정은 기본값을 가지�
     /trg r MyRepeat interval 100h30m20s
 
 위 명령어는 MyRepeat 트리거의 실행 간격을 100시간 30분 20초로 설정합니다.
+
+***
+### _**3.1.0에서 업데이트될 사항**_
+3.1.0 부터는, 시간 설정 포맷에서 'tick(s)' 단위도 지원합니다. 1초는 20 ticks이며, 1 tick은 1/20 초 입니다.
+여느 시간 설정 포맷의 단위와 같이, 수 뒤에 `t`를 붙여 사용할 수 있습니다. 예) `10h30m4s17t`
+***
 
 그러나, 만약 같은 단위의 값이 여러 개 포함되어 있을 경우, 합산되어 적용됩니다.
 이를테면,
