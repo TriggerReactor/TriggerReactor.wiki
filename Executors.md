@@ -268,11 +268,6 @@ _(Since Bukkit 1.13, only material name is allowed.)_
 * #SETBLOCK {block id} {Location instance}
 * #SETBLOCK {block id} {block data} {Location instance}
 
-### #SETCOUNT `#SETCOUNT 3, $helditem` _*(Coming in 3.1)*_
-
-Sets quantity of provided item.
-
-
 ### #SETHEALTH `#SETHEALTH 19.5`
 Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
 
@@ -326,6 +321,15 @@ To create a lore with multiple lines, separate the lines with `\n`
 ### #SETITEMNAME `#SETITEMNAME "Weed Whacker", $helditem` *Coming in 3.0*
 *Coming in 3.0*
 Set the name of the specified item.  Color codes using & are supported.
+
+### #SETCOUNT `#SETCOUNT 3, $helditem` _*(Coming in 3.1)*_
+
+Sets quantity of provided item.
+
+### #SETTYPE `#SETTYPE "STONE", $helditem` _*(Coming in 3.1)*_
+
+Sets the type of provided item.
+**[ONLY Bukkit Supported]**
 
 ### #SETMAXHEALTH `#SETMAXHEALTH 24`
 Sets the current player's max health, measured in half-hearts.  Must be at least 1
