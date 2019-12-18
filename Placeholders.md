@@ -52,6 +52,9 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$haseffect:{String}|Boolean|True if the current player has this effect, for exampe: `IF $haseffect:"LUCK"` For the names of various status effects, see these links: [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/potion/PotionEffectTypes.html)|
 |$emptyslot|Number|Get the index of the first empty slot in the current player's inventory, with the first slot numbered at 0. -1 if the inventory is full.|
 |$emptyslots|Number|Get number of empty slots in th current player's inventory.|
+|$helditem|ItemStack|the item that the current player is holding.  If the player is not holding any item, the result of helditem is an AIR item.|
+|$slot:{index}|ItemStack|get item int the position of player's inventory. May be AIR if nothing at that position.|
+|$offhanditem|ItemStack|the item that the player is holding in their offhand. If the player is not holding any item, the result of helditem is an AIR item.|
 
 ### Location
 |Placeholder|Type|Remark|
@@ -86,6 +89,9 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 |$helditemlore:{Number}|String|`IF $helditemlore:0 == "+100 damage"`|
 |$helditemhasenchant:{String}|Boolean|`IF $helditemhasenchant:"LUCK"`|
 |$helditemhasenchant:{String}:{Number}|Boolean|`IF $helditemhasenchant:"LUCK":1`|
+|$idname:{ItemStack}|String|the name of the item’s id.  For example: REDSTONE_BLOCK, STONE_PICKAXE|
+|$id:{ItemStack}|Number|The numerical id of this item (**@Deprecated in latest version(1.13+), due to new item id system.**)|
+|$lore:{ItemStack}|String|The lore of the item|
 
 * $helditemhasenchant with level less than 1 will be ignored.
 
@@ -119,20 +125,19 @@ _*Evaluated value type can different depends on what value you put using [#MYSQL
 |$currenttimeseconds|Number|Get epoch time(time passed since Jan 1st, 1970) in seconds.|
 |$round:{Number}:{digit}|Number|round the number provided in {Number} to {digit} after the decimal point. {digit} can be null. default is 0. **e.g.** `$round:1.3449:2` = 1.35|
 |$packlist:{type of value}:{value1}:{value2}:.....:{valueN}|List| **Advanced** Create a List that has values provided. {type of value} cannot be null, but value can be null. In this situation, the placeholder will return empty list. **Make sure provide value according to type that provided in {type of value}.**|
-|$isnumber:{String}|Boolean|[ _**Coming in 3.0.0**_ ] true if the String contains only Number, which checks if the String can be parsed to Number.| 
+|$isnumber:{String}|Boolean|true if the String contains only Number, which checks if the String can be parsed to Number.| 
+|$cmdline:{from}:{to}|String|get command line as a String. (**Works in Command Trigger or onCommand Custom Trigger only**).|
+|$entityname|String|get display name of the entity. (**Works in entity related triggers only**)|
+|$killername|String|get name of the killer. (**Only useful in death related triggers such as onDeath CustomTrigger**)|
+
 -----------------------------------
 ## Upcoming in trg 3.0.0
 
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-|$helditem|ItemStack|the item that the current player is holding.  If the player is not holding any item, the result of helditem is an AIR item.|
-|$offhanditem|ItemStack|the item that the player is holding in their offhand. If the player is not holding any item, the result of helditem is an AIR item.|
-|$idname:{ItemStack}|String|the name of the item’s id.  For example: REDSTONE_BLOCK, STONE_PICKAXE|
-|$id:{ItemStack}|Number|The numerical id of this item (**@Deprecated in latest version(1.13+), due to new item id system.**)|
-|$lore:{ItemStack}|String|The lore of the item|
 
-|$cmdline:{from}:{to}|String|get command line as a String. (**Works in Command Trigger or onCommand Custom Trigger only**).|
-|$entityname|String|get display name of the entity.|
+
+
 
 
 ## Planned
