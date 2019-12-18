@@ -131,14 +131,11 @@ _*Evaluated value type can different depends on what value you put using [#MYSQL
 |$killername|String|get name of the killer. (**Only useful in death related triggers such as onDeath CustomTrigger**)|
 
 -----------------------------------
-## Upcoming in trg 3.0.0
+## Upcoming in trg 3.1
 
 |Placeholder|Type|Remark|
 |:------|:------|:------|
-
-
-
-
+|$count:{item}|Number|the quantity of the item provided|
 
 ## Planned
 
