@@ -1,5 +1,5 @@
 # What is Timings?
-Timings provide you useful information to tune your server's performance. In timings provided by the server, such as Spigot, PaperSpigot, Sponge, etc., the timings info of TriggerReactor is arbitrary since TriggerReactor does not fully run on the server thread. `/trg timings` command is introduced in 3.0.0 to discover this hidden information. Simple descriptions can be found in [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions).
+Timings provide you useful information to tune your server's performance. In timings, provided by the server, such as Spigot, PaperSpigot, Sponge, etc., the info of TriggerReactor is arbitrary since TriggerReactor does not fully run on the server thread. `/trg timings` command is introduced in 3.0.0 to discover this hidden information. Simple descriptions can be found in [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions).
 
 # How to interpret?
 
