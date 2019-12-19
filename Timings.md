@@ -46,7 +46,7 @@ Intuitively, it shows how much Executors were used in this Trigger. There was on
 
 This is the actual Executor used. So #MESSAGE was called 100 times, and on average, each call used 2.21ms of execution time. 
 
-**Notice the !!MainThread**. It lets you know that the execution took place in your server thread! So this is where you have to keep your eyes on since if it takes too much time executing something in the server thread too long, the server will eventually crash. Each server tick is 50ms, so if the sum of tasks run in your server thread is more than 50ms, the TPS will drop. 
+**Notice the !!MainThread**. It lets you know that the execution took place in your server thread! So this is where you have to keep your eyes on since if it takes too much time executing something in the server thread too long, the server will eventually crash. Each server tick is 50ms, so if the sum of tasks run in your server thread is more than 50ms, the TPS will drop. However, even if it's over 50ms, it doesn't necessarily mean that it was caused by TriggerReactor. Since the server thread is single-threaded, every resource (Mobs, AI, Chunk generation, Packets, Plugins, etc.) must share this 50ms of execution time together.
 
 # Special Cases
 
