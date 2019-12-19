@@ -43,6 +43,11 @@ _/trg misc -> /trg item_
 * **/trg sudo {name} {script}** - run a basic script for a specified player
 * **/trg delete {trigger/variable} {name}** - deletes a variable/trigger
 * **/trg search** - shows triggers in current chunk as glowstone
+* **/trg timings** - show timings related commands
+    * **/trg timings toggle** - Turn on/off timings. Off by default.
+    * **/trg timings reset** - Reset the current timing info.
+    * **/trg timings print** - Print current timing info to the caller.
+    * **/trg timings print {file}** - Write current timing info to {file}.timings file.
 * **/trg saveall** - saves all scripts, variables, and settings
 * **/trg reload** - reload all scripts, variables, and settings
 
