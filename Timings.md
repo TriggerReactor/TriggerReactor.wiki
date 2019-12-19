@@ -23,7 +23,7 @@ This line will always show up since it holds the total execution time of the Tri
 
 Intuitively, the **total is the sum of every execution that happened in Triggers in your server**, the **count is the number of the executions**, and the **avg is simply the total divided by count**.
 
-So in the above case, on average, TriggerReactor uses about 100ms of CPU schedule executing one or more Triggers about 100 times.
+So in the above case, on average, TriggerReactor uses about 100ms of CPU time executing one or more Triggers about 100 times either in server thread or TriggerReactor thread or both.
 
 The number next to the `Root` means how many children belong to this tree.
 
