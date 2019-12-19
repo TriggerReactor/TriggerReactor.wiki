@@ -43,6 +43,11 @@ _/trg misc -> /trg item_
 * **/trg sudo {name} {script}** - 입력한 구문을 선택 플레이어에게 실행시킵니다.
 * **/trg delete {trigger/variable} {name}** - 변수 또는 트리거를 삭제합니다.
 * **/trg search** - 현재 청크에서 트리거를 발광석으로 표시합니다. (Click, Walk Trigger)
+* **/trg timings** - 타이밍 관련 명령어를 봅니다
+    * **/trg timings toggle** - 타이밍을 켜고 끕니다. 기본으로 꺼져 있습니다.
+    * **/trg timings reset** - 현재까지의 타이밍 정보를 모두 리셋 합니다.
+    * **/trg timings print** - 현재까지의 타이밍 정보를 사용자에게 출력합니다.
+    * **/trg timings print {file}** - 현재까지의 타이밍 정보를 {file}.timings 파일에 저장합니다.
 * **/trg saveall** - 모든 구문, 변수, 설정들을 저장합니다.
 * **/trg reload** - 모든 구문, 변수, 설정들을 다시 불러옵니다.
 
