@@ -3,7 +3,7 @@ Timings provide you useful information to tune your server's performance. In tim
 
 # How to interpret?
 
-First of all, make sure that the timings is on using `/trg timings toggle`. If it is on, give some time so that enough information to be gathered to get some estimation about the each working Triggers in your server.
+First of all, make sure that the timings are on using `/trg timings toggle`. If it is on, give some time so that enough information will be gathered to get some estimation about each working Triggers in your server.
 
 Then, when you type `/trg timings print`, you will see output like below:
 ---
