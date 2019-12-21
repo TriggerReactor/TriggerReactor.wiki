@@ -1,8 +1,6 @@
-**본 글은 영문 위키를 해석한 위키 입니다**
+이미 트리거 리엑터 자체에서 제공하는 Executor만으로도 많은 것을 할 수 있습니다. 그러나, 기존에 있는 것은 결국 한정되어 있기 마련입니다. 만약, 기존의 것으로 할 수 없는 것을 해보고 싶을 때, 직접 Executor을 만들어 볼 수도 있습니다. 하지만 조건이 따릅니다. **Executor을 만들기 위해서는, 마인크래프트 플러그인의 기초적 기반인 'Bukkit API'와 프로그래밍 언어인 'JavaScript' 를 잘 다룰 줄 알아야 합니다.**
 
-당신은 이미 실행자와 많은 일을 할 수 있지만, 당신이 직접 실행자를 만들기로 결정한다면 당신은 훨씬 더 많은 것을 할 수 있습니다. 실행자를 만들기 위해서는 버킷 API와 자바스크립트를 모두 잘 알아야 합니다.
-
-## 예제에서 배워봅시다
+## 일단 예제를 살펴보며 셜명합니다.
 
     function MESSAGE(args){
         var str = "";
@@ -12,15 +10,58 @@
         return null;
     }
 
-이는 아마도 가장 많이 사용되는 실행자이며, 살펴보는 것도 좋은 예입니다. 분명히 **실행자를 만들 때마다 자바스크립트 기능의 이름이 파일 이름과 정확히 일치**해야 합니다. MESSAGE.js인 경우 함수 이름은 MESSAGE여야 합니다. 실행자를 만든 후 /trg reload를 입력하기만 하면 변경 내용을 확인 할 수 있습니다.
+위 구문은 우리가 가장 많이 사용하는 Executor중 하나인 `#MESSAGE` 의 구문입니다. **여기서 주목할 점은 `function MESSAGE(args)` 부분입니다.** 보시다시피 함수의 이름은 MESSAGE로 정의되어 있으며 이는 우리가 쓰는 Executor의 이름과 같습니다.
+즉, **함수의 이름과 파일 이름은 일치해야 합니다 (예를 들어, `MESSAGE.js` 파일의 함수 이름은 `MESSAGE`가 되어야 합니다).**
+Executor을 만든 후, `/trg reload`를 입력하기만 하면 변경된 내용을 확인할 수 있습니다.
 
-**(실행자를 저장하면 구문이 확인되지 않습니다. 간단한 트리거를 만들어 테스트하는 것이 좋습니다.)**
+**(Executor을 저장할 때는 일반적인 트리거와 다르게 구문의 오류를 확인하지 않습니다. 간단한 트리거를 만들어 해당 Executor가 정상적으로 작동하는지 테스트하는 것이 좋습니다.)**
 
-실행자 안에 무엇이 있는지 봐봅시다
+다음으로는 실행자 내부가 어떻게 구성되어 있는지 살펴봅니다.
 
-## 인수
+## 인자값 
 
-'args' 변수에는 트리거에서 전달되는 일련의 인수가 포함되어 있다. 예를 들어 #MESSAGE "안녕" "안녕하세요"가 실행된 경우, MESSAGE 실행자는 args[0]의 "안녕", args[1]의 "안녕하세요"를 받는다.
+'args' 변수에는 트리거를 실행했을 때 제공한 인자값 그대로 가지고 있습니다. 예를 들어 `#MESSAGE "국밥" "다대기"` 가 실행된 경우, MESSAGE 실행자는 args[0]에 "국밥" 을, args[1]에 "다대기" 를 가집니다.
+
+
+### 인자값 검사 시스템 (3.0.0 부터 지원)
+
+기존의 방식에서는 인자값의 개수, 인자값의 타입 등을 모두 구문 내에서 `if()` 문으로 처리하였습니다. 여러 중첩 조건문이 사용되면서 구문은 필요 이상으로 복잡해졌으며, 이는 Executor을 만들 때, 꽤나 큰 걸림돌이 되었습니다. **하지만 gerzytet의 노력 덕분에, 이러한 수고를 덜게 되었습니다. 그리하여 탄생한 것이 `인자값 검사 시스템` 입니다.** **예제를 살펴보겠습니다.**
+
+    validation={
+        "overloads" : [
+            [{"type":"string","name":"world"}, //overload == 0
+                {"type":"int", "minimum":-999999},
+                {"type":"int"},
+                {"type":"int"}],
+            [{}] //overload == 1
+        ]
+    }
+    function TP(args){
+        if(overload == 0){
+        } else if(overload == 1){
+        }
+    }
+
+위 구문에서 "overload" 객체는 2-Dimension 배열을 가져야 합니다: 바깥 쪽은 배열을 가져야 하고, 안쪽은 JavaScript의 객체를 가져야 합니다.
+
+#### JavaScript 객체 목록
+
+|"type"|술어|
+|:------|:------|
+|"string"||
+|"int"|"minimum",""maximum"|
+
+또한, 위 구문에서 볼 수 있듯이, 인자값 검사에서 **가장 중요한 두 변수** 가 있습니다. 바로 **validation** 과 **overload** 입니다.
+
+#### validation
+
+It's quite obvious what it does. Once you create a javascript object with the appropriate format, it will be read by TR runtime, and the `args` will be checked accordingly right before the Executor will be invoked. Then, according to the order of arguments, it will set the `overload` variable with the same index as to where you put your argument definition for the `validation` variable. Of course, we do not have to worry about the arguments that are not matching the length or invalid type being passed to it since it will be all handled by the validator itself! How convenient.
+
+Above code, for example, the `overload` will be 0 if the input argument is in form of [String, int, int, int] and will be 1 if the input argument is in form of [Anything]. For the second argument validator, because the "type" is not specified for the second argument validator, it only checks the size of the argument (which is equivalent to args.length == 1), not the type.
+
+#### overload
+
+As already mentioned, overload is just a variable containing an integer which corresponds to the index of argument-validation definition you have provided for the 'validation' variable.
 
 ## 반환 값
 
