@@ -7,7 +7,9 @@ Create an array of the specified length.  See [array](https://github.com/wysohn/
 
 ### mergeArguments `mergeArguments(args, 1)`
 **mergeArguments(String[])**
+
 **mergeArguments(String[], int)**
+
 **mergeArguments(String[], int, int)**
 
 Takes an array of strings and merges them into one big string, separated by spaces.  Extra arguments can be passed in to control where the merge starts and ends.
