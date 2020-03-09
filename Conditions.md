@@ -76,7 +76,7 @@ Here comes the IF statement! This is where things gets really fun. Now you are f
 Let’s take a look at the example!
 
     IF takeItem(player, 265, 1) // 1
-        #SOUND player.getLocation(), LEVEL_UP, 1.0, 1.0 // 2
+        #SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0 // 2
         #CMDCON "econ add "+player.getName()+" 10" // 3
         #MESSAGE "&aSold!" // 4
     ELSE // 5
