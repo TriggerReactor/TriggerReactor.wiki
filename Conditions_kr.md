@@ -76,7 +76,7 @@ TR에서 제공하는 조건문은 매우 강력합니다. TR에서는 어떠한
 예제로 배우는것이 가장 쉬우니 예제를 보도록 하겠습니다.
 
     IF takeItem(player, 265, 1) -- 1
-        #SOUND player.getLocation(), LEVEL_UP, 1.0, 1.0 -- 2
+        #SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0 -- 2
         #CMDCON "econ add "+player.getName()+" 10" -- 3
         #MESSAGE "&aSold!" -- 4
     ELSE -- 5
