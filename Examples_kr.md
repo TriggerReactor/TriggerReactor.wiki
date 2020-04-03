@@ -4,17 +4,17 @@
 ## **Walk Trigger**
 - 없음
 ## **Command Trigger**
-- [/spawn](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples#spawn)
-- [/철괴판매](https://github.com/TriggerReactor/TriggerReactor/wiki/Example#철괴판매)
-- [/강화](https://github.com/TriggerReactor/TriggerReactor/wiki/Example#강화)
+- [/spawn](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples_kr#spawn)
+- [/철괴판매](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples_kr#철괴판매)
+- [/강화](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples_kr#강화)
 ## **Custom Trigger**
-- [PlayerBlockLocationEvent 예제](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples#trg-custom-iogithubwysohntriggerreactorbukkitmanagereventplayerblocklocationevent-examplecustom)
+- [PlayerBlockLocationEvent 예제](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples_kr#trg-custom-iogithubwysohntriggerreactorbukkitmanagereventplayerblocklocationevent-examplecustom)
 ## **Repeat Trigger**
 - 없음
 ## **Inventory Trigger**
-- [번지코드 상태 GUI](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples#번지코드-상태-gui)
+- [번지코드 상태 GUI](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples_kr#번지코드-상태-gui)
 ## **General Script**
-- [MinigamesLib 플러그인 연동](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples#minigameslib-플러그인-연동)
+- [MinigamesLib 플러그인 연동](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples_kr#minigameslib-플러그인-연동)
 ---
 # **User Examples**
 ## **Click Trigger**
