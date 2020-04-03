@@ -35,24 +35,24 @@
 # Examples
 ### /spawn
 ```java
-    //Save previous location
+    //명령어 입력 당시의 플레이어 위치 저장
     previous = $playerloc
     
-    #MESSAGE "Do not move!"
+    #MESSAGE "움직이지 마세요. 5초 후에 이동합니다..."
     count = 5
         
-    WHILE count > 0 //loop while count is larger than 0
-        #WAIT 1 //pause trigger for 1 second to make delay
-        #MESSAGE count //print the current counter
-        count = count - 1 //decrease count by 1
-
-        IF previous != $playerloc //if current location is not same
-            #MESSAGE "Cancelled!" //send message
-            #STOP //stop trigger immediately
+    WHILE count > 0 //count값이 0보다 클 동안 계속적으로 반복
+        #WAIT 1 //1초 딜레이
+        #MESSAGE count //플레이어에게 매 초 마다 남은 초 전송
+        count = count - 1 //count 값 감소
+  
+        IF previous != $playerloc //현재 플레이어 위치와 명령어 입력 당시의 플레이어 위치가 다른 경우
+            #MESSAGE "플레이어가 움직여 이동이 취소되었습니다." //이동 취소 메시지 전송
+            #STOP //트리거 종료
         ENDIF
     ENDWHILE
     
-    #CMDOP "spawn" //we wait for 'count' seconds, so now use command
+    #CMDOP "spawn" //반복문에서 5초를 기다리고 spawn 입력
 ```
 ### /철괴판매
 ```java
