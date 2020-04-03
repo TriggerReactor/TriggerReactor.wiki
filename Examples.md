@@ -1,3 +1,67 @@
+# **Official Examples**
+## **Click Trigger**
+- something
+- to
+- add
+## **Walk Trigger**
+- something
+- to
+- add
+## **Command Trigger**
+- something
+- to
+- add
+## **Custom Trigger**
+- something
+- to
+- add
+## **Repeat Trigger**
+- something
+- to
+- add
+## **Inventory Trigger**
+- something
+- to
+- add
+---
+# **User Examples**
+## A
+- something
+- to
+- add
+## A
+- something
+- to
+- add
+## A
+- something
+- to
+- add
+## A
+- something
+- to
+- add
+## A
+- something
+- to
+- add
+## A
+- something
+- to
+- add
+## A
+- something
+- to
+- add
+## A
+- something
+- to
+- add
+## A
+- something
+- to
+- add
+
 /spawn
 
     //Save previous location
