@@ -13,22 +13,24 @@
 - 없음
 ## **Inventory Trigger**
 - [번지코드 상태 GUI](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples_kr#번지코드-상태-gui)
-## **General Script**
+## **일반적 구문**
 - [MinigamesLib 플러그인 연동](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples_kr#minigameslib-플러그인-연동)
 ---
-# **User Examples**
+# **유저 추가 예제**
 ## **Click Trigger**
-- Nothing
+- 없음
 ## **Walk Trigger**
-- Nothing
+- 없음
 ## **Command Trigger**
-- Nothing
+- 없음
 ## **Custom Trigger**
-- Nothing
+- 없음
 ## **Repeat Trigger**
-- Nothing
+- 없음
 ## **Inventory Trigger**
-- Nothing
+- 없음
+## **일반적 구문**
+- 없음
 
 ---
 
