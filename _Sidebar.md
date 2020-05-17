@@ -29,7 +29,7 @@
 ### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables) ([한](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr))
 - Local Variables / 로컬 변수
 - Global Variables / 전역 변수
-### S.L. [Understanding Excepiton](https://github.com/wysohn/TriggerReactor/wiki/Understanding-Exception) ([한](https://github.com/wysohn/TriggerReactor/wiki/Understanding-Exception_kr))
+### S.L. [Understanding Exceptiton](https://github.com/wysohn/TriggerReactor/wiki/Understanding-Exception) ([한](https://github.com/wysohn/TriggerReactor/wiki/Understanding-Exception_kr))
 ## Advanced
 ### (NEW!) [Timings](https://github.com/wysohn/TriggerReactor/wiki/Timings) ([한](https://github.com/wysohn/TriggerReactor/wiki/Timings_kr))
 ### 7. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods) ([한](https://github.com/wysohn/TriggerReactor/wiki/Methods_kr))
