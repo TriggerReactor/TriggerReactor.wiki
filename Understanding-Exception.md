@@ -9,6 +9,7 @@ Therefore, you can see this document as **"How to understand error message in Tr
 ## Why should I have to learn this?
 It's simple. **Without understanding error message, you cannot find what's the problem in your code and therefore you would not able to solve your problem when an error comes out.**
 You  cannot ask it on Discord everytime you get error, right? that's why we have to know about this.
+
     Could not execute this trigger!
       >> Caused by: 
     Could not finish interpretation for [ A ]!
