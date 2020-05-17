@@ -9,16 +9,105 @@ Therefore, you can see this document as **"How to understand error message in Tr
 ## Why should I have to learn this?
 It's simple. **Without understanding error message, you cannot find what's the problem in your code and therefore you would not able to solve your problem when an error comes out.**
 You  cannot ask it on Discord everytime you get error, right? that's why we have to know about this.
+## Basic form 
 
     Could not execute this trigger!
       >> Caused by: 
     Could not finish interpretation for [ A ]!
       >> Caused by: 
-    Error at row[ B ], col[ C ]
+    P at row[ B ], col[ C ]
       >> Caused by:
-    D
+    Q
       >> Caused by:
-    E
+    R
       >> Caused by:
-    F
+    S 
+    ........
+      >> Caused by:
+    N
     If you are administrator, see console for detail.
+
+---
+### A
+the part A shows the title of the trigger.
+* **WalkTrigger, ClickTrigger**: label-world@x,y,z
+  + label: label of the trigger
+  + world: world where the trigger is located
+  + x,y,z: coordinate of X,Y,Z
+* **AreaTrigger, CustomTrigger, InventoryTrigger, NamedTrigger, RepeatTriggers**: name of trigger.
+
+---
+### B
+the part **B** shows line number of the script where the error occured.
+
+e.g. **`at row[10]~`** means you have error in line number 10.
+
+---
+### C
+the part **C** shows column number of the script where the error occured.
+
+e.g. **`at row[10] col[14]`** means you have error in line number 10, column 14.
+
+---
+
+### P
+the part **P** shows basic information of the error.
+
+e.g. `Error occured while processing Node [type:`**`EXECUTOR`**`, value:`**`'abcd'`**`] at~`
+
+means that you have error related to [Executor](https://github.com/TriggerReactor/TriggerReactor/wiki/Executors),
+and the value you gave was **abcd** . This type of error occurs when you use #abcd Executor, which generally doesn't exist.
+
+---
+
+### Q,R,S,.....
+the parts, which located after **P** part and before the last **N** part being appeared, contains error informations **step by step**.(this is why this part length can be variable)
+
+e.g.
+
+    [P PART]
+      >> Caused by:
+    #POTION encountered error.
+      >> Caused by:
+    <eval>:18 ReferenceError: "helteltymdere" is not defined
+      >> Caused by:
+    [N PART]
+
+means that you have error in line number 18 on `POTION.js` file in Executor folder. In line 18, "helteltymdere" is located which is unexpected and makes error.
+
+---
+
+### N (IMPORTANT)
+
+N part shows the final error message which give **substantial information** of the error. **You can catch the main topic of the error in this part.**
+e.g.
+
+      >> Caused by:
+    No Executor named 'dkfa' found!
+
+means that, literally, there's no executor named 'dkfa'. 
+
+So, N part gives most helpful information in most error situation, **HOWEVER**, there's some special case **whose N part is null.**
+
+## Exception Message with null
+here's an example:
+
+    Could not execute this trigger.
+     >> Caused by:
+    Could not finish interpretation for [space]!
+     >> Caused by:
+    Error occured while processing Node [type: OPERATOR, value: '.'] at row[9], col[14]
+     >> Caused by:
+    Cannot access [type: CALL, value: 'getType'] at row[9], col[22]! c is null.
+    If you are administrator, see console for details.
+    
+this error occurs when you use `ItemStack#getType()` method with **c**, which has null value.
+there's no information about c except for it was null on the line. So it would be a little bit harder to find out why c is null in complex code.
+
+Following code is the one prints the error above:
+```java
+FOR c = player.getInventory().getContents()
+    #MESSAGE c.getType().name()
+ENDFOR 
+```
+**remember that empty slot represents null, not ItemStack with AIR type.**
