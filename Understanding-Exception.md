@@ -11,7 +11,7 @@ It's simple. **Without understanding error message, you cannot find what's the p
 You  cannot ask it on Discord everytime you get error, right? that's why we have to know about this.
 ## Basic form 
 
-    Could not execute this trigger!
+    Could not execute this trigger.
       >> Caused by: 
     Could not finish interpretation for [ A ]!
       >> Caused by: 
@@ -87,9 +87,9 @@ e.g.
 
 means that, literally, there's no executor named 'dkfa'. 
 
-So, N part gives most helpful information in most error situation, **HOWEVER**, there's some special case **whose N part is null.**
+So, N part gives most helpful information in most error situation, **HOWEVER**, there's some special case **whose N part explains that something is null.**
 
-## Exception Message with null
+## Exception Message related to null value
 here's an example:
 
     Could not execute this trigger.
@@ -110,4 +110,55 @@ FOR c = player.getInventory().getContents()
     #MESSAGE c.getType().name()
 ENDFOR 
 ```
-**remember that empty slot represents null, not ItemStack with AIR type.**
+**TIP: remember that empty slot represents null, not ItemStack with AIR type.**
+
+## Scarce information on N part
+There's also a situation when N part has really small information, such as:
+```
+Could not execute this trigger.
+  >> Caused by:
+Could not finish interpretation for [temp]!
+  >> Caused by:
+Error at row[12], col[11]
+  >> Caused by:
+Function [type: CALL, value: 'getType'] at row[12], col[11] does not exist or parameter types not match.
+  >> Caused by:
+getType()
+If you are administrator, see console for details.
+```
+You can see that N part has `getType()` only. this means **you cannot use N part as most informative part of the error message.**
+
+In this case, you should read **P,Q,R,S,...** because one of them would act just like N part. For the example above, the  Q part has most of information through those parts in the message.
+
+Following command is the one prints the error above:
+```java
+/trg run #BROADCAST event.getType()
+```
+**TIP: you would get similar error when you use method which does not exist on the instances method list.** 
+ 
+## Frequently appearing N part contents
+### Using method on null instance
+
+    Could not execute this trigger.
+     >> Caused by:
+    Could not finish interpretation for [Trigger]!
+     >> Caused by:
+    Error occured while processing Node [type: OPERATOR, value: '.'] at row[9], col[14]
+     >> Caused by:
+    Cannot access [type: CALL, value: 'getType'] at row[9], col[22]! item is null.
+    If you are administrator, see console for details.
+    
+How to solve: **the variable is null, so check the variable is null and make it not null so that the method can work.**
+
+---
+
+### Using inappropriate parameter on method
+```
+Could not execute this trigger.
+  >> Caused by:
+Could not finish interpretation for [Trigger]!
+  >> Caused by:
+Function [type: OBJECT, value: 'spawnParticle'] at row[6], col[13] does not exist or parameter types not match.
+If you are administrator, see console for details.
+```
+How to solve: **the method cannot be used to the instance. Make sure you have right information about the instance you used.**
