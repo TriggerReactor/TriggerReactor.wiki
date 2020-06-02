@@ -88,10 +88,11 @@ P부 다음부터 N부 이전까지 나오는 내용들은 오류 내용을 단�
 
 위 `No Executor name 'dkfa' found!`는 N부에 위치한 메시지로, 말 그대로 dkfa 라는 이름을 가진 실행자가 존재하지 않는다는 오류를 설명합니다.
 
-So, N part gives most helpful information in most error situation, **HOWEVER**, there's some special case **whose N part explains that something is null.**
+결론적으로, N부는 대부분의 오류 발생 시에 다른 부분과 비교해서 가장 도움 되는 정보를 제공합니다. **그러나**, 대부분에 포함되지 않는, 즉 N부에 알아듣기 힘든 정보가 오거나 너무 적은 양의 정보가 오는 경우가 있습니다.
 
-## Exception Message related to null value
-here's an example:
+##  ~is null. 과 관련된 오류
+
+예시:
 
     Could not execute this trigger.
      >> Caused by:
@@ -102,19 +103,21 @@ here's an example:
     Cannot access [type: CALL, value: 'getType'] at row[9], col[22]! c is null.
     If you are administrator, see console for details.
     
-this error occurs when you use `ItemStack#getType()` method with **c**, which has null value.
-there's no information about c except for it was null on the line. So it would be a little bit harder to find out why c is null in complex code.
+위 예시 오류는 `ItemStack#getType()` 메소드를 현재 null 상태인 **c** 변수에 사용했을 때 발생하는 오류입니다.
+우리는 c가 해당 라인을 실행할 때, null임을 알 수는 있지만, c가 어떠한 경로로  null이 되었는지는 모릅니다. 이러한 오류가 발생할 경우에는 특정지어진 방법은 없으며, c변수의 출입을 추적하여 c가 null이 된 직접적 원인을 직접 찾아야합니다. 이 원인을 찾는 작업은 코드의 복잡도에 따라 쉬울 수도, 어려울 수도 있습니다.
 
-Following code is the one prints the error above:
+아래 코드는 위 오류가 발생하는 대표적인 사례입니다:
 ```java
 FOR c = player.getInventory().getContents()
     #MESSAGE c.getType().name()
 ENDFOR 
 ```
-**TIP: remember that empty slot represents null, not ItemStack with AIR type.**
+위 코드에서 기억해야 할 것은, **빈 슬롯은 AIR 타입의 ItemStack 객체를 반환하는 것이 아닌, null을 반환한다는 것 입니다.**
 
-## Scarce information on N part
-There's also a situation when N part has really small information, such as:
+## N부 정보의 결핍, N부에 null만 있는 경우
+위 경우 말고도 N부에 정말 적은 정보만 오거나, 아예 null이 오기도 합니다.
+
+예를 들어,
 ```
 Could not execute this trigger.
   >> Caused by:
@@ -127,17 +130,17 @@ Function [type: CALL, value: 'getType'] at row[12], col[11] does not exist or pa
 getType()
 If you are administrator, see console for details.
 ```
-You can see that N part has `getType()` only. this means **you cannot use N part as most informative part of the error message.**
+위 예시에서 N부에는 문장 형식의 에러 정보가 아닌 오직 `getType()` 이라는 글자 하나만 가지고 있습니다. 즉 **N부는 이제 '가장 도움이 되는 정보를 가진 부분' 의 역할을 더이상 할 수 없음'**을 의미합니다.
 
-In this case, you should read **P,Q,R,S,...** because one of them would act just like N part. For the example above, the  Q part has most of information through those parts in the message.
+이 경우, P,Q,R,S,... 부분을 유심히 살펴보아야 합니다. 위 예시에서 따지자면, Q부에 그나마 도움이 되는 정보가 있음을 알 수 있습니다.
 
-Following command is the one prints the error above:
+위 예시 오류는 다음 명령어를 입력했을 때 발생합니다:
 ```java
 /trg run #BROADCAST event.getType()
 ```
-**TIP: you would get similar error when you use method which does not exist on the instances method list.** 
+**해당 객체의 클래스에 존재하지 않는 메소드를 사용할 경우, 위와 비슷한 오류가 발생할 수 있습니다.** 
  
-## Frequently appearing N part contents
+## 자주 등장하는 N부 내용
 ### Using method on null instance
 
     Could not execute this trigger.
@@ -153,7 +156,7 @@ How to solve: **the variable is null, so check the variable is null and make it 
 
 ---
 
-### Using inappropriate parameter on method
+### 유효하지 않은 메소드를 사용할 시
 ```
 Could not execute this trigger.
   >> Caused by:
