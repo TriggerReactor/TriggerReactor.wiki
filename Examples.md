@@ -5,8 +5,8 @@
 - Nothing
 ## **Command Trigger**
 - [/spawn](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples#spawn)
-- [/sellIron](https://github.com/TriggerReactor/TriggerReactor/wiki/Example#sellIron)
-- [/enchantment](https://github.com/TriggerReactor/TriggerReactor/wiki/Example#enchantment)
+- [/sellIron](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples#selliron)
+- [/enchantment](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples#enchantment)
 ## **Custom Trigger**
 - [PlayerBlockLocationEvent Example](https://github.com/TriggerReactor/TriggerReactor/wiki/Examples#trg-custom-iogithubwysohntriggerreactorbukkitmanagereventplayerblocklocationevent-examplecustom)
 ## **Repeat Trigger**
