@@ -40,6 +40,13 @@
     IMPORT org.bukkit.GameMode //GameMode 클래스 불러오기
     player.setGameMode(GameMode.CREATIVE) //클래스 내부에 있는 Enum사용하기
 
+
+### 클래스에 종속된 내부 클래스 불러오기
+
+```
+IMPORT org.spongepowered.api.event.network.ClientConnectionEvent$Login
+//ClientConnectionEvent.Login 불러오기
+```
 ---
 
 ### 간단한 예문
