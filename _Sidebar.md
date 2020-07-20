@@ -80,7 +80,7 @@
 
 ### [PAPI Expansion](https://github.com/wysohn/TriggerReactor/wiki/Papi-Expansion)
 
-### [JavaDoc](https://wysohn.github.io/)
+### [JavaDoc](https://TriggerReactor.github.io/)
 
 # Examples
 
