@@ -23,6 +23,10 @@
 또한 CommandTrigger폴더 안에서 해당 스크립트를 찾아서 수정 하신 뒤 `/trigger reload` 명령어를 이용해도 됩니다.
 삭제하려면 `/trigger delete cmd hi` 나 폴더 에서 삭제 후 리로드 하시면 됩니다.
 
+## 탭 완성
+
+(Coming soon)
+
 
 ## 내부 변수
 
