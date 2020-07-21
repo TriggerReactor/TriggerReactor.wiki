@@ -23,6 +23,9 @@ For example, to edit our hi trigger:
 You can also edit the trigger by locating it in the server files, editing the file, then running `/trg reload`.
 Delete the trigger by doing `/trg delete cmd <command>`, or by deleting in the server files.
 
+## Tab Completer
+
+(Coming soon)
 
 ## Internal Variables
 
