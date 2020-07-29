@@ -66,7 +66,7 @@ named trigger를 실행합니다.
 * 다음과 같은 인수를 추가할 수 있습니다.: `#CMDCON "version" true`
 
 ### #CMDOP `#CMDOP "spawn"`
-플레이어가 Op 권한으로 명령어사 실행되게 합니다.
+플레이어가 Op 권한으로 명령어가 실행되게 합니다.
 * 다음과 같은 인수를 추가할 수 있습니다.: `#CMDOP "spawn" true`
 
 ### #COOLDOWN `#COOLDOWN 10`
