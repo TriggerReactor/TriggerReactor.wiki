@@ -42,19 +42,19 @@ Trigger Reactor provides some of the pre-defined abbreviations for event name.
 
 |Abbreviation|Description|Availablity|
 |:----:|:----:|:----:|
-|onJoin|Triggers when a **player** joins server.||
-|onQuit|Triggers when a **player** quits server.||
-|onPlayerDeath|Triggers when a **player** dies.||
-|onInteract|Triggers when a **player** interact with blocks.||
-|onInteractEntity|Triggers when a **player** interact with entity.||
-|onChat|Triggers when a **player** chats.||
-|onCommand|Triggers before the command used by a **player** being processed.|3.0.0|
-|onEntityDeath|Triggers when an **entity** dies.||
-|onBlockPlace|Triggers when a **player** placed a **block**.||
-|onBlockMultiPlace|Triggers when a **player** placed a double **block** (bed, etc).|3.0.0|
-|onBlockBreak|Triggers when a **player** breaks a **block**.||
-|onStart|Triggers when this plugin first starts.||
-|onStop|Triggers when this plugin stops.||
+|[onJoin](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerJoinEvent.html)|Triggers when a **player** joins server.||
+|[onQuit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerQuitEvent.html)|Triggers when a **player** quits server.||
+|[onPlayerDeath](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/PlayerDeathEvent.html)|Triggers when a **player** dies.||
+|[onInteract](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEvent.html)|Triggers when a **player** interact with blocks.||
+|[onInteractEntity](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerInteractEntityEvent.html)|Triggers when a **player** interact with entity.||
+|[onChat](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/AsyncPlayerChatEvent.html)|Triggers when a **player** chats.||
+|[onCommand](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerCommandPreprocessEvent.html)|Triggers before the command used by a **player** being processed.|3.0.0|
+|[onEntityDeath](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDeathEvent.html)|Triggers when an **entity** dies.||
+|[onBlockPlace](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/BlockPlaceEvent.html)|Triggers when a **player** placed a **block**.||
+|[onBlockMultiPlace](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/BlockMultiPlaceEvent.html)|Triggers when a **player** placed a double **block** (bed, etc).|3.0.0|
+|[onBlockBreak](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/BlockBreakEvent.html)|Triggers when a **player** breaks a **block**.||
+|[onStart](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/TriggerReactorStartEvent.html)|Triggers when this plugin first starts.||
+|[onStop](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/TriggerReactorStopEvent.html)|Triggers when this plugin stops.||
 
 * I bold-ed the mostly used internal variables for your ease.
 
