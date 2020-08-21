@@ -26,7 +26,7 @@
 
 **위 명령은 "MyCustomTrigger" 라는 이름을 가진 Custom Trigger을 Sync Mode로 전환합니다.**
 
-###Named Trigger에서 "Async" Mode 로 전환하기
+### Named Trigger에서 "Async" Mode 로 전환하기
 
     #CALL "MyNamedTrigger" false
 
