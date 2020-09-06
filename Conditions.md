@@ -85,7 +85,7 @@ Let’s take a look at the example!
 
 1. `IF takeItem(player, 265, 1)`
 
-First, takeItem() is one of the functions you can find in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html).
+First, takeItem() is one of the functions you can find in [CommonFunctions](https://TriggerReactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html).
 
 In CommonFunctions, you might wonder "what the heck are these?" But don't worry! **you don't have to know every single part of them**. All you need to look at is the **Method Summary**.
 
