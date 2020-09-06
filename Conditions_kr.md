@@ -85,7 +85,7 @@ TR에서 제공하는 조건문은 매우 강력합니다. TR에서는 어떠한
 
 1. `IF takeItem(player, 265, 1)`
 
-takeItem() 의 경우 TR 에서 제공되는 메소드 중의 하나 입니다. [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html). 메소드가 뭔지 모른다면 함수를 생각 하시면 됩니다.
+takeItem() 의 경우 TR 에서 제공되는 메소드 중의 하나 입니다. [CommonFunctions](https://TriggerReactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html). 메소드가 뭔지 모른다면 함수를 생각 하시면 됩니다.
 
 CommonFunctions 링크에 들어가시면 아마 "이게 다 대체 뭐야?" 이런 생각이 들것인데 전혀 걱정하지 않으셔도 됩니다. **거기 있는 정보를 모두 이해 할 필요가 없습니다!**. 유심히 봐야 할 부분은 **Method Summary** 라는 곳 입니다.
 
