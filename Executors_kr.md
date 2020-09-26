@@ -97,7 +97,7 @@ named trigger를 실행합니다.
     * 따라서 전역 변수에 저장된 항목을 사용할 수 있습니다.
         * `/trg vars Item {"item.on.hand.saved"}`
         * `#DROPITEM {"item.on.hand.saved"} location($worldname, -204, 82, 266)`
-            * 위치 기능은 [Bukkit](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/AbstractCommonFunctions.html#location-java.lang.String-double-double-double-) [Sponge] (https://triggerreactor.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-) 에서 찾을 수 있습니다.
+            * 위치 기능은 [Bukkit](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/AbstractCommonFunctions.html#location-java.lang.String-double-double-double-) [Sponge](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-) 에서 찾을 수 있습니다.
 
 ### #EXPLOSION `#EXPLOSION $worldname, 100, 70, 100`
 해당 위치에 폭발을 일으킵니다. 꽈광!
