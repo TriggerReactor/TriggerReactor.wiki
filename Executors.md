@@ -101,7 +101,7 @@ Drop item at any location.
     * You can therefore can use item saved in global variable
         * `/trg vars Item {"item.on.hand.saved"}`
         * `#DROPITEM {"item.on.hand.saved"} location($worldname, -204, 82, 266)`
-            * location function can be found in [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-)
+            * location function can be found in [Bukkit](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/AbstractCommonFunctions.html#location-java.lang.String-double-double-double-) [Sponge] (https://triggerreactor.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-)
 
 ### #EXPLOSION `#EXPLOSION $worldname, 100, 70, 100`
 Creates explosion at location
