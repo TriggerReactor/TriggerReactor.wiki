@@ -158,7 +158,7 @@ Trigger Reactor는 PlaceholderAPI를 지원합니다. 다운로드는 여기서!
 
 다른 Executor의 경우 컴파일러에서 Placeholder를 분석하도록 해야합니다. 다음과 같이 할 수 있습니다.
 
-    #MESSAGE placehoder.parse(player, "Hi %playername%")
+    #MESSAGE placeholder.parse(player, "Hi %playername%")
 
 * **Placeholder는 문자열** 안에 있음을 알 수 있습니다. TR의 Placeholder와 달리 Placeholderapi의 자리 표시자는 문자열로 작동합니다. 그러니 혼동하지 마십시오.
     * TR 플레이스 홀더 : `#MESSAGE "Hi "+$playername`
