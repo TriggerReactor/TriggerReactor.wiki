@@ -60,7 +60,7 @@
 ```java
     IF takeItem(player, "IRON_INGOT", 1)
         #SOUND player.getLocation() "ENTITY_PLAYER_LEVELUP" 1.0 1.0
-        #CMDCON "econ add " player.getName() " 10"
+        #CMDCON "econ add "+player.getName()+" 10"
         #MESSAGE "&a판매 성공!"
     ELSE
         #MESSAGE "&c철괴가 부족합니다."
