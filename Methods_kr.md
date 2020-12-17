@@ -10,7 +10,7 @@
 ### 기본 메소드
 
 이 메소드들은 스크립트 내의 어디서든 사용 가능 합니다. 
-* 기본 메소드 목록은 여기서 찾아 볼 수 있습니다: [공유](https://wysohn.github.io/io/github/wysohn/triggerreactor/core/manager/trigger/share/CommonFunctions.html) [버킷용](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) [스펀지용](https://wysohn.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/CommonFunctions.html)
+* 기본 메소드 목록은 여기서 찾아 볼 수 있습니다: [공유](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/core/manager/trigger/share/CommonFunctions.html) [버킷용](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html) [스펀지용](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/CommonFunctions.html)
 * 잘 보시면 버킷용과 스펀지용이 거희 모두 비슷하다는 것을 알 수 있습니다.
 
 
