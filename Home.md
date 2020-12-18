@@ -27,5 +27,5 @@ Please join our discord if you need help, have suggestions, or just want to say 
 ## Useful Links
 
 * Spigot: https://www.spigotmc.org/resources/triggerreactor-script-for-everything.40987/
-* Development Builds: https://github.com/wysohn/TriggerReactor/releases
+* Development Builds: https://github.com/TriggerReactor/TriggerReactor/releases
 * JavaDoc: https://triggerreactor.github.io/
