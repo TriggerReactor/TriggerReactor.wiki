@@ -23,9 +23,73 @@ For example, to edit our hi trigger:
 You can also edit the trigger by locating it in the server files, editing the file, then running `/trg reload`.
 Delete the trigger by doing `/trg delete cmd <command>`, or by deleting in the server files.
 
-## Tab Completer
+## Tab Completer (3.1.0)
 
-(Coming soon)
+As of 3.1.0, you may can add Tab-Completer feature to your CommandTrigger. In the somecommand.json,
+
+```
+{
+	"sync": false,
+	"aliases": ["this", "andthat"],
+	"permissions": ["x.y.z", "y.z.z"],
+	"tabs": [{
+			"hint": "<set/add/remove>",
+			"candidates": "set,add,remove"
+		},
+		{
+			"hint": "<player name>",
+			"candidates": "$playerlist"
+		},
+		{
+			"hint": "<money/gold/credit>",
+			"candidates": "money,gold,credit"
+		},
+		{
+			"hint": "amount"
+		}
+	]
+}
+```
+
+you can see that there is a new section called `tabs`.
+
+Notice, however, we don't recommend you to manually edit it but to use the command.
+
+To add tab-completion, use `/trg cmd <name> tab` command.
+
+Example) `/trg cmd myCommand tab <a,b,c>:a,b,c <playername>:$playerlist this,it,that`
+
+Here, the value left of `:` are hints, and on the right of `:` is the candidates.
+
+### Hints
+
+The hint is a `single string` that will be shown to the user when a player is about to type something.
+
+About to type something means that the player just typed `space`, yet nothing has entered yet. At this point, if the above example is used, the string <a,b,c> will be shown as dark gray.
+
+`/myCommand <a,b,c>`
+
+And as soon as the player type something, it will change into the `candidates`, which will be explained below.
+
+### Candidates
+
+When a player type something in the place of argument, the possible `candidates` will be shown to the player, so that the player can choose one of them using arrow key, and then press tab to complete it.
+
+Notice that the candidates are separated as comma `,`
+
+So if your candidates are `this,it,that`, and a player types `t` in the place of argument
+
+`/myCommand a wysohn t`
+
+Then `this` and `that` will be shown as possible tab completion.
+
+#### Placeholders
+
+Also, for candidates, we are planning to provide placeholders that has to be dynamically allocated. Currently, only one placeholder is provided.
+
+|Placeholder|Description|
+|:------|:------:|
+|$playerlist|as the name itself suggest, get list of online players.|
 
 ## Internal Variables
 
