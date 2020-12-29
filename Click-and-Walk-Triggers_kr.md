@@ -78,7 +78,7 @@ walk 트리거에서만 사용 가능한 내부 변수 목록입니다.
 
 |변수|타입|설명|
 |:------|:------|:------:|
-|event|[PlayerBlockLocationEvent](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/PlayerBlockLocationEvent.html)|walk 트리거를 작동시킨 동작 이벤트 입니다.
+|event|[PlayerBlockLocationEvent](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/event/PlayerBlockLocationEvent.html)|walk 트리거를 작동시킨 동작 이벤트 입니다.
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|트리거를 작동시킨 플레이어
-|from|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|출발 위치. Location 이 아니고 SimpleLocation 입니다|
-|to|[SimpleLocation](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|도착 위치. Location 이 아니고 SimpleLocation 입니다|
+|from|[SimpleLocation](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|출발 위치. Location 이 아니고 SimpleLocation 입니다|
+|to|[SimpleLocation](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/location/SimpleLocation.html)|도착 위치. Location 이 아니고 SimpleLocation 입니다|
