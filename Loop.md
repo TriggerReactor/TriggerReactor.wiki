@@ -115,10 +115,10 @@ For description about getPlayers(), see [CommonFunctions](https://wysohn.github.
 
 The #BREAK executor used inside the loop can terminate the loop earlier than the defined condition. For example, if you have a `WHILE x < 5` and the code in it is `x = x + 1`, you can expect that the loop will run 5 times (0, 1, 2, 3, 4). However, sometimes you might want to stop the loop inside the body even the contidion didn't meet. #BREAK is what you are looking for.
 
-In the body of the WHITE or FOR, put #BREAK anywhere you want to stop the iteration.
+In the body of the WHILE or FOR, put #BREAK anywhere you want to stop the iteration.
 
     x = 0
-    WHITE x < 5
+    WHILE x < 5
         x = x + 1
         IF x > 1
             #BREAK
@@ -135,11 +135,11 @@ x will be 2 instead of 4 when the while loop finishes because when x reaches 2, 
 
 The #CONTINUE skips the code below it and start the next iteration.
 
-In the body of the WHITE or FOR, put #CONTINUE anywhere you want to stop the iteration.
+In the body of the WHILE or FOR, put #CONTINUE anywhere you want to stop the iteration.
 
     i = 0
     x = 0
-    WHITE x < 5
+    WHILE x < 5
         x = x + 1
         IF x > 1
             #CONTINUE
