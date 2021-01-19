@@ -60,6 +60,7 @@ click 이나 walk 중에 원하는 :
 |player|[Player](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html)|이 트리거를 작동시킨 플레이어
 |block|[Block](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Block.html)|이 트리거와 연관된 블록|
 |item|[ItemStack](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemStack.html)|현재 플레이어가 손에 들고있는 아이템. player.getItemOnHand() 와 같습니다.|
+|click|String|클릭의 종류를 검사합니다. 왼손으로 클릭 한 경우 "left" 오른손인경우 "right" 그리고 알수없는 문제의 경우 "unknown"|
 
 #### 예제
 * `item.getDurability()` - 손에 들고있는 아이템의 현재 내구도 입니다. 0 인 경우 완전히 수리된 것 입니다.
