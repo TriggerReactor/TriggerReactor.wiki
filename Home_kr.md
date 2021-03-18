@@ -2,6 +2,8 @@
 
 TriggerReactor는 wysohn의 고급 스크립팅 플러그인입니다. VT (Variable Triggers)에 영감을 얻었습니다. VT는 현재 개발자가 포기했지만 여전히 놀라운 플러그인이었습니다.
 
+**지금 바로 공식 사이트에 접속하세요!** https://trigger.co.kr/
+
 ## 기능
 * Multi-threading(멀티-스레드) 작동 (렉 없는 최적화)
 * 6가지 트리거들: Click, Walk, Command, Named, Inventory, Repeating
@@ -26,7 +28,7 @@ TR을 하시면서 도움이 필요할 때, 기능을 제안하고 싶을 때, "
 
 * Spigot: https://www.spigotmc.org/resources/triggerreactor-script-for-everything.40987/
 * TR 개발버전: https://github.com/wysohn/TriggerReactor/releases
-* TR 웹사이트: http://trg-reactor.com
+* TR 웹사이트: https://trigger.co.kr/
 * 한마포 제휴: https://www.koreaminecraft.net/trigger_reactor
 * 한마포 자료란: [링크](https://www.koreaminecraft.net/index.php?mid=plugins&search_target=nick_name&search_keyword=Pro_Snape)
 
