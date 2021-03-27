@@ -1,3 +1,11 @@
+## Before reading it
+
+Notice that TriggerReactor provides the command, `/trg run <script>` so that you can try the script without writing them in the script file.
+
+For example, `/trg run #MESSAGE "hi"` will print `hi` in your chat. We recommend you try the samples
+provided as examples in the descriptions below to get a better idea of how they work. Most of the examples
+use #MESSAGE, so it should be straightforward.
+
 ## Left to Right and Top to Bottom
 
 In TriggerReactor, commands are read **from left to right, and then top to bottom**.
