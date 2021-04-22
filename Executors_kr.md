@@ -254,6 +254,15 @@ _(1.13 부터는 블록 타입으로 숫자를 사용 할 수 없습니다.)_
 * #SETBLOCK {block id} {Location instance}
 * #SETBLOCK {block id} {block data} {Location instance}
 
+#### 특수한 경우
+
+만약 #SETBLOCK 을 '블록' 에 관련된 이벤트, 예를들면 `onBlockBreak` 나 `org.bukkit.event.block.BlockBreakEvent` 등 과 같이 사용한다면 아래의 방법만이 가능합니다:
+
+* #SETBLOCK {block id}
+* #SETBLOCK {block id} {block data}
+
+이 경우 해당 블록을 이미 #SETBLOCK 이 인식 했기 때문에 따로 블록의 위치를 따로 지정 하지 않아도 됩니다.
+
 ### #SETHEALTH `#SETHEALTH 19.5`
 트리거를 실행한 플레이어의 체력을 설정합니다. 최대 체력(기본 20)보다 크거나 0보다 작으면 오류가 발생합니다.
  이 실행자는 체력 바가 보이지 않는 경우에도 작동합니다(크리에이티브(creative)/관전(spectator) 모드 등)
