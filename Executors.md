@@ -268,6 +268,15 @@ _(Since Bukkit 1.13, only material name is allowed.)_
 * #SETBLOCK {block id} {Location instance}
 * #SETBLOCK {block id} {block data} {Location instance}
 
+#### Special Consideration
+
+If you are using #SETBLOCK within a trigger or event related to 'block,' such as `onBlockBreak` or `org.bukkit.event.block.BlockBreakEvent,` the usage is fixed as follow:
+
+* #SETBLOCK {block id}
+* #SETBLOCK {block id} {block data}
+
+In this case, the block associated with the event is already understood by the #SETBLOCK itself, so you don't have to specify the location twice.
+
 ### #SETHEALTH `#SETHEALTH 19.5`
 Sets the current player's health, measured in half-hearts.  Must not be more than the max health or less than 0.  This executor works even if the health bar is not visible (creative/spectator mode)
 
