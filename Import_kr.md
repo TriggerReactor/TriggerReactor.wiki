@@ -2,7 +2,7 @@
 
 # IMPORT
 
-`IMPORT 선언문`은 **자바 클래스에 접근**하려 할 때, 좀 더 쉽게 해주는 역할을 합니다. 가끔씩, 클래스에 종속된 메소드를 불러오거나 새로운 인스턴스를 생성하려 할 때, 전에는 무조건 [CommandFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html)에 있는 것으로만 짜고 맞추어 해결을 해야했습니다. 하지만 `IMPORT` 를 사용함으로써, 더이상 그런 힘든 일을 할 필요가 없어졌습니다.
+`IMPORT 선언문`은 **자바 클래스에 접근**하려 할 때, 좀 더 쉽게 해주는 역할을 합니다. 가끔씩, 클래스에 종속된 메소드를 불러오거나 새로운 인스턴스를 생성하려 할 때, 전에는 무조건 [CommandFunctions](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html)에 있는 것으로만 짜고 맞추어 해결을 해야했습니다. 하지만 `IMPORT` 를 사용함으로써, 더이상 그런 힘든 일을 할 필요가 없어졌습니다.
 
 ---
 
