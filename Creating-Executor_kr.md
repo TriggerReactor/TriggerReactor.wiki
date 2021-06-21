@@ -42,7 +42,7 @@ Executor을 만든 후, `/trg reload`를 입력하기만 하면 변경된 내용
         }
     }
 
-위 구문에서 "overload" 객체는 2-Dimension 배열을 가져야 합니다: 바깥 쪽은 배열을 가져야 하고, 안쪽은 JavaScript의 객체를 가져야 합니다.
+위 구문에서 "overload" 객체는 2-Dimension (이차원) 배열을 가져야 합니다: 바깥 쪽은 인자에 대한 배열을 가져야 하고, 안쪽은 JavaScript의 객체를 가져야 합니다.
 
 #### JavaScript 객체 목록
 
@@ -55,9 +55,9 @@ Executor을 만든 후, `/trg reload`를 입력하기만 하면 변경된 내용
 
 #### validation
 
-It's quite obvious what it does. Once you create a javascript object with the appropriate format, it will be read by TR runtime, and the `args` will be checked accordingly right before the Executor will be invoked. Then, according to the order of arguments, it will set the `overload` variable with the same index as to where you put your argument definition for the `validation` variable. Of course, we do not have to worry about the arguments that are not matching the length or invalid type being passed to it since it will be all handled by the validator itself! How convenient.
+일단 JavaScript 객체 (Executor 또는 Placeholder) 을 만들게 되면, 해당 객체를 포함한 구문을 실행시킬 때, 기능 실행 전 TR 내부의 런타임에서 인자값이 올바르게 입력되었는지 확인하는 과정을 거칩니다.이 과정에서는 validation 내부에 있는 overloads 변수에 들은 인자값의 배열에 대한 정보에 따라서 일치하는 인자 배열(문법적 배열) 가진 객체의 인덱스값을 overload 변수에 저장하게 됩니다. 해당 인덱스 값은 작성할 때 overloads 에서 배열한 순서에 대한 인덱스 값을 따르게 됩니다. 물론 해당 시스템으로 제한한 문법과 일치하는 것이 없을 경우 (이를테면 인자 수가 맞지 않거나, 객체 타입이 맞지 않는 경우)는 validation 자체에서 자동으로 처리합니다. 편리하게도 말이죠.
 
-Above code, for example, the `overload` will be 0 if the input argument is in form of [String, int, int, int] and will be 1 if the input argument is in form of [Anything]. For the second argument validator, because the "type" is not specified for the second argument validator, it only checks the size of the argument (which is equivalent to args.length == 1), not the type.
+위에서 제시한 코드를 예를 들어 봅시다. Above code, for example, the `overload` will be 0 if the input argument is in form of [String, int, int, int] and will be 1 if the input argument is in form of [Anything]. For the second argument validator, because the "type" is not specified for the second argument validator, it only checks the size of the argument (which is equivalent to args.length == 1), not the type.
 
 #### overload
 
