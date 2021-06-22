@@ -57,23 +57,23 @@ Executor을 만든 후, `/trg reload`를 입력하기만 하면 변경된 내용
 
 일단 JavaScript 객체 (Executor 또는 Placeholder) 을 만들게 되면, 해당 객체를 포함한 구문을 실행시킬 때, 기능 실행 전 TR 내부의 런타임에서 인자값이 올바르게 입력되었는지 확인하는 과정을 거칩니다.이 과정에서는 validation 내부에 있는 overloads 변수에 들은 인자값의 배열에 대한 정보에 따라서 일치하는 인자 배열(문법적 배열) 가진 객체의 인덱스값을 overload 변수에 저장하게 됩니다. 해당 인덱스 값은 작성할 때 overloads 에서 배열한 순서에 대한 인덱스 값을 따르게 됩니다. 물론 해당 시스템으로 제한한 문법과 일치하는 것이 없을 경우 (이를테면 인자 수가 맞지 않거나, 객체 타입이 맞지 않는 경우)는 validation 자체에서 자동으로 처리합니다. 편리하게도 말이죠.
 
-위에서 제시한 코드를 예를 들어 봅시다. Above code, for example, the `overload` will be 0 if the input argument is in form of [String, int, int, int] and will be 1 if the input argument is in form of [Anything]. For the second argument validator, because the "type" is not specified for the second argument validator, it only checks the size of the argument (which is equivalent to args.length == 1), not the type.
+위에서 제시한 코드를 예를 들어 봅시다. 만약 코드 내에서 #TP `"문자열" 1 2 3` 과 같이 사용한다면 런타임에서 [String, int, int, int] 와 같은 문법 배열로 인식하게 되면서, `overloads` 배열의 0번째 인덱스에 있는 문법 배열과 일치하게 되므로 `overload` 변수에 **0**이 저장되게 됩니다. 또한 `#TP "abc"` 또는 `#TP true` 와 같이 입력하면 `overloads` 의 1번째 인덱스에 있는 문법 배열과 일치하게 됩니다. `[{}]` 라고 표기된 것이 다소 생소할 수도 있지만, 이는 __길이가 1이고 타입은 자유롭다__ 는 것으로, 타입을 지정하지 않으면서 길이만을 판별하는 것(즉, args.length == 1)을 의미하게 됩니다. 따라서 이 경우에는 `overload` 에는 **1**이 저장되게 됩니다.
 
 #### overload
 
-As already mentioned, overload is just a variable containing an integer which corresponds to the index of argument-validation definition you have provided for the 'validation' variable.
+상단에서 언급했듯이, `overload` 변수에는 실행했을 때 판별된 문법 배열의 인덱스 값이 들어가게 됩니다. 이 변수는 코드 내에서 그대로 사용할 수 있습니다.
 
 ## 반환 값
 
-일반적으로 null을 반환하면 모든 시간이 99 % 작동합니다. 그러나 트리거의 실행 단계를 구체적으로 제어하려는 경우 일부 반환 값이 있습니다. null 대신 Executor.STOP을 반환하면 실행자 아래의 모든 코드가 무시되고 트리거가 즉시 종료됩니다. 이것이 바로 #STOP 실행자이고 트리거를 중지시키는 방법입니다. 그러나 대부분의 경우 null을 반환하므로 정상적인 작동을 나타냅니다. Executor.STOP 또는 null 이외의 다른 것을 반환하면 정의되지 않은 동작이 발생하고 결코 유용하지 않습니다. 정보를 트리거로 반환하려면 대신 사용자 지정 자리 표시자를 만듭니다.
+일반적으로 Executor에서 null을 반환하면 99% 이상은 잘 작동합니다. 그러나 트리거 실행 자체를 제어하고 싶은 경우, 트리거 리액터 내부적으로 설정된 특정 값을 반환할 수도 있습니다. 이를테면, null 대신 Executor.STOP을 반환하면 Executor 아래에 위치한 모든 코드가 무시되고 트리거가 즉각적으로 종료됩니다. `#STOP` Executor의 트리거 종료 원리가 바로 이 값을 반환하는 것입니다. 단, 이러한 경우를 제외하고는 null 로 반환시키는 것이 정상적인 경로이며, 상기한 두 반환값 이외의 값을 반환할 경우 예기치 못한 오류가 발생할 수 있으므로 시도하지 마십시오. 값을 반환하길 원한다면 커스텀 PlaceHolder 제작을 고려하시기 바랍니다.
 
-**(반환값을 지정하지 않으면 기본값으로 반환됨)**
+**(반환값을 지정하지 않으면 기본값으로 반환됩니다)**
 
 ## 버킷 API
 
-실행자는 버킷의 쓰레드에서 작동한다. 이것은 두통을 일으키는 동시성 문제에 대해 걱정할 필요가 없다는 것을 의미한다. 버킷 API만 사용해도 걱정할 것 없다.
+Executor은 서버쓰레드에서 실행됩니다. 즉, Executor 자체 내에서는 동시성 문제를 고려하지 않아도 됩니다. Bukkit API도 문제없이 사용할 수 있습니다.
 
-### 버킷 클래스 액세스
+### Bukkit 클래스 접근
 
 버킷 API를 작업할 때 버킷 클래스는 매우 중요한 요소다. 버킷 클래스를 통해 접근할 수 있는 것(스케줄러, 플러그인 관리자 등)이 너무 많다. 그래서 나는 이미 너를 위해 버킷 수업을 완료했다. 네가 해야 할 일은 그냥 코드를 짜는 거야. 예를 들어 CMDOP.js를 예로 들면,
 
