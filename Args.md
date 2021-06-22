@@ -35,3 +35,11 @@ Using mergeArguments, the full code of the broadcast command would be:
     #BROADCAST mergeArguments(args)
 
 **Make sure [] is used only when accessing an index of it. [] isn't used when we use the array itself.**
+
+### Applications
+trg cmd adminchat
+ trg cmd adminchat permission op
+ingameediter
+ #BROADCAST "&c[admin]&b $playername : &f"+args[0] save
+ start
+/adminchat test &c[admin] &bnickname :&f test
