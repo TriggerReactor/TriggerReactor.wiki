@@ -110,3 +110,88 @@ Method summary 아래에 딱 두가지만 신경 쓰시면 됩니다:
     IF item.getType().name() == "DIAMOND_SWORD"
         #MESSAGE "이 아이템은 다이아몬드 검 입니다."
     ENDIF
+
+### LAMBDA 식 사용
+
+3.3.x 버전부터 LAMBDA(람다) 식 을 사용 할 수 있습니다. 이는 메소드 파라미터중에 콜백 관련 인터페이스가 있는 경우 매우 유용합니다. 파라미터중에 `인터페이스(interface)` 가 있고 또 이게 FunctionalInterface라면 LAMBDA 식을 사용 할 수 있습니다.
+
+#### FunctionInterface가 뭔가요?
+
+간단히말해 인터페이스 설명을 봤을때 `Functional Interface` 라는 문구가 있다면 FunctionalInterface 입니다. 예를들어 [Runnable](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html) 같은경우가 대표입니다. Runnable의 경우 BukkitScheduler에서도 많이 사용됩니다. 보통 인터페이스 중에 `메소드가 단 하나만 있는` 인터페이스의 경우 대부분 FunctionalInterface 입니다.
+
+위에서 `메소드가 단 하나만 있는` 경우 라고 했는데 면밀히 말하자면 그것도 아닙니다. 예를들어 [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html) 의 경우 FunctionalInterface 이지만 메소드가 4개나 있습니다. 이 경우 앞에 default가 붙었는지 아닌지가 좌우합니다. Function 의 경우 3개의 메소드 앞에는 default가 붙어있지만 나머지 하나인 apply() 는 붙어있지 않습니다. 이런경우도 FunctionalInterface 라고 볼 수 있습니다.
+
+#### 문법
+
+```
+LAMBDA [0 개 혹은 여러개의 파라미터] =>
+    [코드]
+ENDLAMBDA
+```
+
+#### 예제
+
+가장 유명한 예제로는 Bukkit의 BukkitScheduler 로 새로운 작업을 스케쥴링 하는 것 입니다.
+
+```
+p = plugin("TriggerReactor")
+Bukkit.getScheulder.runTask(p, LAMBDA => 
+    #MESSAGE "hey I run in the bukkit scheduler!"
+ENDLAMBDA)
+```
+
+#### 변수 사용 범위
+
+람다식이 실행되면 해당 람다식을 실행한 환경의 모든 변수들이 '복사' 됩니다. 즉 예를들어:
+
+```
+p = plugin("TriggerReactor")
+myMessage = "What's up"
+Bukkit.getScheulder.runTask(p, LAMBDA => 
+    #MESSAGE "hey " + myMessage
+ENDLAMBDA)
+```
+
+이 경우 `myMessage` 가 람다식의 코드 부분의 변수로써 추가됩니다.
+
+다만 반대의 경우는 다릅니다:
+
+```
+p = plugin("TriggerReactor")
+Bukkit.getScheulder.runTask(p, LAMBDA => 
+    myMessage = "What's up"
+ENDLAMBDA)
+#MESSAGE "hey " + myMessage
+```
+
+이 경우 출력은 "hey null" 이 되는데 이는 람다식의 코드 부분이 람다식을 실행한 환경에 직접적인 접근을 할 수 없기 때문입니다.
+
+#### 리턴값이 있는 FunctionalInterface
+
+FunctionalInterface 중 [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html) 같은 경우 반환값이 있지만 [Runnable](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html) 같은 경우는 없습니다.
+
+리턴값이 이 있는 경우 트리거에서는 `마지막 실행된 코드` 의 값이 반환됩니다.
+
+예를들어서,
+
+```
+doWithCallback(LAMBDA x => 
+    IF x
+        true
+    ELSE
+        false
+    ENDIF
+ENDLAMBDA)
+```
+
+이 경우 x 가 true 면 `true` 를 반환하고 x 가 false 면 `false` 를 반환하게 됩니다.
+
+혹은,
+
+```
+doSomethingForTwoNumbers(LAMBDA a, b => 
+    a * b
+ENDLAMBDA)
+```
+
+이 경우는 `a` 와 `b` 의 곱 연산이 반환 되게 됩니다.
