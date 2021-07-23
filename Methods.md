@@ -117,7 +117,7 @@ Starting from 3.3.x, you can now use LAMBDA expression to use the methods that r
 
 #### What is FunctionalInterface?
 
-It is the annotation written on any interface to denote that the interface can be used interchangeably with the LAMBDA expression. Such an interface has to have `only one method signature`. One example is java's [Runnable](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html) interface. This is also used in the BukkitScheduler.
+It is the annotation written on any interface to denote that the interface can be used interchangeably with the LAMBDA expression. Such an interface has to have `only one method signature`. One example is java's [Runnable](https://docs.oracle.com/javase/8/docs/api/java/lang/Runnable.html) interface. This is also used in the BukkitScheduler.
 
 Though, even I said `only one method signature`, it is sometimes allowed to have multiple method signatures if there is `at least one method signature` that doesn't have a `default` modifier in front of it. That being said, there should be only one method that must be implemented. Another example is the [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html), which has three methods with `default` modifier, yet `apply()` does not.
 
@@ -168,7 +168,7 @@ It will produce "hey null" because the LAMBDA expression's body cannot interact 
 
 #### FunctionalInterface with return types
 
-Sometimes, FunctionalInterface, such as [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html), can have a return type, while the others, such as [Runnable](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html), do not.
+Sometimes, FunctionalInterface, such as [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html), can have a return type, while the others, such as [Runnable](https://docs.oracle.com/javase/8/docs/api/java/lang/Runnable.html), do not.
 
 To return the value, TriggerReactor will use the value produced from the last expression.
 
