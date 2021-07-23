@@ -117,7 +117,7 @@ Method summary 아래에 딱 두가지만 신경 쓰시면 됩니다:
 
 #### FunctionInterface가 뭔가요?
 
-간단히말해 인터페이스 설명을 봤을때 `Functional Interface` 라는 문구가 있다면 FunctionalInterface 입니다. 예를들어 [Runnable](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html) 같은경우가 대표입니다. Runnable의 경우 BukkitScheduler에서도 많이 사용됩니다. 보통 인터페이스 중에 `메소드가 단 하나만 있는` 인터페이스의 경우 대부분 FunctionalInterface 입니다.
+간단히말해 인터페이스 설명을 봤을때 `Functional Interface` 라는 문구가 있다면 FunctionalInterface 입니다. 예를들어 [Runnable](https://docs.oracle.com/javase/8/docs/api/java/lang/Runnable.html) 같은경우가 대표입니다. Runnable의 경우 BukkitScheduler에서도 많이 사용됩니다. 보통 인터페이스 중에 `메소드가 단 하나만 있는` 인터페이스의 경우 대부분 FunctionalInterface 입니다.
 
 위에서 `메소드가 단 하나만 있는` 경우 라고 했는데 면밀히 말하자면 그것도 아닙니다. 예를들어 [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html) 의 경우 FunctionalInterface 이지만 메소드가 4개나 있습니다. 이 경우 앞에 default가 붙었는지 아닌지가 좌우합니다. Function 의 경우 3개의 메소드 앞에는 default가 붙어있지만 나머지 하나인 apply() 는 붙어있지 않습니다. 이런경우도 FunctionalInterface 라고 볼 수 있습니다.
 
@@ -168,7 +168,7 @@ ENDLAMBDA)
 
 #### 리턴값이 있는 FunctionalInterface
 
-FunctionalInterface 중 [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html) 같은 경우 반환값이 있지만 [Runnable](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html) 같은 경우는 없습니다.
+FunctionalInterface 중 [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html) 같은 경우 반환값이 있지만 [Runnable](https://docs.oracle.com/javase/8/docs/api/java/lang/Runnable.html) 같은 경우는 없습니다.
 
 리턴값이 이 있는 경우 트리거에서는 `마지막 실행된 코드` 의 값이 반환됩니다.
 
