@@ -31,12 +31,13 @@
 - Global Variables / 전역 변수
 ### S.L. [Understanding Exceptions](https://github.com/wysohn/TriggerReactor/wiki/Understanding-Exception) ([한](https://github.com/wysohn/TriggerReactor/wiki/Understanding-Exception_kr))
 ## Advanced
-### (NEW!) [Timings](https://github.com/wysohn/TriggerReactor/wiki/Timings) ([한](https://github.com/wysohn/TriggerReactor/wiki/Timings_kr))
+### [Timings](https://github.com/wysohn/TriggerReactor/wiki/Timings) ([한](https://github.com/wysohn/TriggerReactor/wiki/Timings_kr))
 ### 7. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods) ([한](https://github.com/wysohn/TriggerReactor/wiki/Methods_kr))
 - Using Methods / 메소드 사용하기
 - Special Data Types / 특수한 데이터
 - Reading Javadocs / Javadoc 읽기
 - Handling Enum / Enum 처리
+- Lambda Expresion / Lambda 식 사용
 ### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array) ([한](https://github.com/wysohn/TriggerReactor/wiki/Array_kr))
 - Creating an empty array
  / 빈 배열 만들기
