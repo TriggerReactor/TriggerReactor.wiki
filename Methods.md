@@ -110,3 +110,88 @@ Sometimes a method will return an enum and you want to test for it in a conditio
     IF item.getType().name() == "DIAMOND_SWORD"
         #MESSAGE "This item is a diamond sword."
     ENDIF
+
+### LAMBDA expression
+
+Starting from 3.3.x, you can now use LAMBDA expression to use the methods that require callbacks. You can provide the LAMBDA expression anywhere in the parameter that is an `interface` and is FunctionalInterface. 
+
+#### What is FunctionalInterface?
+
+It is the annotation written on any interface to denote that the interface can be used interchangeably with the LAMBDA expression. Such an interface has to have `only one method signature`. One example is java's [Runnable](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html) interface. This is also used in the BukkitScheduler.
+
+Though, even I said `only one method signature`, it is sometimes allowed to have multiple method signatures if there is `at least one method signature` that doesn't have a `default` modifier in front of it. That being said, there should be only one method that must be implemented. Another example is the [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html), which has three methods with `default` modifier, yet `apply()` does not.
+
+#### Syntax
+
+```
+LAMBDA [0 or more arguments] =>
+    [body]
+ENDLAMBDA
+```
+
+#### Example
+
+The most typical use of LAMBDA expression is the Bukkit's BukkitScheduler, which you can submit the task that will run in the server's scheduler.
+
+```
+p = plugin("TriggerReactor")
+Bukkit.getScheulder.runTask(p, LAMBDA => 
+    #MESSAGE "hey I run in the bukkit scheduler!"
+ENDLAMBDA)
+```
+
+#### Variable Scope
+
+When LAMBDA expression executes, the variables of the caller will be copied to the LAMBDA expression's body. For example:
+
+```
+p = plugin("TriggerReactor")
+myMessage = "What's up"
+Bukkit.getScheulder.runTask(p, LAMBDA => 
+    #MESSAGE "hey " + myMessage
+ENDLAMBDA)
+```
+
+This is valid since the variable `myMessage` is copied to the LAMBDA expression's body.
+
+However, this would not work:
+
+```
+p = plugin("TriggerReactor")
+Bukkit.getScheulder.runTask(p, LAMBDA => 
+    myMessage = "What's up"
+ENDLAMBDA)
+#MESSAGE "hey " + myMessage
+```
+
+It will produce "hey null" because the LAMBDA expression's body cannot interact with the caller's variable directly.
+
+#### FunctionalInterface with return types
+
+Sometimes, FunctionalInterface, such as [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html), can have a return type, while the others, such as [Runnable](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html), do not.
+
+To return the value, TriggerReactor will use the value produced from the last expression.
+
+For example,
+
+```
+doWithCallback(LAMBDA x => 
+    IF x
+        true
+    ELSE
+        false
+    ENDIF
+ENDLAMBDA)
+```
+
+This will return `true` if x is true and return `false if x is false.
+
+Or,
+
+```
+doSomethingForTwoNumbers(LAMBDA a, b => 
+    a * b
+ENDLAMBDA)
+```
+
+This will return the multiple of the variables `a` and `b`.
