@@ -147,7 +147,7 @@ When LAMBDA expression executes, the variables of the caller will be copied to t
 ```
 p = plugin("TriggerReactor")
 myMessage = "What's up"
-Bukkit.getScheulder.runTask(p, LAMBDA => 
+Bukkit.getScheulder().runTask(p, LAMBDA => 
     #MESSAGE "hey " + myMessage
 ENDLAMBDA)
 ```
