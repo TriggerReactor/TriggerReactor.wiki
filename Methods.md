@@ -158,7 +158,7 @@ However, this would not work:
 
 ```
 p = plugin("TriggerReactor")
-Bukkit.getScheulder.runTask(p, LAMBDA => 
+Bukkit.getScheulder().runTask(p, LAMBDA => 
     myMessage = "What's up"
 ENDLAMBDA)
 #MESSAGE "hey " + myMessage
