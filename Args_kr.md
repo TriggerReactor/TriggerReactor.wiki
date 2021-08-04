@@ -27,15 +27,3 @@ args[]도 어쨌든 변수의 일종이기 때문에, 지역 변수처럼 사용
     mergeArguments(args)
 
 **[]는 이 글에서 Collection이라는 것을 강조하기 위해 사용되었을 뿐, 실질적으로 args 조합 그 자체를 말할 때는 []를 사용하지 않습니다. []는 index를 부여할 때만 사용됩니다.**
-
-
-### 응용방법
-
-**trg cmd 어드민챗**
-**trg cmd 어드민챗 permission op**
-**인게임에디터**
-**#BROADCAST "&c[어드민]&b $playername : &f"+args[0]**
-**save**
-**실행**
-**/어드민챗 테스트입니다**
-**&c[어드민] &bnickname :&f 내용**
