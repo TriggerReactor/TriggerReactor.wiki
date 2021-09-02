@@ -30,7 +30,8 @@
 IF event.getAction().name() == "RIGHT_CLICK_AIR"
 	//#MESSAGE "허공에 오른쪽 클릭입니다. (사용)"
 	IF event.getItem().getType().name() == "PLAYER_HEAD"
-		player.getInventory().remove(player.getItemInHand());
+		//player.getInventory().remove(player.getItemInHand());
+		player.getInventory().getItemInHand().setAmount(player.getInventory().getItemInHand().getAmount()-1);
 		#MESSAGE "&6플레이어 머리를 사용하여 버프를 얻었습니다."
 		#SOUND player.getLocation(), "ENTITY_PLAYER_BURP", 1.0, 1.0
 		#ACTIONBAR color("&4&lYou are a terrible Person.")
