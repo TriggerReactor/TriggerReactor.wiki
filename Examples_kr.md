@@ -24,7 +24,22 @@
 ## **Command Trigger**
 - 없음
 ## **Custom Trigger**
-- 없음
+### /trg custom org.bukkit.event.player.PlayerInteractEvent headinteract
+손에서 우클릭하여 플레이어 머리 사용 (버프 얻기)
+```java
+IF event.getAction().name() == "RIGHT_CLICK_AIR"
+	//#MESSAGE "허공에 오른쪽 클릭입니다. (사용)"
+	IF event.getItem().getType().name() == "PLAYER_HEAD"
+		player.getInventory().remove(player.getItemInHand());
+		#MESSAGE "&6플레이어 머리를 사용하여 버프를 얻었습니다."
+		#SOUND player.getLocation(), "ENTITY_PLAYER_BURP", 1.0, 1.0
+		#ACTIONBAR color("&4&lYou are a terrible Person.")
+		#POTION "ABSORPTION" 1800 1
+		#POTION "REGENERATION" 120 2
+		#POTION "SPEED" 100 1
+	ENDIF
+ENDIF
+```
 ## **Repeat Trigger**
 - 없음
 ## **Inventory Trigger**
