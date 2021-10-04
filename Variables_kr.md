@@ -183,3 +183,25 @@
     #MESSAGE test //null
     test = "yo"
     #MESSAGE test //yo
+
+# 플레이어 변수
+**플레이어 변수**는 트리거에서 특별한 변수입니다.
+이 변수는 placeholders와 executors에 사용됩니다.
+그러므로 당신의 구문에서 변수를 수정하면, 당신은 placeholders와 executors의 대상자를 변경할 수 있습니다.
+
+때때로 Custom과 Repeating과 같이 플레이어 변수가 자동으로 정의되지 않는 트리거에서는 필요합니다. 
+
+예시:
+
+    player = player("MidnightSugar")
+    #MESSAGE "I am MidnightSugar!"
+    player = player("wysohn")
+    #MESSAGE "I am wysohn!"
+
+이 구문은 처음으로 MidnightSugar에게 메시지를 보낼것입니다. 그리고 두번째로 wysohn에게 보낼것닙니다.
+
+반복문을 사용해서, 모든 온라인 플레이어에게 메시지를 보낼 수 있습니다.
+
+    FOR player = getPlayers()
+        #MESSAGE "이 메시지는 모든 플레이어에게 보내집니다."
+    ENDFOR
