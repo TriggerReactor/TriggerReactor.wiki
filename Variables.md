@@ -205,3 +205,9 @@ For example:
     #MESSAGE "I am wysohn!"
 
 This script will send the first message to MidnightSugar, and the second message to Wysohn.
+
+With the use of loops, you can also make executors be sent for all online players.
+
+    FOR player = getPlayers()
+        #MESSAGE "This is being sent to every player!"
+    ENDFOR
