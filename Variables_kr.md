@@ -184,23 +184,23 @@
     test = "yo"
     #MESSAGE test //yo
 
-# 플레이어 변수
-**플레이어 변수**는 트리거에서 특별한 변수입니다.
-이 변수는 placeholders와 executors에 사용됩니다.
-그러므로 당신의 구문에서 변수를 수정하면, 당신은 placeholders와 executors의 대상자를 변경할 수 있습니다.
+# player 변수
+**player 변수**는 트리거에서 특별한 변수입니다.
+이 변수는 트리거 내에서 뿐만 아니라 Placeholder와 Executor 내에서도 사용됩니다.
+즉, 자신의 트리거 구문에서 player 변수를 수정하면, 대상 정보를 필요로 하는Placeholder(이를테면 $playername) 와 Executor(이를테면 #MESSAGE) 에서는 이 변수의 변경을 수용하여 대상자가 변경됩니다.
 
-때때로 Custom과 Repeating과 같이 플레이어 변수가 자동으로 정의되지 않는 트리거에서는 필요합니다. 
+CustomTrigger과 RepeatingTrigger과 같이, player 변수가 자동으로 정의되지 않는 경우가 있는 트리거에서는 이 player 변수를 지정해줌으로써 대상 정보를 필요로 하는 Executor과 Placeholder을 사용할 수 있게 됩니다.
 
-예시:
+예를 들어,
 
     player = player("MidnightSugar")
-    #MESSAGE "I am MidnightSugar!"
+    #MESSAGE "제 이름은MidnightSugar 입니다!"
     player = player("wysohn")
-    #MESSAGE "I am wysohn!"
+    #MESSAGE "제 이름은 wysohn 입니다!"
 
-이 구문은 처음으로 MidnightSugar에게 메시지를 보낼것입니다. 그리고 두번째로 wysohn에게 보낼것닙니다.
+위 구문은 처음으로 MidnightSugar에게 메시지를 보내고, player 변수의 대상자를 wysohn으로 변경함으로써 두 번째로 wysohn에게 보낼 것입니다.
 
-반복문을 사용해서, 모든 온라인 플레이어에게 메시지를 보낼 수 있습니다.
+위와 같은 특징을 이용하여, 개별반복(foreach) 형식의 반복문에서 활용하면 모든 온라인 플레이어에게 메시지를 보내는 구문을 더 간단하게 할 수 있습니다.
 
     FOR player = getPlayers()
         #MESSAGE "이 메시지는 모든 플레이어에게 보내집니다."
