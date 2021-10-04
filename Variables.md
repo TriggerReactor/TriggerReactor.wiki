@@ -198,6 +198,7 @@ The **player** variable is a special variable in trigger reactor. It is used int
 Sometimes this is necessary in certain triggers, where the player variable is not automatically defined, like custom or repeating triggers.
 
 For example:
+
     player = player("MidnightSugar")
     #MESSAGE "I am MidnightSugar!"
     player = player("wysohn")
