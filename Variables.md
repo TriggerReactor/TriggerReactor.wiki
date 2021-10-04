@@ -190,3 +190,17 @@ The value 3 will be deleted as soon as the server shuts down as it's temporary.
     #MESSAGE test //null
     test = "yo"
     #MESSAGE test //yo
+
+# The Player Variable
+
+The **player** variable is a special variable in trigger reactor. It is used internally by placeholders and executors. Therefore, by modifying this variable in your script, you can change the target of executors and placeholders.
+
+Sometimes this is necessary in certain triggers, where the player variable is not automatically defined, like custom or repeating triggers.
+
+For example:
+    player = player("MidnightSugar")
+    #MESSAGE "I am MidnightSugar!"
+    player = player("wysohn")
+    #MESSAGE "I am wysohn!"
+
+This script will send the first message to MidnightSugar, and the second message to Wysohn.
