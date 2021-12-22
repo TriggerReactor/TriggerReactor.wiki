@@ -103,9 +103,9 @@ named trigger를 실행합니다.
 해당 위치에 폭발을 일으킵니다. 꽈광!
 * 다음 매개 변수를 사용할 수 있습니다.
     * power - 폭발력. 4.0은 TNT 폭발강도입니다.
-        * `#LIGHTNING $worldname 100, 70, 100, 4.0`
+        * `#EXPLOSION $worldname 100, 70, 100, 4.0`
     * fire - 불이 붙는지 여부. true로 하면 불이 붙으면서 폭발합니다.
-        * `#LIGHTNING $worldname 100, 70, 100, 4.0, true`
+        * `#EXPLOSION $worldname 100, 70, 100, 4.0, true`
 
 ### #FALLINGBLOCK `#FALLINGBLOCK 1, -204, 82, 266`
 해당 위치에 떨어지는 블럭을 생성합니다.
