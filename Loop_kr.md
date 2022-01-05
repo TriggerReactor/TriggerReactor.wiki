@@ -138,7 +138,7 @@ WHILE 반복문은 기본적으로 WHILE 자신과 ENDWHILE 사이에 있는 구
  **다음 예문을 보며 자세히 알아봅시다:** 
  
     x = 0
-    WHITE x < 5
+    WHILE x < 5
         x = x + 1
     ENDWHILE
 
