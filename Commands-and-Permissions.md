@@ -41,8 +41,10 @@ _/trg misc -> /trg item_
 * **/trg variables {name} {value}** - sets value of a global variable. Omit value to retrieve the value.
 * **/trg run {script}** - run a basic script
 * **/trg sudo {name} {script}** - run a basic script for a specified player
+* **/trg call {named trigger} [codes...]** - run named trigger directly
 * **/trg delete {trigger/variable} {name}** - deletes a variable/trigger
 * **/trg search** - shows triggers in current chunk as glowstone
+* **/trg list [filter...]** - list all triggers
 * [**/trg timings** - show timings related commands](https://github.com/wysohn/TriggerReactor/wiki/Timings)
     * **/trg timings toggle** - Turn on/off timings. Off by default.
     * **/trg timings reset** - Reset the current timing info.
