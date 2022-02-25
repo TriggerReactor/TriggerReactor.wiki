@@ -161,7 +161,7 @@ The `#MESSAGE` and `#BROADCAST` executors automatically parse the PlaceholderAPI
 
 For any other executors, you will need to force the compiler to parse the placeholder. You can do this like so:
 
-    #MESSAGE placehoder.parse(player, "Hi %playername%")
+    #MESSAGE placeholder.parse(player, "Hi %playername%")
 
 * **Notice that the placeholder is inside the String**. Unlike the TR placeholder, placeholder of PlaceholderAPI works as String. So do not be confused by that
     * Using TR : `#MESSAGE "Hi "+$playername`
@@ -175,3 +175,5 @@ If your placeholder is not working, it might be because of an invalid trigger co
 For example, `$playername` will always work in a click trigger. A player needs to click on the trigger in order for the script to run, therefore you will always have player information that you can reference in this event. However, if you are using a custom trigger that hooks into the PluginReloadEvent, `$playername` will fail. There is no player information in the context of this event, so you will either get an empty string or an error.
 
 This is especially important to consider when hooking into third party plugin events. If the event doesn't inherit PlayerEvent, there is a 99% chance that placeholders like `$playername` will fail.
+
+You can manually set the player information by using methods though. See [The Player Variable](https://github.com/TriggerReactor/TriggerReactor/wiki/Variables#the-player-variable)
