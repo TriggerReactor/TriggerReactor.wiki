@@ -24,7 +24,7 @@ Reading data from an array is simple. Just add the index of the item you want to
 
 Not so difficult right?
 
-## Advanced: Sets, Lists and Maps
+### Advanced: Sets, Lists and Maps
 
 Using common methods, you can also use sets, lists and maps, which add more functions to your basic array. Basic java knowledge is required to use these kind of arrays. See [Methods](https://github.com/TriggerReactor/TriggerReactor/wiki/Methods).
 
