@@ -219,7 +219,7 @@ Gives player a potion effect.
 * You may specify the potion level
     * #POTION "LUCK" 100 1
 
-### #PUSH `#PUSH player, 1, 2, 5`
+### #PUSH `#PUSH player, 1, 2, -5`
 
 Pushes an entity in specific direction. Higher values will have a stronger effect.
 
