@@ -221,7 +221,9 @@ Gives player a potion effect.
 
 ### #PUSH `#PUSH player, 1, 2, 5`
 
-Pushes an entity in specific direction.
+Pushes an entity in specific direction. Higher values will have a stronger effect.
+
+* #PUSH {entity} {x} {y} {z}
 
 ### #ROTATEBLOCK `#ROTATEBLOCK "EAST", -204, 82, 266`
 Rotate the block to the given direction
