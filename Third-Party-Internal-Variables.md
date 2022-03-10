@@ -11,7 +11,6 @@ These variables require third-party plugins in order to work. They are used in f
 |vault|[VaultSupport](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/vault/VaultSupport.html)|Vault
 |mcmmo|[McMmoSupport](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/mcmmo/McMmoSupport.html)|McMMO
 |placeholder|[PlaceHolderSupport](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/placeholder/PlaceHolderSupport.html)|PlaceHolderAPI
-|factions|[FactionsSupport](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/faction/FactionsSupport.html)| Factions
 |coreprotect|[CoreprotectSupport](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/coreprotect/CoreprotectSupport.html)|CoreProtect
 |protocollib|[ProtocolLibSupport](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/protocollib/ProtocolLibSupport.html)|ProtocolLib
 |worldguard|[WorldGuardSupport](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/api/worldguard/WorldguardSupport.html)|WorldGuard
@@ -26,4 +25,4 @@ You can access plugins that aren't listed here by doing `plugin("PluginName")`. 
 
 |Variable|Data Type|Plugin Required|
 |:------|:------|:------:|
-|nucleus|[NucleusSupport]()|Nucleus|
+|nucleus|[NucleusSupport](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/api/nucleus/NucleusSupport.html)|Nucleus|
