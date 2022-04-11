@@ -170,7 +170,7 @@ ENDLAMBDA)
 
 FunctionalInterface 중 [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html) 같은 경우 반환값이 있지만 [Runnable](https://docs.oracle.com/javase/8/docs/api/java/lang/Runnable.html) 같은 경우는 없습니다.
 
-리턴값이 이 있는 경우 트리거에서는 `마지막 실행된 코드` 의 값이 반환됩니다.
+리턴값이 있는 경우 트리거에서는 `마지막 실행된 코드` 의 값이 반환됩니다.
 
 예를들어서,
 
