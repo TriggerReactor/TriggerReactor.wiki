@@ -75,31 +75,31 @@ TR에서 제공하는 조건문은 매우 강력합니다. TR에서는 어떠한
 
 예제로 배우는것이 가장 쉬우니 예제를 보도록 하겠습니다.
 
-    IF takeItem(player, 265, 1) -- 1
-        #SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0 -- 2
+    IF takeItem(player, "DIAMOND", 1) -- 1
+        #SOUND player.getLocation(), "ENTITY_PLAYER_LEVELUP", 1.0, 1.0 -- 2
         #CMDCON "econ add "+player.getName()+" 10" -- 3
         #MESSAGE "&aSold!" -- 4
     ELSE -- 5
         #MESSAGE "&cYou do not have an iron." -- 6
     ENDIF -- 7
 
-1. `IF takeItem(player, 265, 1)`
+1. `IF takeItem(player, "DIAMOND", 1)`
 
 takeItem() 의 경우 TR 에서 제공되는 메소드 중의 하나 입니다. [CommonFunctions](https://TriggerReactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html). 메소드가 뭔지 모른다면 함수를 생각 하시면 됩니다.
 
 CommonFunctions 링크에 들어가시면 아마 "이게 다 대체 뭐야?" 이런 생각이 들것인데 전혀 걱정하지 않으셔도 됩니다. **거기 있는 정보를 모두 이해 할 필요가 없습니다!**. 유심히 봐야 할 부분은 **Method Summary** 라는 곳 입니다.
 
-**Method Summary** 아래에 보시면 _takeItem(Player player, int id, int amount)_ 이라는 것을 아래쪽에서 찾을 수 있을 것 입니다. 자세한 내용은 볼 필요가 없구요 확인 하셔야 할것은 가장 왼쪽에 써있는 타입 입니다. 보시다시피 takeItem의 맨 왼쪽에 보시면 타입이 boolean 으로 되어 있을 것 인데 그것이 우리에게 필요한 정보 입니다. boolean? 우리가 지금 배우고 있는 그것이죠? 그리고 또한 () 안에 몇가지 종류가 있는데 그냥 퍼즐 맞추기를 한다고 생각 하시면 됩니다. player 에는 당연히 player가 들어가고 id는 아이템 id를 말하는 것 일거고 amount는 몇개일지 겠죠? 앞으로 뭔가 필요한 메소드가 있다면 이 CommonFunctions를 보시면 되는데 왼쪽의 타입과 () 사이에 뭘 넣어야 하는지만 알면 됩니다.
+**Method Summary** 아래에 보시면 _takeItem(Player player, String id, int amount)_ 이라는 것을 아래쪽에서 찾을 수 있을 것 입니다. 자세한 내용은 볼 필요가 없구요 확인 하셔야 할것은 가장 왼쪽에 써있는 타입 입니다. 보시다시피 takeItem의 맨 왼쪽에 보시면 타입이 boolean 으로 되어 있을 것 인데 그것이 우리에게 필요한 정보 입니다. boolean? 우리가 지금 배우고 있는 그것이죠? 그리고 또한 () 안에 몇가지 종류가 있는데 그냥 퍼즐 맞추기를 한다고 생각 하시면 됩니다. player 에는 당연히 player가 들어가고 id는 아이템 id를 말하는 것 일거고 amount는 몇개일지 겠죠? 앞으로 뭔가 필요한 메소드가 있다면 이 CommonFunctions를 보시면 되는데 왼쪽의 타입과 () 사이에 뭘 넣어야 하는지만 알면 됩니다.
 
 그럼 이제 이 메소드가 뭘 하는지를 알아야겠는데 영어가 가능하시면 내용을 읽어보셔도 되지만 아시다시피 타입이 **boolean** 입니다. **true** 나 **false** 가 나오겠죠? 그리고 takeItem은 번역하자면 아이템을 가져온다 이런 뜻 입니다. 그럼 true나 false가 뭘 의미할까요? **true면 해당 플레이어 에게서 해당 아이템을 지정한 갯수 만큼 가져 온것이고 false면 해당 플레이어가 아이템이 부족하다는 뜻 이겠죠?**
 
 2. `IF takeItem() 가 true 라면`
 
-아마 이미 이해 하셨을껍니다. IF takeItem() 가 true 라면, takeItem() 이 아이템 id 265번 1개 를 player 로 부터 가져온게 될것입니다. 그리고 값이 true 였기 때문에 IF문이 작동 해서 2, 3, 4 의 코드가 실행 됩니다.
+아마 이미 이해 하셨을껍니다. IF takeItem() 가 true 라면, takeItem() 이 다이아몬드 1개 를 player 로 부터 가져온게 될것입니다. 그리고 값이 true 였기 때문에 IF문이 작동 해서 2, 3, 4 의 코드가 실행 됩니다.
 
 3. `IF takeItem() 가 false 라면`
 
-IF takeItem() 이 false 라면 player 가 아이템 id 265번 이 한개도 없다는 것 이겠죠? 즉 아이템이 부족해서 false가 나오기 때문에 IF문은 실행되지 않고 그 밑의 **ELSE 문이 실행 되게 됩니다.**
+IF takeItem() 이 false 라면 player 가 다이아몬드 가 한개도 없다는 것 이겠죠? 즉 아이템이 부족해서 false가 나오기 때문에 IF문은 실행되지 않고 그 밑의 **ELSE 문이 실행 되게 됩니다.**
 
 4. `ENDIF`
 
