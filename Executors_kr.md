@@ -308,14 +308,14 @@ _(1.13 부터는 블록 타입으로 숫자를 사용 할 수 없습니다.)_
 * #SIGNEDIT {line index} {new text} {x} {y} {z}
 * #SIGNEDIT {line index} {new text} {Location instance}
 
-### #SOUND `#SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0`
+### #SOUND `#SOUND player.getLocation(), "ENTITY_PLAYER_LEVELUP", 1.0, 1.0`
 지정된 위치의 플레이어에게 사운드를 재생합니다. 사운드 이름 뒤의 숫자는 볼륨, 피치입니다.
 
 * [Sound - Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/sound/SoundTypes.html)
 * **볼륨:** 최솟값0.0, 최댓값 1.0.
 * **피치:** 최솟값0.5, 최댓값2.0.
 
-### #SOUNDALL `#SOUNDALL player.getLocation(), "LEVEL_UP", 1.0, 1.0`
+### #SOUNDALL `#SOUNDALL player.getLocation(), "ENTITY_PLAYER_LEVELUP", 1.0, 1.0`
 모든 플레이어가 들을 수 있다는 점을 제외하고 #SOUND와 동일합니다. 볼륨은 여기서 약간 다릅니다. 1.0보다 클 수는 있지만 볼륨이 증가하지는 않습니다. 대신, 거리를 늘려 플레이어가 소리를들을 수 있게 됩니다.
 
 ### #SPAWN `#SPAWN "CREEPER"`
