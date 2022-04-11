@@ -349,14 +349,14 @@ Change the line of the sign post
 * #SIGNEDIT {line index} {new text} {x} {y} {z}
 * #SIGNEDIT {line index} {new text} {Location instance}
 
-### #SOUND `#SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0`
+### #SOUND `#SOUND player.getLocation(), "ENTITY_PLAYER_LEVELUP", 1.0, 1.0`
 Plays a sound to the player at the given location. The numbers after the sound name are volume, then pitch. 
 
 * [Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/effect/sound/SoundTypes.html)
 * **Volume:** Should be 0.0 to 1.0.
 * **Pitch:** Can be 0.5 to 2.0.
 
-### #SOUNDALL `#SOUNDALL player.getLocation(), "LEVEL_UP", 1.0, 1.0`
+### #SOUNDALL `#SOUNDALL player.getLocation(), "ENTITY_PLAYER_LEVELUP", 1.0, 1.0`
 Same as #SOUND, except all players can hear it. Volume is a bit different here. It can be higher than 1.0, but it will not increase in volume. Instead, it will start to increase the distance that players can hear the sound.
 
 ### #SPAWN `#SPAWN "CREEPER"`
