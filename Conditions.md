@@ -75,31 +75,31 @@ Here comes the IF statement! This is where things gets really fun. Now you are f
 
 Let’s take a look at the example!
 
-    IF takeItem(player, 265, 1) // 1
-        #SOUND player.getLocation(), "LEVEL_UP", 1.0, 1.0 // 2
+    IF takeItem(player, "DIAMOND", 1) // 1
+        #SOUND player.getLocation(), "ENTITY_PLAYER_LEVELUP", 1.0, 1.0 // 2
         #CMDCON "econ add "+player.getName()+" 10" // 3
         #MESSAGE "&aSold!" // 4
     ELSE // 5
         #MESSAGE "&cYou do not have an iron ingot." // 6
     ENDIF // 7
 
-1. `IF takeItem(player, 265, 1)`
+1. `IF takeItem(player, "DIAMOND", 1)`
 
 First, takeItem() is one of the functions you can find in [CommonFunctions](https://TriggerReactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html).
 
 In CommonFunctions, you might wonder "what the heck are these?" But don't worry! **you don't have to know every single part of them**. All you need to look at is the **Method Summary**.
 
-Under **Method Summary**, you will be able to find _takeItem(Player player, int id, int amount)_ somewhere towards the bottom of the list. You still do not have to worry about all of the components. All you need to understand is that **its type is boolean**, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because takeItem()'s type is **boolean**, **you can use it in an IF statement**.
+Under **Method Summary**, you will be able to find _takeItem(Player player, String id, int amount)_ somewhere towards the bottom of the list. You still do not have to worry about all of the components. All you need to understand is that **its type is boolean**, which is we've been talking about! Just looking at the function we want in the CommonFunctions page, you can know what type it has. And because takeItem()'s type is **boolean**, **you can use it in an IF statement**.
 
 You already know that **boolean** is just the value **true** or **false**, but what true or false will mean for the takeItem() function? **It will be true if it successfully takes the item from the player, but if it fails, it will be false instead.**
 
 2. `IF takeItem() was true`
 
-You get the idea: IF takeItem() is true, we can assume that takeItem() took item id with 265 and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
+You get the idea: IF takeItem() is true, we can assume that takeItem() took Diamond and amount 1 from the player. Then, the code 2, 3, and 4 will be executed as they are in the IF statement.
 
 3. `IF takeItem() was false`
 
-IF takeItem() was false, we can make only one conclusion: The player doesn't have enough of the item. In this case, the player doesn't have item 265 at all. Therefore, line 6 will run because **the ELSE statement will run if any of the IF or ELSEIF statements don’t evaluate to true**
+IF takeItem() was false, we can make only one conclusion: The player doesn't have enough of the item. In this case, the player doesn't have Diamond at all. Therefore, line 6 will run because **the ELSE statement will run if any of the IF or ELSEIF statements don’t evaluate to true**
 
 4. `ENDIF`
 
