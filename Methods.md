@@ -135,7 +135,7 @@ The most typical use of LAMBDA expression is the Bukkit's BukkitScheduler, which
 
 ```
 p = plugin("TriggerReactor")
-Bukkit.getScheulder.runTask(p, LAMBDA => 
+Bukkit.getScheduler().runTask(p, LAMBDA => 
     #MESSAGE "hey I run in the bukkit scheduler!"
 ENDLAMBDA)
 ```
