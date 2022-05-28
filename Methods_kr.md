@@ -135,7 +135,7 @@ ENDLAMBDA
 
 ```
 p = plugin("TriggerReactor")
-Bukkit.getScheulder.runTask(p, LAMBDA => 
+Bukkit.getScheduler().runTask(p, LAMBDA => 
     #MESSAGE "hey I run in the bukkit scheduler!"
 ENDLAMBDA)
 ```
@@ -147,7 +147,7 @@ ENDLAMBDA)
 ```
 p = plugin("TriggerReactor")
 myMessage = "What's up"
-Bukkit.getScheulder().runTask(p, LAMBDA => 
+Bukkit.getScheduler().runTask(p, LAMBDA => 
     #MESSAGE "hey " + myMessage
 ENDLAMBDA)
 ```
