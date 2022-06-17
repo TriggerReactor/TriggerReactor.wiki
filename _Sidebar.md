@@ -6,7 +6,7 @@
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
 ### S.L. [In-game Editor](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor) ([한](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor_kr))
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr))
-- List and usage of Triggers / 트리거 목록과 사용하는 방법
+- List and usage of Triggers / 트리거 목록과 사용 방법
 - [Click/Walk Trigger](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers_kr))
 - [Command Trigger](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger_kr))
   - [Args](https://github.com/wysohn/TriggerReactor/wiki/Args) ([한](https://github.com/wysohn/TriggerReactor/wiki/Args_kr))
@@ -19,46 +19,46 @@
 - List of Executors / 실행자(Executor) 목록
 ### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders) ([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr))
 - Using PlaceholderAPI / PlaceholderAPI 사용법
-- List of Placeholders / 표시자(Placeholder) 목록
+- List of Placeholders / 플레이스 홀더(Placeholder) 목록
 ### 5. [Conditions](https://github.com/wysohn/TriggerReactor/wiki/Conditions) ([한](https://github.com/wysohn/TriggerReactor/wiki/Conditions_kr))
-- Creating Conditions / 조건 만들기
-  - Boolean Expressions / 불리언(Boolean) 표현 방법
+- Creating Conditions / 조건식 만들기
+  - Boolean Expressions / 부울 (Boolean) 표현 방법
 - Logical Operators / 연산자 사용법
-- IF statement / IF 구문
-- Null Checking / Null 여부 확인하기
+- IF statement / IF 조건문
+- Null Checking / Null 검사법
 ### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables) ([한](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr))
-- Local Variables / 로컬 변수
+- Local Variables / 지역 변수
 - Global Variables / 전역 변수
 ### S.L. [Understanding Exceptions](https://github.com/wysohn/TriggerReactor/wiki/Understanding-Exception) ([한](https://github.com/wysohn/TriggerReactor/wiki/Understanding-Exception_kr))
 ## Advanced
 ### [Timings](https://github.com/wysohn/TriggerReactor/wiki/Timings) ([한](https://github.com/wysohn/TriggerReactor/wiki/Timings_kr))
 ### 7. [Methods](https://github.com/wysohn/TriggerReactor/wiki/Methods) ([한](https://github.com/wysohn/TriggerReactor/wiki/Methods_kr))
-- Using Methods / 메소드 사용하기
-- Special Data Types / 특수한 데이터
+- Using Methods / 메소드 사용법
+- Special Data Types / 특수한 데이터 형식
 - Reading Javadocs / Javadoc 읽기
-- Handling Enum / Enum 처리
-- Lambda Expresion / Lambda 식 사용
+- Handling Enum / Enum 데이터 처리
+- Lambda Expresion / Lambda(람다) 식 사용법
 ### 8. [Array](https://github.com/wysohn/TriggerReactor/wiki/Array) ([한](https://github.com/wysohn/TriggerReactor/wiki/Array_kr))
 - Creating an empty array
  / 빈 배열 만들기
 - Storing data into array
- / 배열변수 내에 데이터값 저장하기
+ / 배열에 데이터값 저장하기
 - Read data from array
- / 배열변수에서 데이터 읽기(불러오기)
+ / 배열에서 데이터 읽기(불러오기)
 ### 9. [Loops](https://github.com/wysohn/TriggerReactor/wiki/Loop) ([한](https://github.com/wysohn/TriggerReactor/wiki/Loop_kr))
 - WHILE loop / WHILE 반복문
 - FOR loop / FOR 반복문
-  - Iterating array / 배열형식 변수 전체 불러오기
-  - BREAK executor / #BREAK Executor
-  - CONTINUE executor / #CONTINUE Executor
+  - Iterating Collection / Collection 형식의 변수 순회법
+  - #BREAK executor / #BREAK 실행자
+  - #CONTINUE executor / #CONTINUE 실행자
 ### 10. [Sync Mode](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode) ([한](https://github.com/wysohn/TriggerReactor/wiki/Sync-Mode_kr))
-- CANCELEVENT executor / CANCELEVENT 익시큐터
-- Setting Sync/Async Mode / 동기, 비동기 모드 전환하기
+- #CANCELEVENT executor / #CANCELEVENT 실행자
+- Setting Sync/Async Mode / 동기, 비동기 모드 전환
   - Custom Trigger
   - Area Trigger
 ### 11. [Custom Executors](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor) ([한](https://github.com/wysohn/TriggerReactor/wiki/Creating-Executor_kr))
 ### 12. [Plugin Access](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Plugin-Access-From-Trigger_kr))
-- Check And Use / 플러그인 존재여부 확인하기
+- Check And Use / 플러그인 존재여부 확인
   - Get Third Party Plugin / 제 3자 플러그인 불러오기
   - Check Eligibility / 호환성 확인하기 
   - Use the Plugin / 플러그인 사용하기
