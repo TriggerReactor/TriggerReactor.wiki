@@ -10,6 +10,7 @@
 - [Click/Walk Trigger](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers_kr))
 - [Command Trigger](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger_kr))
   - [Args](https://github.com/wysohn/TriggerReactor/wiki/Args) ([한](https://github.com/wysohn/TriggerReactor/wiki/Args_kr))
+  - [Tabs](https://github.com/wysohn/TriggerReactor/wiki/Tabs) ([한](https://github.com/wysohn/TriggerReactor/wiki/Tabs_kr))
 - [Area Trigger](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Area-Trigger_kr))
 - [Named Trigger](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Named-Trigger_kr))
 - [Custom Trigger](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger_kr))
