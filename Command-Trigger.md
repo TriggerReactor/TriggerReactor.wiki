@@ -12,6 +12,8 @@ For example:
 
 After that, do `/hi` and your command should trigger.
 
+**WARNING**) In the recent version of Minecraft (probably starting 1.17), all commands must be in lower case. This is not TriggerReactor specific problem but the change incurred by the changes of Minecraft itself.
+
 ## Editing Command Trigger
 
 Simply retype the command you used to create the Command Trigger.
