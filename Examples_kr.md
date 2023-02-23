@@ -42,7 +42,18 @@ IF event.getAction().name() == "RIGHT_CLICK_AIR"
 ENDIF
 ```
 ## **Repeat Trigger**
-- 없음
+### /trg repeat tip
+주기적 서버 팁 출력
+```java
+l=list()
+l.add("서버팁 내용 1")
+l.add("서버팁 내용 2")
+l.add("서버팁 내용 3")
+l.add("서버팁 내용 4")
+
+k = l.get($random:l.size())
+#BROADCAST "&3[T I P] &r- " + k
+```
 ## **Inventory Trigger**
 - 없음
 ## **일반적 구문**
