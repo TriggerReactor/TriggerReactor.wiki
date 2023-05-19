@@ -74,6 +74,7 @@
   - Understanding Subclass / 자식클래스 이해하기
 - Using IS Statement / IS조건연산자 사용하기
 ### 15. [TRY-CATCH Statement](https://github.com/wysohn/TriggerReactor/wiki/TRY-CATCH-Exception-Handling) ([한](https://github.com/wysohn/TriggerReactor/wiki/TRY-CATCH-Exception-Handling_kr))
+- Understanding TRY-CATCH Exception Handling / TRY-CATCH 예외처리 이해하기
 # Misc
 
 ### [Wiki to-do list](https://github.com/wysohn/TriggerReactor/wiki/Wiki-to-do-list)
