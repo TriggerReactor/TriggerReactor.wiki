@@ -9,7 +9,7 @@ TRY
 CATCH e // 'e'는 예외가 담길 변수입니다.
   ...Catch some script
 FINALLY
-  ...Finlly some script
+  ...Finally some script
 ENDTRY
 ```
 
@@ -17,11 +17,11 @@ TRY CATCH문은 기본적으로 `TRY` 안에 있는 구문이 먼저 실행됩�
 `TRY` 안에 있는 스크립트에서 오류가 발생한다면 실행하던 코드를 멈추고, `CATCH` 로 넘어갑니다.
 
 그다음 `FINALLY`는 구문의 오류와 상관없이 마지막에 실행됩니다.
-+ `FINALLY`는 생략가능합니다.
++ `FINALLY`는 생략 가능합니다.
 
 TRY CATCH의 흐름을 나타내면 다음과 같습니다.
-- `'Try some script' = 오류발생` -> `Catch some script` -> `Finlly some script`
-- `'Try some script' = 정상실행` -> `Finlly some script`
+- `'Try some script' = 오류발생` -> `Catch some script` -> `Finally some script`
+- `'Try some script' = 정상실행` -> `Finally some script`
 
 #### 예제
 이해를 돕기 위한 예제를 만들어 보겠습니다.
