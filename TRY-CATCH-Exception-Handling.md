@@ -1,5 +1,3 @@
-### TRY CATCH Exception Handling
-
 TRY CATCH is a statement that exhibits outstanding effectiveness in exception handling.
 
 The basic form is as follows:
