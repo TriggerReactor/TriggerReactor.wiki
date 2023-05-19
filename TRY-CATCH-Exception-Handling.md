@@ -7,7 +7,7 @@ TRY
 CATCH e // 'e' is the variable where the exception will be stored.
   ...Catch some script
 FINALLY
-  ...Finlly some script
+  ...Finally some script
 ENDTRY
 ```
 
@@ -18,8 +18,8 @@ Then `FINALLY` is executed last regardless of the error in the statement.
 + `FINALLY` can be omitted.
 
 The flow of TRY CATCH is as follows:
-- `'Try some script' = Error occurrence` -> `'Catch some script'` -> `'Finlly some script'`
-- `'Try some script' = executes normally` -> `'Finlly some script'`
+- `'Try some script' = Error occurrence` -> `'Catch some script'` -> `'Finally some script'`
+- `'Try some script' = executes normally` -> `'Finally some script'`
 
 #### Example
 Let's create an example to aid understanding.
