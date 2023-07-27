@@ -10,6 +10,10 @@ Import statement allows a shortcut to access Java class directly. Sometimes, you
 
     IMPORT <full class name>
 
+For internal classes, you need to use the symbol $
+
+    IMPORT some.class.name$internal.class
+
 In order to use the imported class, you just provide the class name at the very end of full class name.
 
 ### Creating new instance
