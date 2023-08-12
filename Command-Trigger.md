@@ -1,108 +1,80 @@
-Command triggers allow you to create custom commands on your server.
+Command triggers are a way to make custom actions on your game server.
 
-## Creating the Trigger
+## How to Create a Trigger
 
-First type in the following command:
+Start by using this command:
 
-    /trg cmd <command> <script>
+```
+/trg cmd <command> <script>
+```
 
 For example:
 
-    /trg cmd hi #MESSAGE "Hi"
-
-After that, do `/hi` and your command should trigger.
-
-**WARNING**) In the recent version of Minecraft (probably starting 1.17), all commands must be in lower case. This is not TriggerReactor specific problem but the change incurred by the changes of Minecraft itself.
-
-## Editing Command Trigger
-
-Simply retype the command you used to create the Command Trigger.
-
-For example, to edit our hi trigger:
-
-    /trg cmd hi
-
-You can also edit the trigger by locating it in the server files, editing the file, then running `/trg reload`.
-Delete the trigger by doing `/trg delete cmd <command>`, or by deleting in the server files.
-
-## Tab Completer (3.1.0)
-
-As of 3.1.0, you may can add Tab-Completer feature to your CommandTrigger. In the somecommand.json,
-
 ```
-{
-	"sync": false,
-	"aliases": ["this", "andthat"],
-	"permissions": ["x.y.z", "y.z.z"],
-	"tabs": [{
-			"hint": "<set/add/remove>",
-			"candidates": "set,add,remove"
-		},
-		{
-			"hint": "<player name>",
-			"candidates": "$playerlist"
-		},
-		{
-			"hint": "<money/gold/credit>",
-			"candidates": "money,gold,credit"
-		},
-		{
-			"hint": "amount"
-		}
-	]
-}
+/trg cmd hi #MESSAGE "Hi"
 ```
 
-you can see that there is a new section called `tabs`.
+After that, if you type `/hi`, your custom command will activate.
 
-Notice, however, we don't recommend you to manually edit it but to use the command.
+**Note:** In the newer versions of Minecraft (likely starting from 1.17), all commands must be in lowercase. This is due to changes in Minecraft itself, not a specific issue with TriggerReactor.
 
-To add tab-completion, use `/trg cmd <name> tab` command.
+## Editing a Command Trigger
 
-Example) `/trg cmd myCommand tab <a,b,c>:a,b,c <playername>:$playerlist this,it,that`
+To edit a command trigger, simply type the same command you used to create it.
 
-Here, the value left of `:` are hints, and on the right of `:` is the candidates.
+For example, to edit our "hi" trigger:
 
-### Hints
+```
+/trg cmd hi
+```
 
-The hint is a `single string` that will be shown to the user when a player is about to type something.
+You can also edit the trigger by finding it in the server files, making changes, and then reloading with `/trg reload`. To delete a trigger, use `/trg delete cmd <command>` or delete it directly in the server files.
 
-About to type something means that the player just typed `space`, yet nothing has entered yet. At this point, if the above example is used, the string <a,b,c> will be shown as dark gray.
+## Tab Completer (Version 3.1.0)
 
-`/myCommand <a,b,c>`
+Starting from version 3.1.0, you can add a Tab-Completer feature to your CommandTrigger. In the `somecommand.json` file, you'll find a new section called `tabs`. We recommend using commands to add tab completion instead of manually editing this file.
 
-And as soon as the player type something, it will change into the `candidates`, which will be explained below.
+To add tab completion, use the command:
 
-### Candidates
+```
+/trg cmd <name> tab
+```
 
-When a player type something in the place of argument, the possible `candidates` will be shown to the player, so that the player can choose one of them using arrow key, and then press tab to complete it.
+For example:
 
-Notice that the candidates are separated as comma `,`
+```
+/trg cmd myCommand tab <a,b,c>:a,b,c <playername>:$playerlist this,it,that
+```
 
-So if your candidates are `this,it,that`, and a player types `t` in the place of argument
+In the example above, the values left of `:` are hints, and those on the right are the candidates that players can choose from.
 
-`/myCommand a wysohn t`
+## Original Command Control (Version 3.4.x)
 
-Then `this` and `that` will be shown as possible tab completion.
+If you create a Command Trigger with the same name as an existing plugin command, you're essentially "overriding" that command and adding your own behavior. If you want to just execute the original command with its original arguments, use:
 
-#### Placeholders
+```
+original.forward()
+```
 
-Also, for candidates, we are planning to provide placeholders that has to be dynamically allocated. Currently, only one placeholder is provided.
+If you want to modify the arguments before forwarding them to the original command, use:
 
-|Placeholder|Description|
-|:------|:------:|
-|$playerlist|as the name itself suggest, get list of online players.|
+```
+original.run("arg1", "arg2")
+```
+
+You can pass as many arguments as you need. The script above is equivalent to the command `/the_original_command arg1 arg2` in the game.
 
 ## Internal Variables
 
-This is a list of the internal variables you can use in your command triggers. You can also use all [Third Party Internal Variables](https://github.com/wysohn/TriggerReactor/wiki/Third-Party-Internal-Variables).
+Here's a list of internal variables you can use in your command triggers. You can also use third-party internal variables. Refer to the provided links for more information.
 
 |Variable|Data Type|Description|
 |:------|:------|:------:|
-|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerCommandPreprocessEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/command/SendCommandEvent.html)|This event is called whenever a player runs a command.
-|player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|Player who triggered the event
-|command|String|The actual command string|
-|args|Array of strings|The arguments that the player have entered. `args[0]` for first argument, `args[1]` for second, ...  See [args](https://github.com/wysohn/TriggerReactor/wiki/Args) for more information|
-|argslength|Number|The number of arguments. Equivalent to `args.length`|
+|event|[Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerCommandPreprocessEvent.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/command/SendCommandEvent.html)|Called when a player runs a command.|
+|player|[Bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Player.html), [Sponge](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/entity/living/player/Player.html)|Player triggering the event.|
+|command|String|The actual command string.|
+|args|Array of strings|The arguments entered by the player. `args[0]` for the first argument, `args[1]` for the second, and so on.|
+|argslength|Number|The number of arguments, equivalent to `args.length`.|
+|original||Original command handle, e.g., `original.forward()` or `original.run("arg1", "arg2", "arg3")`.|
 
-To learn more about variables, see [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables)
+For more details on variables, visit the [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables) page.
