@@ -75,6 +75,6 @@ Here's a list of internal variables you can use in your command triggers. You ca
 |command|String|The actual command string.|
 |args|Array of strings|The arguments entered by the player. `args[0]` for the first argument, `args[1]` for the second, and so on.|
 |argslength|Number|The number of arguments, equivalent to `args.length`.|
-|original||Original command handle, e.g., `original.forward()` or `original.run("arg1", "arg2", "arg3")`.|
+|original|[Link](https://github.com/TriggerReactor/TriggerReactor/wiki/Command-Trigger#original-command-control-version-34x)|Original command handle, e.g., `original.forward()` or `original.run("arg1", "arg2", "arg3")`.|
 
 For more details on variables, visit the [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables) page.
