@@ -119,6 +119,6 @@ command 트리거 내에서 사용 가능한 내부 변수 목록입니다. 또�
 |command|String|명령어 이름 입니다.|
 |args|Array\<String>|명령어 뒤의 인자값 입니다. `args[0]` 가 첫번째, `args[1]` 가 두번째, ...|
 |argslength|Number|인자값의 수 입니다. `args.length` 와 같습니다.|
-|original|||
+|original|[Link](https://github.com/TriggerReactor/TriggerReactor/wiki/Command-Trigger_kr#%EC%9B%90%EB%B3%B8-%EC%BB%A4%EB%A7%A8%EB%93%9C-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EB%B2%84%EC%A0%84-34x)||
 
 변수가 뭔지 잘 모른다면 [변수](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr)
