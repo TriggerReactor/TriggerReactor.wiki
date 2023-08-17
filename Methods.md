@@ -195,3 +195,42 @@ ENDLAMBDA)
 ```
 
 This will return the multiple of the variables `a` and `b`.
+
+### Implementing a 'Function' using LAMBDA (version 3.4.x)
+
+You can also implement a "function" by storing this LAMBDA directly in a variable.
+```
+someFunction = LAMBDA =>
+    #MESSAGE "This is function!!!"
+ENDLAMBDA
+
+someFunction()
+```
+
+#### Specifying Parameters for LAMBDA Function
+
+Of course, you can also specify parameters for LAMBDA.
+```
+someFunction = LAMBDA pl =>
+    IF pl IS Player
+        #MESSAGE "Player Name is " + pl.getName()
+    ELSE
+        #MESSAGE "param is not Player"
+    ENDIF
+ENDLAMBDA
+
+someFunction(player)
+```
+
+#### Returns a value from the LAMBDA Function.
+
+Like a function where a value goes in and another value comes out,
+The LAMBDA Function can also specify a return value.
+
+```
+addFunction = LAMBDA a, b =>
+    a + b
+ENDLAMBDA
+
+#MESSAGE addFunction(10, 15)
+```
