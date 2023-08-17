@@ -213,7 +213,7 @@ someFunction()
 ```
 someFunction = LAMBDA pl =>
     IF pl IS Player
-        #MESSAGE "Player Name is " + player.getName()
+        #MESSAGE "Player Name is " + pl.getName()
     ELSE
         #MESSAGE "param is not Player"
     ENDIF
@@ -232,6 +232,6 @@ addFunction = LAMBDA a, b =>
     a + b
 ENDLAMBDA
 
-#MESSAGE addFunction(player)
+#MESSAGE addFunction(10, 15)
 ```
 
