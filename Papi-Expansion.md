@@ -10,3 +10,8 @@ Get TriggerReactor's temporary global variable "my.temp.global.var", same as {?"
 
 ##### %tr_version% `%tr_version%`
 Get version String of TriggerReactor
+
+##### %tr_run_<expression>%
+Execute the trg script and return the result
+
+- `%tr_run_{"test"} * 33 / 2.0 + 123%`
