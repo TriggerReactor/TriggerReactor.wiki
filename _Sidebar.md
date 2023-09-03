@@ -77,6 +77,9 @@
 - Understanding TRY-CATCH Exception Handling / TRY-CATCH 예외처리 이해하기
 # Misc
 
+### 16. [Interface Casting](https://github.com/TriggerReactor/TriggerReactor/wiki/Interface-Casting) ([한](https://github.com/TriggerReactor/TriggerReactor/wiki/Interface-Casting_kr))
+**module x.x does not "opens x.x" problem**
+
 ### [Wiki to-do list](https://github.com/wysohn/TriggerReactor/wiki/Wiki-to-do-list)
 
 ### [CustomEvents](https://github.com/wysohn/TriggerReactor/wiki/Custom-Event)
