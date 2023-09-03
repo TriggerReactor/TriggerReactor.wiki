@@ -4,7 +4,7 @@ The Class Casting and Method Invocation Enhancement is a crucial feature introdu
 
 ## Background
 
-In Java 9 and later, the module system imposes restrictions on accessing classes that are not explicitly marked as `open`. This can lead to module access problems when trying to invoke methods on instances of certain classes. To overcome these issues, the Class Casting and Method Invocation Enhancement was introduced to TriggerReactor.
+In Java 9 and later, the module system imposes restrictions on accessing classes that are not explicitly marked as `open`. This can lead to module access problems when trying to invoke methods on instances of certain classes (eg. `module x.x does not "opens to x.x"`). To overcome these issues, the Class Casting and Method Invocation Enhancement was introduced to TriggerReactor.
 
 ## Usage
 
