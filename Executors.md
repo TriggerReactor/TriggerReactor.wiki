@@ -218,7 +218,7 @@ Gives player a potion effect.
 * Potion duration should be set with ticks(20ticks = 1second)
 * You may specify the potion level
     * #POTION "LUCK" 100 1
-You can find potions [here](https://jd.papermc.io/paper/1.16/org/bukkit/potion/PotionEffectType.html)
+* You can find potions [here](https://jd.papermc.io/paper/1.16/org/bukkit/potion/PotionEffectType.html)
 
 ### #PUSH `#PUSH player, 1, 2, -5`
 
