@@ -212,12 +212,13 @@ Give permission to current player
 * You may delete permission by giving negative sign in front of the permission.
     * #PERMISSION "-my.permission"
 
-### #POTION `#POTION "LUCK" 100`
+### #POTION `#POTION "LUCK" 100 1`
 Gives player a potion effect.
 
 * Potion duration should be set with ticks(20ticks = 1second)
-* You may specify the potion level
+* You may specify the potion level (#POTION "BLINDNESS" 100(ticks) 2(level))
     * #POTION "LUCK" 100 1
+    * #POTION "HEAL" 500 2
 * You can find potions [here](https://jd.papermc.io/paper/1.16/org/bukkit/potion/PotionEffectType.html)
 
 ### #PUSH `#PUSH player, 1, 2, -5`
