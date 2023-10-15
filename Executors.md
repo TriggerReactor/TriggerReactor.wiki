@@ -119,10 +119,11 @@ Spawn a falling block at the location
 * #FALLINGBLOCK {block id} {Location instance}
 * #FALLINGBLOCK {block id} {block data} {Location instance}
 
-### #GIVE `#GIVE {"items.0"}`
+### #GIVE `#GIVE player, {"items.0"}`
 Gives an item to the player.
 * You can give vanilla items using the item() function. The data value is optional.
-    * `#GIVE item(ID, Amount, Data Value)`
+    * `#GIVE player, item(ID, Amount, Data Value)`
+    * `#GIVE player, item("DIAMOND",8)`
 
 ### #GUI `#GUI "MainMenu"`
 Opens an inventory trigger.
