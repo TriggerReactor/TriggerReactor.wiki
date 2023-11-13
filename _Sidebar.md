@@ -1,7 +1,7 @@
 # Plugin Description / 목차
 
 ### [Home](https://github.com/wysohn/TriggerReactor/wiki) ([한](https://github.com/wysohn/TriggerReactor/wiki/Home_kr))
-### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions) ([한](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions_kr) [рус])
+### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions) ([한](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions_kr)) рус
 ### [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax) ([한](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax_kr))
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr))
 ### S.L. [In-game Editor](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor) ([한](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor_kr))
