@@ -64,7 +64,7 @@ https://github.com/wysohn/TriggerReactor/wiki/Accessing-Methods
 | $emptyslots           | 정수             | 빈 슬롯 개수를 반환                                                                                                                                                                                                        |
 | $iscooldown           | 불 대수(Boolean) | #COOLDOWN Executor 의해 현재 플레이어가 쿨다운 중이면 true를 반환합니다. (TRG 3.5 부터 사용 가능)                                                                                                                          |
 | $cooldownuntil        | 정수             | #COOLDOWN Executor에 의해 발생한 쿨다운이 끝날 때까지 남은 시간(밀리초). (TRG 3.5 부터 사용)                                                                                                                               |
-| $cooldownuntil:{unit} | 정수             | #COOLDOWN Executor에 의해 발생한 쿨다운이 끝날 때까지 남은 시간을 반환합니다. (TRG 3.5 부터 사용 가능) 사용 가능한 'unit': `milliseconds`, `seconds`, `minutes`, `hours`, `days`. 나머지는 버려집니다.                     |
+| $cooldownuntil:{unit} | 정수             | #COOLDOWN Executor에 의해 발생한 쿨다운이 끝날 때까지 남은 시간을 반환합니다. (TRG 3.5 부터 사용 가능) 사용 가능한 'unit': `"milliseconds"`, `"seconds"`, `"minutes"`, `"hours"`, `"days"`. 나머지는 버려집니다.           |
 
 ### 위치(Location)
 
