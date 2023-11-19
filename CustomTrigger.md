@@ -66,6 +66,36 @@ For example
 
     /trg custom org.bukkit.event.player.PlayerJoinEvent Greeting #BROADCAST "&aGreetings, &6"+player.getName()
 
+## Priority Config (Since 3.5)
+
+To designate the event priority of the Custom Trigger, use the following command:
+
+```
+/trg priority <custom trigger name> <priority value>
+```
+
+### Priority Value
+
+When you configure the priority, the value has to be passed as an `integer`
+
+The lower the priority value, the 'faster' it will run. For example, if you have a Custom Trigger with priority 100 and another with 200, then the first Custom Trigger will execute first, then the priority with 200 will be executed
+
+A negative value (-1247483648 ~ -1) will always use the default priority as defined by TRG.
+
+#### Platform Specific Behaviors
+
+|Platform|Priority|Desc|
+|:----:|:----:|:----:|
+|Bukkit|-1247483648 ~ -1|Use the default (HIGHEST)|
+||0 ~ 100|LOWEST|
+||101 ~ 200|LOW|
+||201 ~ 300|NORMAL|
+||301 ~ 400|HIGH|
+||401 ~ 500|HIGHEST|
+||501 ~ 2147483647|MONITOR|
+
+- For Bukkit API, using the smaller value within the same priority range doesn't guarantee the execution order. For example, a priority value of 0 doesn't necessarily execute earlier than 100. However, they always run earlier than the priority value 101 or above.
+
 ## Hook Third Party Plugins' Events
 
 **To do so, you need to provide full class name for the event.**
