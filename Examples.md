@@ -70,6 +70,45 @@ damagerName = event.getDamager().toString()
 				ENDIF
 		ENDIF
 ```
+### StackPotions by Felleus /trg custom org.bukkit.event.inventory.InventoryClickEvent stackpotions
+```java
+import org.bukkit.Material
+import org.bukkit.inventory.ItemStack
+
+player = event.getWhoClicked()
+
+prefix = "&7[&cFelleusPotion&7] "
+		
+		IF {"potion-max-stack"} == null
+		#MESSAGE prefix+"&cThe administrator has not set the max. the value for potions in one slot."
+		#STOP
+		ENDIF
+		number = {"potion-max-stack"}
+	IF event.getClick().toString() == "LEFT"
+        IF event.getClickedInventory() != null && event.getCurrentItem() != null
+            IF event.getClickedInventory().equals(event.getWhoClicked().getInventory())
+                clickedItem = event.getCurrentItem()
+				
+                IF clickedItem.getType().equals(Material.POTION) || clickedItem.getType().equals(Material.SPLASH_POTION) || clickedItem.getType().equals(Material.LINGERING_POTION) 
+                    cursor = event.getCursor()
+                    IF cursor.getType().equals(Material.POTION) || clickedItem.getType().equals(Material.SPLASH_POTION) || clickedItem.getType().equals(Material.LINGERING_POTION) 
+					var1 = cursor.getAmount() + clickedItem.getAmount()	
+                        IF var1 <= number
+							IF var1 > 1
+								cursor.setAmount(cursor.getAmount() + clickedItem.getAmount())
+								event.setCurrentItem(cursor)
+								event.setCursor(null)
+							ENDIF
+						ELSE
+						#MESSAGE prefix+"&cYou can't stack potions more than &6"+number
+						#SOUND player.getLocation(), "BLOCK_NOTE_BLOCK_COW_BELL", 1.0, 0.1	
+						ENDIF	
+					ENDIF	
+				ENDIF	
+			ENDIF				
+		ENDIF
+	ENDIF	
+```
 ## **Repeat Trigger**
 - Nothing
 ## **Inventory Trigger**
