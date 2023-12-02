@@ -21,7 +21,7 @@ For example, command `/try your best` will have args with two strings, 'your' an
 ### What if you want to merge all of parameters after a command?
 What if you wanted to create your own broadcast command, which has a usage like:
 `/broadcast Shutting down in 5 seconds...`
-Unfortunately, it would be difficult to treat the message as a single string, since each word is treated as a separate argument.  Using args[0] + args[1] +....args[N] is one way to combine it into a single string, but there's an easier way, which uses one of [CommonFunctions](https://wysohn.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/CommonFunctions.html),
+Unfortunately, it would be difficult to treat the message as a single string, since each word is treated as a separate argument.  Using args[0] + args[1] +....args[N] is one way to combine it into a single string, but there's an easier way, which uses one of [CommonFunctions](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/core/manager/trigger/share/CommonFunctions.html),
 
     mergeArguments(String[])
 
@@ -33,6 +33,7 @@ To combine all the args use it like this:
 Using mergeArguments, the full code of the broadcast command would be:
 
     #BROADCAST mergeArguments(args)
+    #BROADCAST mergeArguments(args, int from, int to)
 
 **Make sure [] is used only when accessing an index of it. [] isn't used when we use the array itself.**
 
