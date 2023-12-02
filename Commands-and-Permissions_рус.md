@@ -2,58 +2,60 @@
 
 ### Изменения
 
-_/trg misc -> /trg item_
+/trg priority
 
-## Команды
+## Команды и описание
 
-* **/trg walk {script}** - create a walk trigger
-* **/trg click {script}** - create a click trigger
-* **/trg command {name} {script}** - create a command trigger
-* **/trg inventory {name}** - show inventory commands
-    * **/trg inventory {name} create {size}** - create a new inventory. Size can be 9, 18, 27, 36, 45 or 54
-    * **/trg inventory {name} delete** - delete an inventory
-    * **/trg inventory {name} item {slot}** - set the icon of slot to held item
-    * **/trg inventory {name} open** - open an inventory
-    * **/trg inventory {name} open** {player} - open an inventory for another player
-    * **/trg inventory {name} edit** - edit an inventory
-* **/trg area** - show area trigger commands
-    * **/trg area toggle** - enable/disable area selection mode
-    * **/trg area {name} create** - create new area trigger out of selected region
-    * **/trg area {name} delete** - delete an area trigger
-    * **/trg area {name} enter {script}** - script to run when region is entered
-    * **/trg area {name} exit {script}** - script to run when region is exited
-    * **/trg area {name} sync** - enable/disable sync mode
-* **/trg repeat** - show repeating trigger commands
-    * **/trg repeat {name}** - create a new repeat trigger
-    * **/trg repeat {name} interval {time}** - change interval of trigger using format #h#m#s
-    * **/trg repeat {name} autostart** - enable/disable automatic start mode
-    * **/trg repeat {name} toggle** - start/stop trigger
-    * **/trg repeat {name} pause** - pause/unpause trigger
-    * **/trg repeat {name} status** - check status of trigger
-    * **/trg repeat {name} delete** - delete trigger
-* **/trg custom {event} {name} {script}** - create a custom trigger
-* **/trg synccustom {name}** - toggle sync/async mode of a custom trigger
-* **/trg item** - show item commands
-    * **/trg item title {item title}** - change the title of held item
-    * **/trg item lore add {lore)** - add lore to held item
-    * **/trg item lore set {line} {lore}** - set lore at specified line
-    * **/trg item lore remove {line}** - remove lore at specified line
-* **/trg variables {name} {value}** - sets value of a global variable. Omit value to retrieve the value.
-* **/trg run {script}** - run a basic script
-* **/trg sudo {name} {script}** - run a basic script for a specified player
-* **/trg call {named trigger} [codes...]** - run named trigger directly
-* **/trg delete {trigger/variable} {name}** - deletes a variable/trigger
-* **/trg search** - shows triggers in current chunk as glowstone
-* **/trg list [filter...]** - list all triggers
+* **/trg walk {скрипт}** - создать триггер хождения
+* **/trg click {скрипт}** - создать триггер клика по блоку
+* **/trg command {название} {скрипт}** - создать триггер для команд
+* **/trg inventory {название}** - просмотр команд для инвентарей
+    * **/trg inventory {название} create {size}** - создать новый инвентарь, размер может быть 9, 18, 27, 36, 45 или 54 слотов
+    * **/trg inventory {название} delete** - удалить инвентарь
+    * **/trg inventory {название} item {slot}** - установить иконку слота из предмета, который у вас в руке
+    * **/trg inventory {название} open** - открыть инвентарь по названию
+    * **/trg inventory {название} open** {player} - открыть инвентарь по названию для другого игрока
+    * **/trg inventory {название} edit** - редактировать код инвентаря
+* **/trg area** - показать список команд триггера для создание областей
+    * **/trg area toggle** - включить/выключить режим выделения области
+    * **/trg area {название} create** - создать новый триггер области между выделенными точками
+    * **/trg area {название} delete** - удалить триггер области
+    * **/trg area {название} enter {скрипт}** - скрипт выполнится, когда игрок войдёт в зону области
+    * **/trg area {название} exit {скрипт}** - скрипт выполнится, когда игрок выйдет из зоны области
+    * **/trg area {название} sync** - включить/выключить режим синхронизации
+* **/trg repeat** - показать команды для повторяющегося триггера
+    * **/trg repeat {название}** - создать новый повторяющийся триггер
+    * **/trg repeat {название} interval {time}** - изменить интервал для повторяющегося триггера в формате #ч#м#с#тики
+    * **/trg repeat {название} autostart** - включить/выключить автоматическое включение триггера после рестарта
+    * **/trg repeat {название} toggle** - запустить/остановить триггер
+    * **/trg repeat {название} pause** - поставить на паузу/снять с паузы триггер
+    * **/trg repeat {название} status** - посмотреть статус триггера (если много строчек, то команда не имеет смысла)
+    * **/trg repeat {название} delete** - удалить триггер
+* **/trg custom {ивент} {название} {скрипт}** - создать кастомный триггер
+* **/trg priority {ивент} {priority}** - установить приоритет для кастомного триггера
+* **/trg synccustom {название}** - установить синхронный/асинхронный режим для кастомного триггера
+* **/trg item** - показывает информацию о предметах
+    * **/trg item title {item title}** - установить название предмета в руке
+    * **/trg item lore add {lore)** - добавить описание для предмета в руке
+    * **/trg item lore set {line} {lore}** - установить описание для предмета в руке на определённой строке
+    * **/trg item lore remove {line}** - удалить описание для предмета в руке на определённой строке
+* **/trg variables {название} {value}** - добавить данные в глобальную переменную. Уберите из команды {value}, чтобы вывести в чат значение данной переменной
+* **/trg run {скрипт}** - запустить стандартный скрипт
+* **/trg sudo {название} {скрипт}** - запустить стандартный скрипт от лица игрока
+* **/trg call {named trigger} [codes...]** - запустить именной триггер
+* **/trg delete {trigger/variable} {название}** - удалить переменные/триггеры
+* **/trg search** - отображаnm триггеры в текущем чанке в виде светящегося камня
+* **/trg list [filter...]** - список всех триггеров
 * [**/trg timings** - show timings related commands](https://github.com/wysohn/TriggerReactor/wiki/Timings)
-    * **/trg timings toggle** - Turn on/off timings. Off by default.
-    * **/trg timings reset** - Reset the current timing info.
-    * **/trg timings print** - Print current timing info to the caller.
-    * **/trg timings print {file}** - Write current timing info to {file}.timings file.
-* **/trg saveall** - saves all scripts, variables, and settings
-* **/trg reload** - reload all scripts, variables, and settings
+    * **/trg timings toggle** - включить/выключить запись таймингов. Выключено по стандарту.
+    * **/trg timings reset** - сбросить текущую информацию таймингов.
+    * **/trg timings print** - отобразить информацию от таймингов тому, кто пишет эту команду.
+    * **/trg timings print {file}** - записать информацию о таймингах в {file}.timings файл.
+* **/trg saveall** - сохранить все скрипты, переменные, и настройки
+* **/trg reload** - перезагрузить все скрипты, переменные, и настройки
+    * **/trg reload** - подтвердить перезагрузку плагина
 
-## Aliases
+## Алиасы (короткие команды)
 
 * **trg**: triggerreactor
     * **walk**: w
@@ -66,6 +68,6 @@ _/trg misc -> /trg item_
     * **variables**: vars
     * **delete**: del
 
-## Permissions
+## Разрешения
 
-* **triggerreactor.admin** - give access to all trigger reactor commands and tools. 
+* **triggerreactor.admin** - предоставить доступ ко всем командам и инструментам TriggerReactor.
