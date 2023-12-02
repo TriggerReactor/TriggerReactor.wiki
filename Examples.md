@@ -24,20 +24,51 @@
 ## **Command Trigger**
 - Nothing
 ## **Custom Trigger**
-### AutoRespawn by Felleus
+### AutoRespawn by Felleus /trg custom org.bukkit.event.entity.PlayerDeathEvent autorespawn
 ```java
 IF {"auto-respawn"} == null
 {"auto-respawn"} = true
 ENDIF
 
 IF {"auto-respawn"} == true
-		SYNC
-		event.setDeathMessage(null)
-		player.spigot().respawn()
-		ENDSYNC
-
-	player.sendTitle("§aAutoRespawn", "§7Экран смерти пропущен", 0, 20, 20)
+	SYNC
+	event.setDeathMessage(null)
+	player.spigot().respawn()
+	ENDSYNC
+	player.sendTitle("§aAutoRespawn", "§7The death screen was skipped", 0, 20, 20)
 ENDIF
+```
+### CustomDamageEndCrystal /trg custom org.bukkit.event.entity.EntityDamageByEntityEvent CustomDamageEndCrystal
+```java
+import java.lang.Math
+import org.bukkit.util.Vector
+
+damager = event.getDamager()
+damagerName = event.getDamager().toString()
+	
+	IF {"ender-crystal-damage"} == null
+	{"ender-crystal-damage"} = 40
+	ENDIF
+	
+		IF damagerName.contains("EnderCrystal")
+			vector = Vector(event.getDamager().getLocation().getX(), event.getDamager().getLocation().getY(), event.getDamager().getLocation().getZ())
+			vectorPlayer = Vector(event.getEntity().getLocation().getX(), event.getEntity().getLocation().getY(), event.getEntity().getLocation().getZ())
+			
+			IF Math.round(vector.distance(vectorPlayer)) > -1 && Math.round(vector.distance(vectorPlayer)) < 3
+			damage = parseInt({"ender-crystal-damage"})
+			ENDIF
+			
+				IF Math.round(vector.distance(vectorPlayer)) > 2 && Math.round(vector.distance(vectorPlayer)) < 5
+				damage = parseInt({"ender-crystal-damage"})*0.5
+				ENDIF
+				
+					IF Math.round(vector.distance(vectorPlayer)) > 4 && Math.round(vector.distance(vectorPlayer)) < 8
+					damage = parseInt({"ender-crystal-damage"})*0.2
+					ENDIF
+				IF damage != null	
+				event.setDamage(damage)
+				ENDIF
+		ENDIF
 ```
 ## **Repeat Trigger**
 - Nothing
