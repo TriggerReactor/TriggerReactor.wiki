@@ -32,6 +32,7 @@ _/trg misc -> /trg item_
     * **/trg repeat {name} status** - check status of trigger
     * **/trg repeat {name} delete** - delete trigger
 * **/trg custom {event} {name} {script}** - create a custom trigger
+* **/trg priority {event} {priority}** - set the priority of a custom trigger
 * **/trg synccustom {name}** - toggle sync/async mode of a custom trigger
 * **/trg item** - show item commands
     * **/trg item title {item title}** - change the title of held item
