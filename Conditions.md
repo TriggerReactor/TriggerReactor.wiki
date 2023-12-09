@@ -246,3 +246,39 @@ Here are a few examples to help you understand this concept.
     ELSE
         #MESSAGE "&cYou must be in survival mode!"
     ENDIF
+
+# SWITCH CASE
+
+You can use switch statement in TriggerReactor like the following codes:
+
+IMPORT org.bukkit.GameMode
+
+SWITCH player.getGameMode()
+  CASE GameMode.SURVIVAL => #MESSAGE "You are in survival!"
+  CASE "CREATIVE" =>
+    #MESSAGE "You are in creative mode! Get some diamonds!"
+    #GIVE "DIAMOND", random(20, 33)
+  ENDCASE
+  CASE ADVENTURE => #MESSAGE "You are an adventure! Good luck."
+  DEFAULT => #MESSAGE "I guess you are a spectator... Maybe"
+ENDSWITCH
+SWITCH random(0, 21)
+  CASE 0..10 => #MESSAGE "Hello, you are between 0 and 9!"
+  CASE 10..=17 =>
+    #MESSAGE "Lucky guy! Get some diamonds!"
+    #GIVE "DIAMOND", 8
+  ENDCASE
+  CASE 18, 19 => #MESSAGE "Hi, you chose 18 or 19."
+  _ => #MESSAGE "Assume you chose 20. Probably..."
+ENDSWITCH
+dice = random(1, 7)
+
+SWITCH dice
+  CASE 1, 2, 3 =>
+    #MESSAGE "꽝! 다음 기회에..."
+    #STOP
+  CASE 4, 5 =>
+    amount = random(16, 33)
+    #MESSAGE "당첨! " + amount + "개의 다이아몬드를 얻었어요."
+    #GIVE "DIAMOND", amount
+ENDSWITCH
