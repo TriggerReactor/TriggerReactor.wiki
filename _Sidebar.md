@@ -27,6 +27,7 @@
 - Logical Operators / 연산자 사용법
 - IF statement / IF 조건문
 - Null Checking / Null 검사법
+- Switch Case / Switch Case 조건
 ### 6. [Variables](https://github.com/wysohn/TriggerReactor/wiki/Variables) ([한](https://github.com/wysohn/TriggerReactor/wiki/Variables_kr)) (рус)
 - Local Variables / 지역 변수
 - Global Variables / 전역 변수
