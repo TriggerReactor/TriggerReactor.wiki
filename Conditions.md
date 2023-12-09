@@ -248,9 +248,9 @@ Here are a few examples to help you understand this concept.
     ENDIF
 
 # SWITCH CASE
-
+More detailed: https://github.com/TriggerReactor/TriggerReactor/pull/567
 You can use switch statement in TriggerReactor like the following codes:
-
+```java
 IMPORT org.bukkit.GameMode
 
 SWITCH player.getGameMode()
@@ -262,6 +262,8 @@ SWITCH player.getGameMode()
   CASE ADVENTURE => #MESSAGE "You are an adventure! Good luck."
   DEFAULT => #MESSAGE "I guess you are a spectator... Maybe"
 ENDSWITCH
+```
+```java
 SWITCH random(0, 21)
   CASE 0..10 => #MESSAGE "Hello, you are between 0 and 9!"
   CASE 10..=17 =>
@@ -272,7 +274,8 @@ SWITCH random(0, 21)
   _ => #MESSAGE "Assume you chose 20. Probably..."
 ENDSWITCH
 dice = random(1, 7)
-
+```
+```java
 SWITCH dice
   CASE 1, 2, 3 =>
     #MESSAGE "꽝! 다음 기회에..."
@@ -282,3 +285,4 @@ SWITCH dice
     #MESSAGE "당첨! " + amount + "개의 다이아몬드를 얻었어요."
     #GIVE "DIAMOND", amount
 ENDSWITCH
+```
