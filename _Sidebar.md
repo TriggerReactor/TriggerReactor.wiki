@@ -6,7 +6,7 @@
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr)) (рус)
 ### S.L. [In-game Editor](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor) ([한](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor_kr)) (рус)
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr)) (рус)
-- List and usage of Triggers / 트리거 목록과 사용 방법
+List and usage of Triggers / 트리거 목록과 사용 방법:
 - [Click/Walk Trigger](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Click-and-Walk-Triggers_kr)) (рус)
 - [Command Trigger](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Command-Trigger_kr)) (рус) 
   - [Args](https://github.com/wysohn/TriggerReactor/wiki/Args) ([한](https://github.com/wysohn/TriggerReactor/wiki/Args_kr)) (рус)
