@@ -2,7 +2,7 @@
 
 ### [Home](https://github.com/wysohn/TriggerReactor/wiki) ([한](https://github.com/wysohn/TriggerReactor/wiki/Home_kr))
 ### [Commands and Permissions](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions) ([한](https://github.com/wysohn/TriggerReactor/wiki/Commands-and-Permissions_kr)) ([рус](https://github.com/TriggerReactor/TriggerReactor/wiki/Commands-and-Permissions_%D1%80%D1%83%D1%81)) 
-### [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax) ([한](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax_kr)) (рус) 
+### [Basic Syntax](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax) ([한](https://github.com/wysohn/TriggerReactor/wiki/Basic-Syntax_kr)) ([рус](https://github.com/TriggerReactor/TriggerReactor/wiki/%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9-%D1%81%D0%B8%D0%BD%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%81)) 
 ### 1. [Getting Started](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started) ([한](https://github.com/wysohn/TriggerReactor/wiki/Getting-Started_kr)) (рус)
 ### S.L. [In-game Editor](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor) ([한](https://github.com/wysohn/TriggerReactor/wiki/InGame-Editor_kr)) (рус)
 ### 2. [Triggers](https://github.com/wysohn/TriggerReactor/wiki/Triggers) ([한](https://github.com/wysohn/TriggerReactor/wiki/Triggers_kr)) (рус)
