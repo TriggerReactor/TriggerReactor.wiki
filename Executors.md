@@ -103,13 +103,14 @@ Drop item at any location.
         * `#DROPITEM {"item.on.hand.saved"} location($worldname, -204, 82, 266)`
             * location function can be found in [Bukkit](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/bukkit/manager/trigger/share/AbstractCommonFunctions.html#location-java.lang.String-double-double-double-) [Sponge](https://triggerreactor.github.io/io/github/wysohn/triggerreactor/sponge/manager/trigger/share/CommonFunctions.html#location-java.lang.String-int-int-int-)
 
-### #EXPLOSION `#EXPLOSION $worldname, 100, 70, 100`
+### #EXPLOSION `#EXPLOSION 100, 70, 100, 2.0, false`
 Creates explosion at location
 * You can add the following options:
     * power - the explosion power. 4.0 is equivalent to a TNT explosion. If power is not specified, it will default to 4.0
-        * `#EXPLOSION $worldname 100, 70, 100, 4.0`
+        * `#EXPLOSION 100, 70, 100, 4.0`
+        * `#EXPLOSION $x, $y, $z, 4.0`
     * fire - set it to true if you want the explosion to cause fire. (like a ghast fireball)
-        * `#EXPLOSION $worldname 100, 70, 100, 4.0, true`
+        * `#EXPLOSION 100, 70, 100, 5.0, true`
 
 ### #FALLINGBLOCK `#FALLINGBLOCK 1, -204, 82, 266`
 Spawn a falling block at the location
