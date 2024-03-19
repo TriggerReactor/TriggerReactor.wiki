@@ -16,7 +16,7 @@ List and usage of Triggers / 트리거 목록과 사용 방법:
 - [Custom Trigger](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/CustomTrigger_kr)) (рус)
 - [Inventory Trigger](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Inventory-Trigger_kr)) (рус)
 - [Repeating Trigger](https://github.com/wysohn/TriggerReactor/wiki/Repeating-Trigger) ([한](https://github.com/wysohn/TriggerReactor/wiki/Repeating-Trigger_kr)) (рус)
-### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr)) (рус)
+### 3. [Executors](https://github.com/wysohn/TriggerReactor/wiki/Executors) ([한](https://github.com/wysohn/TriggerReactor/wiki/Executors_kr)) ([рус](https://github.com/TriggerReactor/TriggerReactor/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D0%B8)) 
 - List of Executors / 실행자(Executor) 목록
 ### 4. [Placeholders](https://github.com/wysohn/TriggerReactor/wiki/Placeholders) ([한](https://github.com/wysohn/TriggerReactor/wiki/Placeholders_kr)) (рус)
 - Using PlaceholderAPI / PlaceholderAPI 사용법
