@@ -160,6 +160,21 @@
 
 `{?"my.variable"} = 3`
 
+## 계층형 데이터 사용방법
+임시 전역 변수는 [HashMap](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html) 형태로 동작합니다.
+그러므로 기존 방법인 {?"mother.children"} 방식으로 호출이 불가하며 먼저 부모 임시 전역 변수를 구문의 변수에 저장해줘야합니다.
+그러고 자녀 변수를 불러오긴 위해선 구문 변수에서 .get("키값")으로 불러올수있으며 다중 계층인 경우 이를 반복하면됩니다. (.get("키값").get("키값") ... .get("키값")
+이에 대한 예시를 아래에 남겨두니 참고해보세요.
+_
+{"mother.children"} = "children"
+{?"mother"} = {"mother"}
+mother = {?"mother"}
+children = mother.get("children")
+#MESSAGE children
+_
+
+결과 : children
+
 ## 특징
 
 임시 전역 변수는 일반 전역 변수 처럼 동작하지만 서로 공간을 공유하지는 않습니다. 예를 들자면 2라는 값을 일반 전역 변수에 저장하고 3이라는 값을 임시 전역 변수에 같은 이름으로 저장 한다고 했다면 둘은 서로 값을 덮어쓰지않습니다. 예제:
