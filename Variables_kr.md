@@ -165,13 +165,11 @@
 그러므로 기존 방법인 {?"mother.children"} 방식으로 호출이 불가하며 먼저 부모 임시 전역 변수를 구문의 변수에 저장해줘야합니다.
 그러고 자녀 변수를 불러오긴 위해선 구문 변수에서 .get("키값")으로 불러올수있으며 다중 계층인 경우 이를 반복하면됩니다. (.get("키값").get("키값") ... .get("키값")
 이에 대한 예시를 아래에 남겨두니 참고해보세요.
-_
-{"mother.children"} = "children"
-{?"mother"} = {"mother"}
-mother = {?"mother"}
-children = mother.get("children")
-#MESSAGE children
-_
+`{"mother.children"} = "children"`
+`{?"mother"} = {"mother"}`
+`mother = {?"mother"}`
+`children = mother.get("children")`
+`#MESSAGE children`
 
 결과 : children
 
