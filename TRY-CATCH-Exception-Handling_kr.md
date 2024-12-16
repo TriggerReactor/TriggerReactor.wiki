@@ -37,7 +37,7 @@ TRY
   ENDIF
 CATCH e
   #MESSAGE "Catch Some Error!!"
-ENCTRY
+ENDTRY
 ```
 위 예제는 의도적으로 오류를 만든 코드입니다.
 부등호 연산자를 사용하기 위해서는 `value` 가 *"정수"* 여야 하지만 *"문자열"* 을 가지고 있어 오류가 발생하게 됩니다.
