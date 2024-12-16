@@ -35,7 +35,7 @@ TRY
   ENDIF
 CATCH e
   #MESSAGE "Catch Some Error!!"
-ENCTRY
+ENDTRY
 ```
 This example code is intentionally causing an error.
 For using the inequality operator, `value` should be an *"integer"* but it holds a *"string"*, which causes an error.
