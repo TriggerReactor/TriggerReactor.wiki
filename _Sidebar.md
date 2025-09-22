@@ -78,7 +78,7 @@ List and usage of Triggers / 트리거 목록과 사용 방법:
 - Understanding TRY-CATCH Exception Handling / TRY-CATCH 예외처리 이해하기
 
 ### 16. [NMS Using](https://github.com/TriggerReactor/TriggerReactor/wiki/Using-NMS-(Bukkit,-CraftBukkit-and-Net-Minecraft-Server)) (한) (рус)
-- Understanding NMS Using In TriggerReactor (Bukkit,CraftBukkit and Net Minecraft Server)
+- Understanding NMS Using In TriggerReactor (Bukkit, CraftBukkit and Net Minecraft Server)
 # Misc
 
 ### 17. [Interface Casting](https://github.com/TriggerReactor/TriggerReactor/wiki/Interface-Casting) ([한](https://github.com/TriggerReactor/TriggerReactor/wiki/Interface-Casting_kr)) (рус)
