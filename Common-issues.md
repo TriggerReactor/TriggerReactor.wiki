@@ -1,4 +1,4 @@
-### ❓ Encountering errors about incorrect commands on Paper core and already tried to use [this](https://github.com/TriggerReactor/TriggerReactor/pull/649)? 
+### ❓ Encountering errors about incorrect commands on Paper core and already tried to use [this](https://github.com/TriggerReactor/TriggerReactor/pull/649), which gives new errors with loading classes in scripts? 
 **✅ Use [this](https://github.com/Optifyne/TriggerReactor/releases/tag/PaperClassLoaderFixes) fork version with fixes.**
 
 ### ❓ Encountering errors with MythicMobs incompatibility when trying to load your dungeons?
