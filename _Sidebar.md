@@ -83,6 +83,8 @@ List and usage of Triggers / 트리거 목록과 사용 방법:
 
 ### 17. [Interface Casting](https://github.com/TriggerReactor/TriggerReactor/wiki/Interface-Casting) ([한](https://github.com/TriggerReactor/TriggerReactor/wiki/Interface-Casting_kr)) (рус)
 **module x.x does not "opens x.x" problem**
+### 18. [Paper incorrect commands errors](https://github.com/TriggerReactor/TriggerReactor/wiki/Common-issues)
+### 19. [MythicDungeons Compatibility](https://github.com/TriggerReactor/TriggerReactor/wiki/Common-issues)
 
 ### [Wiki to-do list](https://github.com/wysohn/TriggerReactor/wiki/Wiki-to-do-list)
 
