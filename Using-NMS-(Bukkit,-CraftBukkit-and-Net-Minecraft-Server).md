@@ -1,4 +1,4 @@
-## This information is provided by an amateur, not a professional, who needed to understand how to use NMS, especially its involvement in TriggerReactor.
+## This information is provided by an amateur, not a professional, who needed to understand how to use NMS, especially its involvement in TriggerReactor. Feel free to correct and complement different things.
 ### The information will not be lengthy, as there are not that many things to talk about. Here you will find basic, concise, and useful information on using NMS in TriggerReactor.
 ***
 ### What is important to understand?
