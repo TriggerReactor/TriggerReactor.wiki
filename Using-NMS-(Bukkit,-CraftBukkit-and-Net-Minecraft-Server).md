@@ -65,7 +65,7 @@ function getChunkBlocksCount(args) {
     return count;
 }
 ```
-Why not use Triggers here? Because in the case of obfuscated code, we will encounter a situation where, roughly speaking, the lambda expression does not understand which function to call, since there are several obfuscated methods “a” and we cannot correctly form the parameters of our method for its call. This problem can be solved directly in the trigger through reflection and dynamic method proxying, but this results in significantly more code and reduced efficiency.
+Why not use Triggers here? Because we will encounter a situation where, roughly speaking, the lambda expression does not understand which function to call, since there are several obfuscated methods “a” and we cannot correctly form the parameters of our method for its call. This problem can be solved directly in the trigger through reflection and dynamic method proxying, but this results in significantly more code and reduced efficiency.
 
 **Or another example of a placeholder for obtaining a villager's profession block location. Paper 1.20.6 is used here, that is, with unobfuscated code:**
 ```javascript
