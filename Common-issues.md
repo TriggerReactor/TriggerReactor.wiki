@@ -3,3 +3,4 @@
 
 ### ❓ Encountering errors with MythicDungeons/ExecutableBlocks (or other plugins with dependencies from Bukkit Location) incompatibility when trying to load your dungeons/use your blocks after restart?
 **✅ Use [this](https://github.com/Optifyne/TriggerReactor/releases/tag/MythicDungeonsCompatibility) fork version with fixes.**
+> Also includes fixes from first listed fork.
